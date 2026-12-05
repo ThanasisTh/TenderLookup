@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:31:44.503Z",
+  "generatedAt": "2026-12-05T20:40:36.160Z",
   "watch": {
     "_comment": "CPV codes to watch. Edit this list and push — no code changes needed. checkDigit is required for the KIMDIS source (empirically confirmed against the live API, since the EU's own published check-digit formula is known-broken); TED doesn't need it. Full CPV list: https://simap.ted.europa.eu/web/simap/cpv",
     "_noiseNote": "72000000 and 72224000 are the two biggest sources of irrelevant hits (hardware procurement, audits, construction, generic consulting frameworks riding along as a minor tag on a big multi-code notice) - kept anyway because removing them loses far more true positives than false ones. 72224000 specifically is project-management/advisory work, not coding - drop it if you only want build work.",
@@ -73,1241 +73,8 @@
       }
     ]
   },
-  "count": 210,
+  "count": 202,
   "notices": [
-    {
-      "id": "TED-782964-2026",
-      "source": "TED",
-      "title": "Greece – Software maintenance and repair services – Υπηρεσίες υποστήριξης παραγωγικής λειτουργίας και ανάπτυξη εφαρμογών του ΠΣ ΓΕΜΗ και του συστήματος διασύνδεσης του ΓΕΜΗ με το δίκτυο BRIS",
-      "buyer": "ΚΕΝΤΡΙΚΗ ΕΝΩΣΗ ΕΠΙΜΕΛΗΤΗΡΙΩΝ ΕΛΛΑΔΟΣ (ΚΕΕΕ)",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "72267000"
-      ],
-      "value": 916000,
-      "currency": "EUR",
-      "deadline": "2026-12-01",
-      "publicationDate": "2026-11-11",
-      "url": "https://ted.europa.eu/en/notice/-/detail/782964-2026"
-    },
-    {
-      "id": "TED-784922-2026",
-      "source": "TED",
-      "title": "Greece – Software maintenance and repair services – Υπηρεσίες υποστήριξης παραγωγικής λειτουργίας και ανάπτυξη εφαρμογών του ΠΣ ΥΜΣ",
-      "buyer": "ΚΕΝΤΡΙΚΗ ΕΝΩΣΗ ΕΠΙΜΕΛΗΤΗΡΙΩΝ ΕΛΛΑΔΟΣ (ΚΕΕΕ)",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "72267000"
-      ],
-      "value": 772000,
-      "currency": "EUR",
-      "deadline": "2026-12-01",
-      "publicationDate": "2026-11-11",
-      "url": "https://ted.europa.eu/en/notice/-/detail/784922-2026"
-    },
-    {
-      "id": "KIMDIS-26PROC020286382",
-      "source": "KIMDIS",
-      "title": "ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΑΠΕΥΘΕΙΑΣ ΑΝΑΘΕΣΗ ΠΑΡΟΧΗΣ ΥΠΗΡΕΣΙΩΝ ΕΞΕΙΔΙΚΕΥΜΕΝΗΣ ΛΕΙΤΟΥΡΓΙΚΗΣ ΔΙΑΧΕΙΡΙΣΗΣ,ΠΑΡΑΜΕΤΡΟΠΟΙΗΣΗΣ & ΥΠΟΣΤΗΡΙΞΗΣ ΔΕΥΤΕΡΟΥ ΕΠΙΠΕΔΟΥ ΤΩΝ ΠΛΗΡΟΦΟΡΙΑΚΩΝ ΣΥΣΤΗΜΑΤΩΝ ΤΗΣ ΑΣΚΤ ΑΠΟ 1.1.2027-31.12.2027",
-      "buyer": "ΑΝΩΤΑΤΗ ΣΧΟΛΗ ΚΑΛΩΝ ΤΕΧΝΩΝ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72000000-5"
-      ],
-      "value": 27999.99,
-      "currency": "EUR",
-      "deadline": "2026-12-01",
-      "publicationDate": "2026-11-26",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020286382",
-      "relatedActs": [
-        {
-          "code": "26REQ020286082",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020286082"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020300623",
-      "source": "KIMDIS",
-      "title": "Δαπάνη για την προμήθεια Εφαρμογής Διασύνδεσης Οικονομικής Συστήματος με το Κέντρο Διαλειτουργικότητας (ΚΕΔ) της ΓΓΠΣΨΔ του Δήμου Τροιζηνίας - Μεθάνων",
-      "buyer": "ΔΗΜΟΣ ΤΡΟΙΖΗΝΙΑΣ - ΜΕΘΑΝΩΝ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72212000-4",
-        "72268000-1",
-        "80500000-9"
-      ],
-      "value": 5406.4,
-      "currency": "EUR",
-      "deadline": "2026-12-01",
-      "publicationDate": "2026-11-27",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020300623",
-      "relatedActs": [
-        {
-          "code": "26REQ020293892",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020293892"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020300123",
-      "source": "KIMDIS",
-      "title": "Πρόσκληση δαπάνης ανάπτυξης εφαρμογής αυτόματης ηλεκτρονικής αποστολής ειδοποιητηρίων οφειλετών μέσω θυρίδων του Δήμου Τροιζηνίας - Μεθάνων",
-      "buyer": "ΔΗΜΟΣ ΤΡΟΙΖΗΝΙΑΣ - ΜΕΘΑΝΩΝ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "80500000-9",
-        "72268000-1",
-        "72212000-4"
-      ],
-      "value": 4166.4,
-      "currency": "EUR",
-      "deadline": "2026-12-01",
-      "publicationDate": "2026-11-27",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020300123",
-      "relatedActs": [
-        {
-          "code": "26REQ020293235",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020293235"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020274882",
-      "source": "KIMDIS",
-      "title": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΑΣ ( Υπ' Αριθμ. 4/2026), για πέντε (5) μέρες",
-      "buyer": "ΚΕΝΤΡΟ ΕΛΛΗΝΙΚΗΣ ΓΛΩΣΣΑΣ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72212000-4"
-      ],
-      "value": 37200,
-      "currency": "EUR",
-      "deadline": "2026-12-01",
-      "publicationDate": "2026-11-25",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020274882",
-      "relatedActs": [
-        {
-          "code": "26REQ020253030",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020253030"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020282374",
-      "source": "KIMDIS",
-      "title": "ΚΑΤΑΘΕΣΗ ΠΡΟΣΦΟΡΩΝ ΓΙΑ ΥΠΗΡΕΣΙΕΣ ΤΕΧΝΙΚΟΥ ΣΥΜΒΟΥΛΟΥ",
-      "buyer": "ΠΕΡΙΦ. ΠΑΝΕΠΙΣΤ. ΓΕΝ. ΝΟΣΟΚ. ΙΩΑΝΝΙΝΩΝ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72224000-1"
-      ],
-      "value": 10912,
-      "currency": "EUR",
-      "deadline": "2026-12-01",
-      "publicationDate": "2026-11-25",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020282374",
-      "relatedActs": [
-        {
-          "code": "26REQ020282038",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020282038"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020287175",
-      "source": "KIMDIS",
-      "title": "Συντήρηση Εφαρμογών λογισμικού  ",
-      "buyer": "ΔΗΜΟΣ ΝΑΞΟΥ & ΜΙΚΡΩΝ ΚΥΚΛΑΔΩΝ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72261000-2"
-      ],
-      "value": 37200,
-      "currency": "EUR",
-      "deadline": "2026-12-01",
-      "publicationDate": "2026-11-26",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020287175",
-      "relatedActs": [
-        {
-          "code": "26REQ020260037",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020260037"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020284216",
-      "source": "KIMDIS",
-      "title": "Πρόσκληση σε διαδικασία διαπραγμάτευσης χωρίς προηγούμενη δημοσίευση για την ετήσια ανανέωση των υπηρεσιών συντήρησης και υποστήριξης του προγράμματος (S/W) «Ειδική εφαρμογή λογισμικού μηχανογράφησης ",
-      "buyer": "ΥΠΟΥΡΓΕΙΟ ΔΙΚΑΙΟΣΥΝΗΣ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72261000-2"
-      ],
-      "value": 20088,
-      "currency": "EUR",
-      "deadline": "2026-12-01",
-      "publicationDate": "2026-11-26",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020284216",
-      "relatedActs": [
-        {
-          "code": "26REQ020228089",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020228089"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020281589",
-      "source": "KIMDIS",
-      "title": "ΕΤΗΣΙΑ ΣΥΝΔΡΟΜΗ ΣΤΟ TEAM VIEWER",
-      "buyer": "ΔΗΜΟΣ ΛΕΡΟΥ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72261000-2"
-      ],
-      "value": 1499.84,
-      "currency": "EUR",
-      "deadline": "2026-12-01",
-      "publicationDate": "2026-11-25",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020281589",
-      "relatedActs": [
-        {
-          "code": "26REQ020265112",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020265112"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020279374",
-      "source": "KIMDIS",
-      "title": "Για υπηρεσίες υποστήριξης και δημιουργίας αντιγράφων ασφαλείας της εφαρμογής διαχείρισης αποφάσεων Δ.Σ.",
-      "buyer": "ΘΕΡΑΠΕΥΤΗΡΙΟ ΧΡΟΝΙΩΝ ΠΑΘΗΣΕΩΝ ΕΥΡΥΤΑΝΙΑΣ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72261000-2"
-      ],
-      "value": 2480,
-      "currency": "EUR",
-      "deadline": "2026-12-01",
-      "publicationDate": "2026-11-25",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020279374",
-      "relatedActs": [
-        {
-          "code": "26REQ020275363",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020275363"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020273496",
-      "source": "KIMDIS",
-      "title": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΑΣ ΓΙΑ ΥΠΗΡΕΣΙΕΣ ΑΝΑΒΑΘΜΙΣΗΣ - ΥΠΟΣΤΗΡΙΞΗΣ ΕΦΑΡΜΟΓΩΝ ΛΟΓΙΣΜΙΚΟΥ ΤΩΝ ΥΠΗΡΕΣΙΩΝ ΤΟΥ ΔΗΜΟΤΙΚΟΥ ΛΙΜΕΝΙΚΟΥ ΤΑΜΕΙΟΥ ΑΛΟΝΝΗΣΟΥ ",
-      "buyer": "ΔΗΜΟΤΙΚΟ ΛΙΜΕΝΙΚΟ ΤΑΜΕΙΟ ΑΛΟΝΝΗΣΟΥ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72261000-2"
-      ],
-      "value": 2298.96,
-      "currency": "EUR",
-      "deadline": "2026-12-01",
-      "publicationDate": "2026-11-24",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020273496",
-      "relatedActs": [
-        {
-          "code": "26REQ020272744",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020272744"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020268331",
-      "source": "KIMDIS",
-      "title": "Δ108/26 ΔΠΤ παροχής υπηρεσιών ανάπτυξης λογισμικού διασύνδεσης με το API της Ανάκτησης του ηλεκτρονικού τιμολογίου & αναδιαμόρφωσης λογισμικού για την μετάβαση στο Νέο Λογιστικό Σχέδιο ",
-      "buyer": "Π.Γ.Ν. «ΑΤΤΙΚΟΝ» - Γ.Ν.Δ.Α. «Η ΑΓΙΑ ΒΑΡΒΑΡΑ» ΟΡΓΑΝΙΚΗ ΜΟΝΑΔΑ ΕΔΡΑΣ Π.Γ.Ν. «ΑΤΤΙΚΟΝ»",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72261000-2"
-      ],
-      "value": 130200,
-      "currency": "EUR",
-      "deadline": "2026-12-01",
-      "publicationDate": "2026-11-24",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020268331",
-      "relatedActs": [
-        {
-          "code": "26REQ020255097",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020255097"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020265666",
-      "source": "KIMDIS",
-      "title": "Υπηρεσίες μηχανογραφικής υποστήριξης",
-      "buyer": "ΚΟΙΝΩΦΕΛΗΣ ΕΠΙΧΕΙΡΗΣΗ ΔΗΜΟΥ ΠΑΤΡΕΩΝ - ΚΑΡΝΑΒΑΛΙ ΠΑΤΡΑΣ (ΚΕΔΗΠ)",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72261000-2"
-      ],
-      "value": 8680,
-      "currency": "EUR",
-      "deadline": "2026-12-01",
-      "publicationDate": "2026-11-24",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020265666",
-      "relatedActs": [
-        {
-          "code": "26REQ020261000",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020261000"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020257888",
-      "source": "KIMDIS",
-      "title": "ΑΝΑΝΕΩΣΗ ΛΟΓΙΣΜΙΚΟΥ GENESIS 2027 & ΤΕΧΝΙΚΗ ΥΠΟΣΤΗΡΙΞΗ",
-      "buyer": "ΔΗΜΟΤΙΚΟ ΛΙΜΕΝΙΚΟ ΤΑΜΕΙΟ ΜΗΛΟΥ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "48000000-8",
-        "72261000-2"
-      ],
-      "value": 15487.6,
-      "currency": "EUR",
-      "deadline": "2026-12-01",
-      "publicationDate": "2026-11-23",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020257888",
-      "relatedActs": [
-        {
-          "code": "26REQ020256996",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020256996"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020304108",
-      "source": "KIMDIS",
-      "title": "ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΣΥΝΤΗΡΗΣΗ ΛΟΓΙΣΜΙΚΟΥ ΚΑΙ ΤΕΧΝΙΚΗΣ ΥΠΟΣΤΗΡΙΞΗΣ ΚΑΙ ΣΥΝΤΗΡΗΣΗΣ ΤΗΣ ΕΦΑΡΜΟΓΗΣ ΑΙΜΟΔΟΣΙΑΣ ¨Ε-ΑΙΜΑ¨",
-      "buyer": "ΝΟΜ.ΓΕΝ. ΝΟΣΟΚΟΜΕΙΟ ΧΙΟΥ ΣΚΥΛΙΤΣΕΙΟ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72267000-4"
-      ],
-      "value": 4030.91,
-      "currency": "EUR",
-      "deadline": "2026-12-01",
-      "publicationDate": "2026-11-27",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020304108",
-      "relatedActs": [
-        {
-          "code": "26REQ020302087",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020302087"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020294566",
-      "source": "KIMDIS",
-      "title": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΑΣ ΓΙΑ ΤΗΝ ΑΝΑΘΕΣΗ ΤΟΥ ΕΡΓΟΥ \"ΔΙΕΥΡΥΝΣΗ ΤΟΥ ΩΡΑΡΙΟΥ ΥΠΟΣΤΗΡΙΞΗΣ ΤΩΝ ΥΠΟΣΥΣΤΗΜΑΤΩΝ ΠΟΥ ΕΙΝΑΙ ΕΓΚΑΤΕΣΤΕΙΜΕΝΑ ΣΤΟ ΝΟΣΟΚΟΜΕΙΟ\"",
-      "buyer": "ΝΟΜ.ΓΕΝ. ΝΟΣΟΚΟΜΕΙΟ ΖΑΚΥΝΘΟΥ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72267000-4"
-      ],
-      "value": 6696,
-      "currency": "EUR",
-      "deadline": "2026-12-01",
-      "publicationDate": "2026-11-26",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020294566",
-      "relatedActs": [
-        {
-          "code": "26REQ020188679",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020188679"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020277948",
-      "source": "KIMDIS",
-      "title": "ΠΡΟΣΚΛΗΣΗ ΕΚΔΗΛΩΣΗΣ ΕΝΔΙΑΦΕΡΟΝΤΟΣ ΓΙΑ ΑΝΑΝΕΩΣΗ ΑΔΕΙΩΝ ΧΡΗΣΗΣ MICROSOFT OFFICE 365 ",
-      "buyer": "ΕΘΝΙΚΗ ΒΙΒΛΙΟΘΗΚΗ ΕΛΛΑΔΟΣ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72267000-4"
-      ],
-      "value": 18062.57,
-      "currency": "EUR",
-      "deadline": "2026-12-01",
-      "publicationDate": "2026-11-25",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020277948",
-      "relatedActs": [
-        {
-          "code": "26REQ020265111",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020265111"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020276596",
-      "source": "KIMDIS",
-      "title": "ΠΡΟΣΚΛΗΣΗ ΕΚΔΗΛΩΣΗΣ ΕΝΔΙΑΦΕΡΟΝΤΟΣ ΓΙΑ ΥΠΗΡΕΣΙΕΣ ΣΥΝΤΗΡΗΣΗΣ ΕΦΑΡΜΟΓΗΣ ΔΙΑΧΕΙΡΙΣΗΣ ΔΙΕΘΝΩΝ ΚΕΝΤΡΩΝ ISBN/ISSN/ISMN ΤΟΥ ΠΛΗΡΟΦΟΡΙΑΚΟΥ ΣΥΣΤΗΜΑΤΟΣ GRCENTER.NLG.GR ΚΑΙ ΤΩΝ ΥΠΟΣΥΣΤΗΜΑΤΩΝ ΤΟΥ",
-      "buyer": "ΕΘΝΙΚΗ ΒΙΒΛΙΟΘΗΚΗ ΕΛΛΑΔΟΣ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72267000-4"
-      ],
-      "value": 27652,
-      "currency": "EUR",
-      "deadline": "2026-12-01",
-      "publicationDate": "2026-11-25",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020276596",
-      "relatedActs": [
-        {
-          "code": "26REQ020262426",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020262426"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020276122",
-      "source": "KIMDIS",
-      "title": "Πρόσκληση Υποβολής Προσφοράς για  Συντήρηση – Τεχνική Υποστήριξη Λογισμικών για τις υπηρεσίες της Δ/νσης Προσχολικής Αγωγής & Τρίτης Ηλικίας για τα έτη 2026 και 2027",
-      "buyer": "ΔΗΜΟΣ ΔΙΟΝΥΣΟΥ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72267000-4"
-      ],
-      "value": 29065.6,
-      "currency": "EUR",
-      "deadline": "2026-12-01",
-      "publicationDate": "2026-11-25",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020276122",
-      "relatedActs": [
-        {
-          "code": "26REQ020219397",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020219397"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020266725",
-      "source": "KIMDIS",
-      "title": "ΑΝΑΝΕΩΣΗ ΕΤΗΣΙΑΣ ΤΕΧΝΙΚΗΣ ΥΠΟΣΤΗΡΙΞΗΣ ΚΑΙ ΣΥΝΤΗΡΗΣΗΣ ΤΟΥ ΛΟΓΙΣΜΙΚΟΥ ΠΟΥ ΑΦΟΡΑ ΤΗΝ ΚΑΛΥΨΗ ΑΝΑΓΚΩΝ ΣΕ ΘΕΜΑΤΑ ΜΙΣΘΟΔΟΣΙΑΣ ΚΑΙ ΤΟΥ ΛΟΓΙΣΜΙΚΟΥ ΩΡΟΜΕΤΡΗΣΗ BY ERGANI",
-      "buyer": "ΔΗΜΟΤΙΚΗ ΕΠΙΧΕΙΡΗΣΗ ΥΔΡΕΥΣΗΣ &  ΑΠΟΧΕΤΕΥΣΗΣ ΚΙΛΕΛΕΡ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72267000-4"
-      ],
-      "value": 1333,
-      "currency": "EUR",
-      "deadline": "2026-12-01",
-      "publicationDate": "2026-11-24",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020266725",
-      "relatedActs": [
-        {
-          "code": "26REQ020266491",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020266491"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020305089",
-      "source": "KIMDIS",
-      "title": "Παροχή Υπηρεσιών Ανανέωσης και Υποστήριξης της Πλατφόρμας Google Cloud (GCP) για τις Ψηφιακές Υπηρεσίες του Δήμου Αθηναίων",
-      "buyer": "ΔΗΜΟΣ ΑΘΗΝΑΙΩΝ ΑΝΩΝΥΜΗ ΑΝΑΠΤΥΞΙΑΚΗ ΕΤΑΙΡΕΙΑ ΜΗΧΑΝΟΓΡΑΦΗΣΗΣ & ΕΠΙΧΕΙΡΗΣΙΑΚΩΝ ΜΟΝΑΔΩΝ ΟΤΑ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72000000-5",
-        "48517000-5"
-      ],
-      "value": 37076,
-      "currency": "EUR",
-      "deadline": "2026-12-02",
-      "publicationDate": "2026-11-27",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020305089",
-      "relatedActs": []
-    },
-    {
-      "id": "KIMDIS-26PROC020301481",
-      "source": "KIMDIS",
-      "title": "ΣΥΜΒΟΥΛΟΣ ΣΕ  ΘΕΜΑΤΑ  ΜΗΧΑΝΟΓΡΑΦΗΣΗΣ ΚΑΙ ΠΛΗΡΟΦΟΡΙΚΗΣ.",
-      "buyer": "ΚΕΝΤΡΙΚΗ ΑΓΟΡΑ ΘΕΣ/ΝΙΚΗΣ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72000000-5"
-      ],
-      "value": 33852,
-      "currency": "EUR",
-      "deadline": "2026-12-02",
-      "publicationDate": "2026-11-27",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020301481",
-      "relatedActs": [
-        {
-          "code": "26REQ020301373",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020301373"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020300350",
-      "source": "KIMDIS",
-      "title": "Πρόσκληση υποβολής προσφοράς...Παροχή Υπηρεσιών για τo έργο «Λύση παρακολούθησης εξωτερικής περιμέτρου Πληροφ. Υποδομής, παρακολούθησης κακόφημου διαδικτύου (Darkweb)...ΑΠΔΕ",
-      "buyer": "ΚΟΙΝΩΝΙΑ ΤΗΣ ΠΛΗΡΟΦΟΡΙΑΣ ΑΕ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72000000-5"
-      ],
-      "value": 66960,
-      "currency": "EUR",
-      "deadline": "2026-12-02",
-      "publicationDate": "2026-11-27",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020300350",
-      "relatedActs": [
-        {
-          "code": "26REQ019187335",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ019187335"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020259230",
-      "source": "KIMDIS",
-      "title": "ΑΜΟΙΒΕΣ ΕΞΩΤΕΡΙΚΩΝ ΕΜΠΕΙΡΟΓΝΟΜΩΝΩΝ ΚΑΙ ΥΠΗΡΕΣΙΩΝ ΓΙΑ ΤΗΝ ΥΛΟΠΟΙΗΣΗ ΤΟΥ ΕΡΓΟΥ ΜΕ ΑΚΡΩΝΥΜΙΟ GREENSENTINEL ΜΕ ΚΩΔΙΚΟ ΟΠΣ 6006627 ΤΟΥ ΠΡΟΓΡΑΜΜΑΤΟΣ INTERREG GREECE –ITALY 2021-2027 (Τεχνικής και Επιστημονι",
-      "buyer": "ΔΗΜΟΣ ΣΑΜΗΣ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72316000-3",
-        "72224000-1",
-        "73220000-0",
-        "72310000-1",
-        "90713000-8"
-      ],
-      "value": 33500.01,
-      "currency": "EUR",
-      "deadline": "2026-12-02",
-      "publicationDate": "2026-11-23",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020259230",
-      "relatedActs": [
-        {
-          "code": "26REQ020259069",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020259069"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020182026",
-      "source": "KIMDIS",
-      "title": "Παροχή Υπηρεσιών Ωρίμανσης της Ενεργειακής Αναβάθμισης Οδοφωτισμού του Δήμου Σιντικής",
-      "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΚΕΝΤΡΙΚΗΣ ΜΑΚΕΔΟΝΙΑΣ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72314000-9",
-        "72322000-8",
-        "72316000-3"
-      ],
-      "value": 91622,
-      "currency": "EUR",
-      "deadline": "2026-12-02",
-      "publicationDate": "2026-11-12",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020182026",
-      "relatedActs": [
-        {
-          "code": "26REQ019290998",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ019290998"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020303378",
-      "source": "KIMDIS",
-      "title": "Πρόσκληση υποβολής προσφοράς για την υπηρεσία Συντήρησης εφαρμογών λογισμικού",
-      "buyer": "ΔΗΜΟΤΙΚΟ ΛΙΜΕΝΙΚΟ ΤΑΜΕΙΟ ΙΕΡΑΠΕΤΡΑΣ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72261000-2",
-        "80533100-0"
-      ],
-      "value": 4397.54,
-      "currency": "EUR",
-      "deadline": "2026-12-02",
-      "publicationDate": "2026-11-27",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020303378",
-      "relatedActs": [
-        {
-          "code": "26REQ020269885",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020269885"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020300513",
-      "source": "KIMDIS",
-      "title": "ΕΦΑΡΜΟΓΗ ΔΙΑΧΕΙΡΙΣΗΣ ΓΙΑ ΤΙΣ ΔΙΑΔΙΚΑΣΙΕΣ ΒΕΒΑΙΩΣΗΣ ΕΣΟΔΩΝ ΤΗΣ Δ.Ε.Υ.Α. ΓΡΕΒΕΝΩΝ",
-      "buyer": "ΔΗΜΟΤΙΚΗ ΕΠΙΧΕΙΡΗΣΗ ΥΔΡΕΥΣΗΣ ΑΠΟΧΕΤΕΥΣΗΣ (Δ.Ε.Υ.Α.) ΓΡΕΒΕΝΩΝ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72261000-2"
-      ],
-      "value": 3507.96,
-      "currency": "EUR",
-      "deadline": "2026-12-02",
-      "publicationDate": "2026-11-27",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020300513",
-      "relatedActs": [
-        {
-          "code": "26REQ020300331",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020300331"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020292138",
-      "source": "KIMDIS",
-      "title": "Πρόσκληση υποβολής προσφοράς για την παροχή υπηρεσιών συντήρησης, αναβάθμισης και παραμετροποίησης υφιστάμενων συστημάτων διαχείρισης μισθοδοσίας",
-      "buyer": "ΥΠΟΥΡΓΕΙΟ ΠΕΡΙΒΑΛΛΟΝΤΟΣ ΚΑΙ ΕΝΕΡΓΕΙΑΣ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72261000-2"
-      ],
-      "value": 35960,
-      "currency": "EUR",
-      "deadline": "2026-12-02",
-      "publicationDate": "2026-11-26",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020292138",
-      "relatedActs": [
-        {
-          "code": "26REQ020284114",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020284114"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020299143",
-      "source": "KIMDIS",
-      "title": "Μετάπτωση της Ψηφιακής Βιβλιοθήκης Exploral σε περιβάλλον Omeka",
-      "buyer": "ΔΗΜΟΣΙΑ ΒΙΒΛΙΟΘΗΚΗ ΚΟΝΙΤΣΑΣ (ΚΕΝΤΡΙΚΗ)",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72262000-9"
-      ],
-      "value": 6000,
-      "currency": "EUR",
-      "deadline": "2026-12-02",
-      "publicationDate": "2026-11-27",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020299143",
-      "relatedActs": [
-        {
-          "code": "26REQ020292347",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020292347"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020305268",
-      "source": "KIMDIS",
-      "title": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΑΣ ΓΙΑ ΥΠΗΡΕΣΙΕΣ ΣΥΝΤΗΡΗΣΗΣ ΚΑΙ ΑΝΑΒΑΘΜΙΣΗΣ ΤΟΥ ΗΛΕΚΤΡΟΝΙΚΟΥ ΠΡΩΤΟΚΟΛΛΟΥ ΤΟΥ ΠΡΑΣΙΝΟΥ ΤΑΜΕΙΟΥ ΓΙΑ ΕΝΑ (1) ΕΤΟΣ",
-      "buyer": "ΠΡΑΣΙΝΟ ΤΑΜΕΙΟ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72267000-4",
-        "72252000-6"
-      ],
-      "value": 37100.8,
-      "currency": "EUR",
-      "deadline": "2026-12-02",
-      "publicationDate": "2026-11-27",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020305268",
-      "relatedActs": [
-        {
-          "code": "26REQ020300838",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020300838"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020289324",
-      "source": "KIMDIS",
-      "title": "Για την ανάθεση των Υπηρεσιών Συντήρησης και Υποστήριξης του Πληροφοριακού συστήματος Αιμοδοσίας \"e-AIMA\" που λειτουργεί στο τμήμα Αιμοδοσίας του Νοσοκομείου, για χρονικό διάστημα ενός (1) έτους",
-      "buyer": "ΠΕΡ.ΓΕΝ. ΝΟΣΟΚΟΜΕΙΟ ΝΟΣΗΜΑΤΩΝ ΘΩΡΑΚΑ ΑΘΗΝΩΝ 'Η ΣΩΤΗΡΙΑ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72267000-4"
-      ],
-      "value": 10033.72,
-      "currency": "EUR",
-      "deadline": "2026-12-02",
-      "publicationDate": "2026-11-26",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020289324",
-      "relatedActs": []
-    },
-    {
-      "id": "KIMDIS-26PROC020279556",
-      "source": "KIMDIS",
-      "title": "Τεχνική υποστήριξη τηλεμετρίας Δήμου Σίφνου",
-      "buyer": "ΔΗΜΟΣ ΣΙΦΝΟΥ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72267000-4"
-      ],
-      "value": 37200,
-      "currency": "EUR",
-      "deadline": "2026-12-02",
-      "publicationDate": "2026-11-25",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020279556",
-      "relatedActs": [
-        {
-          "code": "26REQ020278876",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020278876"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020296825",
-      "source": "KIMDIS",
-      "title": "ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΕΡΓΑΣΙΕΣ ΕΠΕΚΤΑΣΗΣ GALAXY TICKETING ΜΕ ΛΕΙΤΟΥΡΓΙΚΟΤΗΤΑ ΕΚΔΟΣΗΣ ΤΙΜΟΛΟΓΙΩΝ ΚΑΙ ΔΙΑΣΥΝΔΕΣΗ SIGN PRO ΤΟΥ ΑΜΘ",
-      "buyer": "ΑΡΧΑΙΟΛΟΓΙΚΟ ΜΟΥΣΕΙΟ ΘΕΣΣΑΛΟΝΙΚΗΣ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72263000-6",
-        "72268000-1"
-      ],
-      "value": 3500,
-      "currency": "EUR",
-      "deadline": "2026-12-02",
-      "publicationDate": "2026-11-27",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020296825",
-      "relatedActs": [
-        {
-          "code": "26REQ020278135",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020278135"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020287905",
-      "source": "KIMDIS",
-      "title": "Πρόσκληση για την υποβολή προσφοράς για ανανέωση άδειας και υποστήριξη συστήματος AI",
-      "buyer": "ΟΡΓΑΝΙΣΜΟΣ ΑΣΤΙΚΩΝ ΣΥΓΚΟΙΝΩΝΙΩΝ ΑΘΗΝΩΝ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72000000-5"
-      ],
-      "value": 19344,
-      "currency": "EUR",
-      "deadline": "2026-12-03",
-      "publicationDate": "2026-11-26",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020287905",
-      "relatedActs": [
-        {
-          "code": "26REQ020237377",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020237377"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020302937",
-      "source": "KIMDIS",
-      "title": "ΠΡΟΣΚΛΗΣΗ ΕΚΔΗΛΩΣΗΣ ΕΝΔΙΑΦΕΡΟΝΤΟΣ  Για σύναψη σύμβασης προμήθειας web εφαρμογής  και σχετικών υπηρεσιών ",
-      "buyer": "ΚΕΝΤΡΟ ΤΕΚΜΗΡΙΩΣΗΣ ΚΑΙ ΚΟΣΤΟΛΟΓΗΣΗΣ ΝΟΣΟΚΟΜΕΙΑΚΩΝ ΥΠΗΡΕΣΙΩΝ  ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72263000-6",
-        "72212000-4",
-        "72230000-6"
-      ],
-      "value": 29760,
-      "currency": "EUR",
-      "deadline": "2026-12-03",
-      "publicationDate": "2026-11-27",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020302937",
-      "relatedActs": [
-        {
-          "code": "26REQ020300662",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020300662"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020288206",
-      "source": "KIMDIS",
-      "title": "ΣΥΝΤΗΡΗΣΗ ΚΑΙ ΑΝΑΒΑΘΜΙΣΗ ΦΟΡΤΙΣΤΩΝ ΗΛΕΚΤΡΟΚΙΝΗΤΩΝ ΟΧΗΜΑΤΩΝ",
-      "buyer": "ΔΗΜΟΣ ΡΟΔΟΥ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72212000-4",
-        "72315000-6",
-        "30123200-9"
-      ],
-      "value": 35960.01,
-      "currency": "EUR",
-      "deadline": "2026-12-03",
-      "publicationDate": "2026-11-26",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020288206",
-      "relatedActs": [
-        {
-          "code": "26REQ020285047",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020285047"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020294121",
-      "source": "KIMDIS",
-      "title": "ΠΡΟΣΚΛΗΣΗ ΣΕ ΔΙΑΠΡΑΓΜΑΤΕΥΣΗ ΑΝΑΦΟΡΙΚΑ «Συντήρηση εφαρμογών του πληροφοριακού συστήματος του νοσοκομείου»",
-      "buyer": "ΠΡΩΤΟ ΓΕΝ. ΝΟΣ. ΘΕΣ/ΝΙΚΗΣ «ΑΓΙΟΣ ΠΑΥΛΟΣ»",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72261000-2"
-      ],
-      "value": 163266.63,
-      "currency": "EUR",
-      "deadline": "2026-12-03",
-      "publicationDate": "2026-11-26",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020294121",
-      "relatedActs": [
-        {
-          "code": "26REQ020293107",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020293107"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020257076",
-      "source": "KIMDIS",
-      "title": "ΑΜΟΙΒΕΣ ΥΠΟΣΤΗΡΙΞΗΣ ΛΟΓΙΣΜΙΚΟΥ",
-      "buyer": "ΔΗΜΟΤΙΚΗ ΕΠΙΧΕΙΡΗΣΗ ΥΔΡΕΥΣΗΣ ΑΠΟΧΕΤΕΥΣΗΣ ΠΥΛΟΥ (Δ.Ε.Υ.Α.Π.)",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72261000-2"
-      ],
-      "value": 17397.2,
-      "currency": "EUR",
-      "deadline": "2026-12-03",
-      "publicationDate": "2026-11-23",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020257076",
-      "relatedActs": [
-        {
-          "code": "26REQ020212379",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020212379"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020307336",
-      "source": "KIMDIS",
-      "title": "ΕΡΓΑΣΙΕΣ ΤΟΥ ΠΡΟΓΡΑΜΜΑΤΟΣ ΜΙΣΘΟΔΟΣΙΑΣ BEST",
-      "buyer": "ΔΗΜΟΣ ΑΓΙΑΣ ΠΑΡΑΣΚΕΥΗΣ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72267000-4",
-        "79211110-0"
-      ],
-      "value": 6324,
-      "currency": "EUR",
-      "deadline": "2026-12-03",
-      "publicationDate": "2026-11-30",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020307336",
-      "relatedActs": [
-        {
-          "code": "26REQ020216440",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020216440"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020290698",
-      "source": "KIMDIS",
-      "title": "Επέκταση εφαρμογής «Demos365» των Παιδικών Σταθμών, των Αθλητικών κέντρων και την προσθήκη των ΚΔΑΠ",
-      "buyer": "ΔΗΜΟΣ ΚΑΛΛΙΘΕΑΣ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72267000-4"
-      ],
-      "value": 6076,
-      "currency": "EUR",
-      "deadline": "2026-12-03",
-      "publicationDate": "2026-11-26",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020290698",
-      "relatedActs": [
-        {
-          "code": "26REQ020270994",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020270994"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020277044",
-      "source": "KIMDIS",
-      "title": "Πρόσκληση υποβολής προσφοράς για την Συντήρηση Και Υποστήριξη Εφαρμογής Λογισμικου Διαχείρισης Δημοτικών Σφαγείων της PCSOFT",
-      "buyer": "ΔΗΜΟΣ ΟΡΕΣΤΙΑΔΑΣ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72267000-4"
-      ],
-      "value": 1798,
-      "currency": "EUR",
-      "deadline": "2026-12-03",
-      "publicationDate": "2026-11-25",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020277044",
-      "relatedActs": [
-        {
-          "code": "26REQ020272426",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020272426"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020264596",
-      "source": "KIMDIS",
-      "title": "ΒΑΣΙΚΕΣ ΑΝΑΒΑΘΜΙΣΕΙΣ  ΚΑΙ ΤΕΧΝΙΚΗ ΥΠΟΣΤΗΡΙΞΗ ΤΟΥ ΛΟΓΙΣΜΙΚΟΥ SUCCESSFUL MARINE ΚΑΙ SUCCESSFUL MARINE ΑPP 2027",
-      "buyer": "ΔΗΜΟΤΙΚΟ ΛΙΜΕΝΙΚΟ ΤΑΜΕΙΟ ΜΗΛΟΥ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72267000-4",
-        "63121000-3"
-      ],
-      "value": 4624,
-      "currency": "EUR",
-      "deadline": "2026-12-03",
-      "publicationDate": "2026-11-24",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020264596",
-      "relatedActs": [
-        {
-          "code": "26REQ020263436",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020263436"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020274896",
-      "source": "KIMDIS",
-      "title": "Πρόσκληση για ανάθεση παροχής υπηρεσιών δημιουργίας διαδικτυακού λογισμικού για τις ανάγκες της ΣΔΣΤΕ",
-      "buyer": "ΣΙΒΙΤΑΝΙΔΕΙΟΣ ΔΗΜΟΣΙΑ ΣΧΟΛΗ ΤΕΧΝΩΝ ΚΑΙ ΕΠΑΓΓΕΛΜΑΤΩΝ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72000000-5"
-      ],
-      "value": 11408,
-      "currency": "EUR",
-      "deadline": "2026-12-04",
-      "publicationDate": "2026-11-25",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020274896",
-      "relatedActs": [
-        {
-          "code": "26REQ020219924",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020219924"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020254085",
-      "source": "KIMDIS",
-      "title": "ΠΡΟΣΚΛΗΣΗ ΥΠΒΟΛΗΣ ΠΡΟΣΦΟΡΑΣ ΓΙΑ ΤΗΝ \"ΠΡΟΜΗΘΕΙΑ ΛΟΓΙΣΜΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ & ΥΠΗΡΕΣΙΩΝ ΥΛΟΠΟΙΗΣΗΣ\" ",
-      "buyer": "ΑΝΑΤΟΛΙΚΗ ΑΕ ΑΝΑΠΤΥΞΙΑΚΟΣ ΟΡΓΑΝΙΣΜΟΣ ΤΟΠΙΚΗΣ ΑΥΤΟΔΙΟΙΚΗΣΗΣ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "48000000-8",
-        "72000000-5",
-        "72267000-4"
-      ],
-      "value": 20943.6,
-      "currency": "EUR",
-      "deadline": "2026-12-04",
-      "publicationDate": "2026-11-23",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020254085",
-      "relatedActs": [
-        {
-          "code": "26REQ020234369",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020234369"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020254346",
-      "source": "KIMDIS",
-      "title": "Παράταση & Οίκοθεν_Διακήρυξη_Ψηφιακός Συμπαραστάτης των χρηστών ψηφιακών υπηρεσιών του Ελληνικού Κτηματολογίου",
-      "buyer": "ΕΛΛΗΝΙΚΟ ΚΤΗΜΑΤΟΛΟΓΙΟ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "48000000-8",
-        "72246000-1",
-        "30230000-0",
-        "72268000-1",
-        "75120000-3",
-        "79341100-7",
-        "79341400-0",
-        "79340000-9",
-        "79411000-8",
-        "72224000-1"
-      ],
-      "value": 3739003.74,
-      "currency": "EUR",
-      "deadline": "2026-12-04",
-      "publicationDate": "2026-11-23",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020254346",
-      "relatedActs": [
-        {
-          "code": "26REQ020005506",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020005506"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020253972",
-      "source": "KIMDIS",
-      "title": "Παράταση & Οίκοθεν_Προκήρυξη_Ψηφιακός Συμπαραστάτης των χρηστών ψηφιακών υπηρεσιών του Ελληνικού Κτηματολογίου",
-      "buyer": "ΕΛΛΗΝΙΚΟ ΚΤΗΜΑΤΟΛΟΓΙΟ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72224000-1",
-        "79411000-8",
-        "79340000-9",
-        "79341100-7",
-        "79341400-0",
-        "48000000-8",
-        "72246000-1",
-        "30230000-0",
-        "75120000-3",
-        "72268000-1"
-      ],
-      "value": 3739003.74,
-      "currency": "EUR",
-      "deadline": "2026-12-04",
-      "publicationDate": "2026-11-23",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020253972",
-      "relatedActs": [
-        {
-          "code": "26REQ020005506",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020005506"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020104802",
-      "source": "KIMDIS",
-      "title": "Διακήρυξη Ηλεκτρονικού Ανοικτού Διαγωνισμού άνω των ορίων με τίτλο  «Ανάπτυξη Οικοσυστήματος FINTECH στην Ελλάδα»",
-      "buyer": "ΟΙΚΟΝΟΜΙΚΟ ΕΠΙΜΕΛΗΤΗΡΙΟ ΕΛΛΑΔΟΣ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "79111000-5",
-        "79340000-9",
-        "79410000-1",
-        "66171000-9",
-        "79341200-8",
-        "92111210-7",
-        "79341400-0",
-        "79341000-6",
-        "72413000-8",
-        "72000000-5"
-      ],
-      "value": 7688000,
-      "currency": "EUR",
-      "deadline": "2026-12-04",
-      "publicationDate": "2026-11-02",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020104802",
-      "relatedActs": [
-        {
-          "code": "26REQ020104727",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020104727"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020104761",
-      "source": "KIMDIS",
-      "title": "Προκήρυξη  \"Ανάπτυξη Οικοσυστήματος FINTECH στην Ελλάδα\" δημοσιευμένη στην Υπηρεσία Εκδόσεων της Ευρωπαϊκής Ένωσης ",
-      "buyer": "ΟΙΚΟΝΟΜΙΚΟ ΕΠΙΜΕΛΗΤΗΡΙΟ ΕΛΛΑΔΟΣ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "92111210-7",
-        "79341200-8",
-        "72413000-8",
-        "79340000-9",
-        "72000000-5",
-        "79111000-5",
-        "79410000-1",
-        "79341000-6",
-        "66171000-9",
-        "79341400-0"
-      ],
-      "value": 7688000,
-      "currency": "EUR",
-      "deadline": "2026-12-04",
-      "publicationDate": "2026-11-02",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020104761",
-      "relatedActs": [
-        {
-          "code": "26REQ020104727",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020104727"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020300334",
-      "source": "KIMDIS",
-      "title": "Πρόσκληση υποβολής προσφοράς με αντικείμενο: «Δημιουργία Ψηφιακής Πλατφόρμας για τη διαδικασία υποβολής αναφορών και παραβάσεων στο πλαίσιο των Ν.4990/2022 και Ν.4808/2021»",
-      "buyer": "ΡΥΘΜΙΣΤΙΚΗ ΑΡΧΗ ΑΠΟΒΛΗΤΩΝ ΕΝΕΡΓΕΙΑΣ ΚΑΙ ΥΔΑΤΩΝ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72230000-6"
-      ],
-      "value": 24800,
-      "currency": "EUR",
-      "deadline": "2026-12-04",
-      "publicationDate": "2026-11-27",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020300334",
-      "relatedActs": [
-        {
-          "code": "26REQ020280111",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020280111"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020286864",
-      "source": "KIMDIS",
-      "title": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΟΙΚΟΝΟΜΙΚΗΣ ΠΡΟΣΦΟΡΑΣ",
-      "buyer": "ΥΠΟΥΡΓΕΙΟ ΕΘΝΙΚΗΣ ΑΜΥΝΑΣ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72230000-6"
-      ],
-      "value": 4931.98,
-      "currency": "EUR",
-      "deadline": "2026-12-04",
-      "publicationDate": "2026-11-26",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020286864",
-      "relatedActs": []
-    },
-    {
-      "id": "KIMDIS-26PROC020316193",
-      "source": "KIMDIS",
-      "title": "Πρόσκληση υποβολής προσφοράς: «παροχής υπηρεσιών για υπηρεσίες παραμετροποίησης λογισμικού προγράμματος λογιστικού & ωρών υποστήριξης».",
-      "buyer": "ΕΘΝΙΚΟ ΑΘΛΗΤΙΚΟ ΚΕΝΤΡΟ ΝΕΟΤΗΤΑΣ ' ΑΓ. ΚΟΣΜΑ'",
-      "buyerCountry": "GR",
-      "cpv": [
-        "48600000-4",
-        "72261000-2"
-      ],
-      "value": 6968.8,
-      "currency": "EUR",
-      "deadline": "2026-12-04",
-      "publicationDate": "2026-11-30",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020316193",
-      "relatedActs": [
-        {
-          "code": "26REQ020308523",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020308523"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020306853",
-      "source": "KIMDIS",
-      "title": "ΣΥΝΤΡΗΣΗ ΕΦΑΡΜΟΓΗΣ - ΛΟΓΙΣΜΙΚΟΥ ΕΛΑΙΟΤΡΙΒΕΙΟΥ ",
-      "buyer": "ΔΗΜΟΣ ΦΟΥΡΝΩΝ ΚΟΡΣΕΩΝ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72261000-2"
-      ],
-      "value": 719.2,
-      "currency": "EUR",
-      "deadline": "2026-12-04",
-      "publicationDate": "2026-11-29",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020306853",
-      "relatedActs": [
-        {
-          "code": "26REQ020306848",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020306848"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020263336",
-      "source": "KIMDIS",
-      "title": "Πρόσκληση για διαπραγμάτευση χωρίς προηγούμενη δημοσίευση ,άρθρο 32 παρ. 2β, περίπτωση γγ του Ν.4412/2016",
-      "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΔΥΤΙΚΗΣ ΕΛΛΑΔΑΣ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "48443000-5",
-        "72261000-2"
-      ],
-      "value": 231210.4,
-      "currency": "EUR",
-      "deadline": "2026-12-04",
-      "publicationDate": "2026-11-24",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020263336",
-      "relatedActs": [
-        {
-          "code": "26REQ020115526",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020115526"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020293771",
-      "source": "KIMDIS",
-      "title": "Πρόσκληση υποβολής προσφοράς για την Παροχή υπηρεσιών συντήρησης, τηλεπικοινωνιακής σύνδεσης και υποστήριξης λειτουργίας συστήματος αισθητήρων μέτρησης στάθμης δεξαμενών καυσίμων σε κτίρια ευθύνης του",
-      "buyer": "ΔΗΜΟΣ ΟΡΕΣΤΙΑΔΑΣ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "50411000-9",
-        "72318000-7",
-        "72267000-4"
-      ],
-      "value": 10872.41,
-      "currency": "EUR",
-      "deadline": "2026-12-04",
-      "publicationDate": "2026-11-26",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020293771",
-      "relatedActs": [
-        {
-          "code": "26REQ020285074",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020285074"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020286057",
-      "source": "KIMDIS",
-      "title": "Συντήρηση, τεχνική υποστήριξη και αναβάθμιση εφαρμογής my Glyfada",
-      "buyer": "ΔΗΜΟΣ ΓΛΥΦΑΔΑΣ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72267000-4"
-      ],
-      "value": 19840,
-      "currency": "EUR",
-      "deadline": "2026-12-04",
-      "publicationDate": "2026-11-26",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020286057",
-      "relatedActs": [
-        {
-          "code": "26REQ020277347",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020277347"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020266349",
-      "source": "KIMDIS",
-      "title": "ΑΝΑΝΕΩΣΗ ΛΟΓΙΣΜΙΚΟΥ ΣΥΣΤΗΜΑΤΟΣ ΕΝΗΜΕΡΩΣΗΣ ΛΙΜΕΝΑ ΑΔΑΜΑΝΤΑ 2027",
-      "buyer": "ΔΗΜΟΤΙΚΟ ΛΙΜΕΝΙΚΟ ΤΑΜΕΙΟ ΜΗΛΟΥ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72267000-4"
-      ],
-      "value": 3596,
-      "currency": "EUR",
-      "deadline": "2026-12-04",
-      "publicationDate": "2026-11-24",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020266349",
-      "relatedActs": [
-        {
-          "code": "26REQ020265497",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020265497"
-        }
-      ]
-    },
     {
       "id": "KIMDIS-26PROC020307161",
       "source": "KIMDIS",
@@ -1315,10 +82,10 @@
       "buyer": "ΔΗΜΟΣ ΛΥΚΟΒΡΥΣΗΣ - ΠΕΥΚΗΣ",
       "buyerCountry": "GR",
       "cpv": [
-        "72261000-2",
-        "72220000-3",
+        "72267000-4",
         "72266000-7",
-        "72267000-4"
+        "72220000-3",
+        "72261000-2"
       ],
       "value": 28117,
       "currency": "EUR",
@@ -1376,6 +143,71 @@
       ]
     },
     {
+      "id": "KIMDIS-26PROC020326798",
+      "source": "KIMDIS",
+      "title": "ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΥΠΟΒΟΛΗ ΠΡΟΣΦΟΡΑΣ ΓΙΑ ΣΥΝΔΡΟΜΗΤΙΚΗ ΔΙΑΘΕΣΗ ΝΕΩΝ ΕΚΔΟΣΕΩΝ ΚΑΙ ΑΝΑΒΑΘΜΙΣΕΩΝ ΕΦΑΡΜΟΓΩΝ ΜΗΧΑΝΟΓΡΑΦΗΣΗΣ «Q-PRIME» ΚΑΙ «STAFF 6» ΚΑΙ ΠΑΡΟΧΗ ΕΞΕΙΔΙΚΕΥΜΕΝΩΝ ΥΠΗΡΕΣΙΩΝ ΠΑΡΑΜΕΤΡΟΠΟΙΗΣΗΣ, ΣΥΜΒΟΥΛΕΥ",
+      "buyer": "ΔΗΜΟΣ ΜΑΡΚΟΠΟΥΛΟΥ ΜΕΣΟΓΑΙΑΣ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72261000-2"
+      ],
+      "value": 32971.6,
+      "currency": "EUR",
+      "deadline": "2026-12-06",
+      "publicationDate": "2026-12-01",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020326798",
+      "relatedActs": [
+        {
+          "code": "26REQ020324630",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020324630"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020320892",
+      "source": "KIMDIS",
+      "title": "ΠΡΟΣΚΛΗΣΗ ΠΡΟΣΦΟΡΑΣ ΓΙΑ ΑΝΑΝΕΩΣΗ ΣΥΝΔΡΟΜΗΤΙΚΩΝ ΥΠΗΡΕΣΙΩΝ, ΣΥΝΤΗΡΗΣΗ ΚΑΙ ΥΠΟΣΤΗΡΙΞΗ ΤΟΥ ΠΛΗΡΟΦΟΡΙΑΚΟΥ ΣΥΣΤΗΜΑΤΟΣ GALAXY TOY ΠΩΛΗΤΗΡΙΟΥ ΓΙΑ ΤΗΝ ΠΕΡΙΟΔΟ 2026-2027",
+      "buyer": "ΑΡΧΑΙΟΛΟΓΙΚΟ ΜΟΥΣΕΙΟ ΘΕΣΣΑΛΟΝΙΚΗΣ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72268000-1",
+        "80533100-0",
+        "72261000-2"
+      ],
+      "value": 4271.8,
+      "currency": "EUR",
+      "deadline": "2026-12-06",
+      "publicationDate": "2026-12-01",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020320892",
+      "relatedActs": [
+        {
+          "code": "26REQ020291073",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020291073"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020328767",
+      "source": "KIMDIS",
+      "title": "Εφαρμογή διασύνδεσης της Οικονομικής διαχείρισης του Δήμου Ύδρας μέσω της πλατφόρμας Ηλεκτρονικών κατασχετηρίων του GovHub",
+      "buyer": "ΔΗΜΟΣ ΥΔΡΑΣ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72262000-9"
+      ],
+      "value": 10000,
+      "currency": "EUR",
+      "deadline": "2026-12-06",
+      "publicationDate": "2026-12-01",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020328767",
+      "relatedActs": [
+        {
+          "code": "26REQ020328567",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020328567"
+        }
+      ]
+    },
+    {
       "id": "KIMDIS-26PROC020316180",
       "source": "KIMDIS",
       "title": "Παροχή υπηρεσίας με θέμα: «Ψηφιακές Διαδραστικές διαδρομές σύγχρονου πολιτισμού στον Δήμο Κόνιτσας». ",
@@ -1397,15 +229,233 @@
       ]
     },
     {
+      "id": "KIMDIS-26PROC020332982",
+      "source": "KIMDIS",
+      "title": "ΠΡΟΣΚΛΗΣΗ 46813/02-12-2026",
+      "buyer": "ΓΕΝΙΚΟ ΝΟΣΟΚΟΜΕΙΟ «ΕΛΕΝΑ ΒΕΝΙΖΕΛΟΥ-ΑΛΕΞΑΝΔΡΑ» ΟΡΓΑΝΙΚΗ ΜΟΝΑΔΑ ΑΛΕΞΑΝΔΡΑ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72200000-7"
+      ],
+      "value": 5786.66,
+      "currency": "EUR",
+      "deadline": "2026-12-07",
+      "publicationDate": "2026-12-02",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020332982",
+      "relatedActs": [
+        {
+          "code": "26REQ020332652",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020332652"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020339991",
+      "source": "KIMDIS",
+      "title": "Πρόσκληση υποβολής προσφοράς...Υπηρεσίες υποστήριξης για τη διαμόρφωση και οριστικοποίηση Τεύχους Διακήρυξης για το Έργο: “Παροχή κεντρικών υποδομών/υπηρεσιών...ΣΥΖΕΥΞΙΣ ΙΙ...ΑΠΔΕ",
+      "buyer": "ΚΟΙΝΩΝΙΑ ΤΗΣ ΠΛΗΡΟΦΟΡΙΑΣ ΑΕ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72224000-1"
+      ],
+      "value": 37200,
+      "currency": "EUR",
+      "deadline": "2026-12-07",
+      "publicationDate": "2026-12-02",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020339991",
+      "relatedActs": [
+        {
+          "code": "26REQ019187335",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ019187335"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020336406",
+      "source": "KIMDIS",
+      "title": "Πρόσκληση υποβολής προσφοράς καταγραφής ακίνητης περιουσίας",
+      "buyer": "ΔΗΜΟΣ ΑΓΙΟΥ ΕΥΣΤΡΑΤΙΟΥ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72316000-3"
+      ],
+      "value": 12400,
+      "currency": "EUR",
+      "deadline": "2026-12-07",
+      "publicationDate": "2026-12-02",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020336406",
+      "relatedActs": [
+        {
+          "code": "26REQ020335236",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020335236"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020341339",
+      "source": "KIMDIS",
+      "title": "Πρόσκληση Εκδήλωσης Ενδιαφέροντος για την παροχή Υπηρεσιών και εξοπλισμού του συστήματος ωρομέτρησης , καθ΄όλες τις ημέρες της εβδομάδας επί 24ωρου βάσεως [CPV: 31711310-9, σύστημα καταγραφής χρόνου π",
+      "buyer": "ΝΟΜ.ΓΕΝ. ΝΟΣΟΚΟΜΕΙΟ ΛΕΙΒΑΔΙΑΣ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72261000-2",
+        "31711310-9"
+      ],
+      "value": 5329.17,
+      "currency": "EUR",
+      "deadline": "2026-12-07",
+      "publicationDate": "2026-12-03",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020341339",
+      "relatedActs": [
+        {
+          "code": "26REQ020339115",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020339115"
+        },
+        {
+          "code": "26REQ020339229",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020339229"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020328745",
+      "source": "KIMDIS",
+      "title": "Ανανέωση υπηρεσιών Υποστήριξης της εφαρμογής της EPSILON NET για 1 έτος",
+      "buyer": "ΚΡΑΤΙΚΟ ΩΔΕΙΟ ΘΕΣΣΑΛΟΝΙΚΗΣ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72261000-2"
+      ],
+      "value": 1413.6,
+      "currency": "EUR",
+      "deadline": "2026-12-07",
+      "publicationDate": "2026-12-01",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020328745",
+      "relatedActs": [
+        {
+          "code": "26REQ020273875",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020273875"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020326403",
+      "source": "KIMDIS",
+      "title": "Πρόσκληση για την ανάδειξη αναδόχου της τεχνικής υποστήριξης και παροχή υπηρεσιών των εφαρμογών λογισμικού των Διοικητικο-Οικονομικών Υπηρεσιών του Ολοκληρωμένου Πληροφοριακού Συστήματος του Νοσοκομεί",
+      "buyer": "ΠΑΘΟΛΟΓΙΚΟ ΝΟΣ. ΑΘΗΝΩΝ ΣΠΗΛΙΟΠΟΥΛΕΙΟ «Η ΑΓΙΑ ΕΛΕΝΗ»",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72261000-2"
+      ],
+      "value": 25792,
+      "currency": "EUR",
+      "deadline": "2026-12-07",
+      "publicationDate": "2026-12-01",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020326403",
+      "relatedActs": [
+        {
+          "code": "26REQ020325185",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020325185"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020325052",
+      "source": "KIMDIS",
+      "title": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΟΙΚΟΝΟΜΙΚΗΣ ΠΡΟΣΦΟΡΑΣ - Παροχή υπηρεσιών συντήρησης, τεχνικής υποστήριξης και φιλοξενίας του ιστοχώρου και των microsites του EAM καθώς και διαχείριση των Μέσων Κοινωνικής Δικτύωσης",
+      "buyer": "ΕΘΝΙΚΟ ΑΡΧΑΙΟΛΟΓΙΚΟ ΜΟΥΣΕΙΟ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "79340000-9",
+        "72400000-4",
+        "72415000-2",
+        "72261000-2"
+      ],
+      "value": 37200,
+      "currency": "EUR",
+      "deadline": "2026-12-07",
+      "publicationDate": "2026-12-01",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020325052",
+      "relatedActs": [
+        {
+          "code": "26REQ020240317",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020240317"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020323873",
+      "source": "KIMDIS",
+      "title": "ΠΡΟΜΗΘΕΙΑ ΥΠΗΡΕΣΙΩΝ ΥΠΟΣΤΗΡΙΞΗΣ ΠΛΗΡΟΦΟΡΙΑΚΩΝ ΣΥΣΤΗΜΑΤΩΝ MICROSOFT",
+      "buyer": "ΕΛΛΗΝΙΚΗ ΑΕΡΟΠΟΡΙΚΗ ΒΙΟΜΗΧΑΝΙΑ (Ε.Α.Β.) Α.Ε. (N.43/1975)",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72261000-2"
+      ],
+      "value": 22320,
+      "currency": "EUR",
+      "deadline": "2026-12-07",
+      "publicationDate": "2026-12-01",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020323873",
+      "relatedActs": [
+        {
+          "code": "26REQ020227999",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020227999"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020322248",
+      "source": "KIMDIS",
+      "title": "Ανανέωση υπηρεσιών Υποστήριξης των Εφαρμογών της OTS για 1 έτος",
+      "buyer": "ΚΡΑΤΙΚΟ ΩΔΕΙΟ ΘΕΣΣΑΛΟΝΙΚΗΣ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72261000-2"
+      ],
+      "value": 4005.2,
+      "currency": "EUR",
+      "deadline": "2026-12-07",
+      "publicationDate": "2026-12-01",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020322248",
+      "relatedActs": [
+        {
+          "code": "26REQ020268529",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020268529"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020321595",
+      "source": "KIMDIS",
+      "title": "ΠΡΟΣΚΛΗΣΗ ΣΥΛΛΟΓΗΣ ΠΡΟΣΦΟΡΩΝ ΓΙΑ ΤΗΝ ΕΤΗΣΙΑ ΣΥΝΤΗΡΗΣΗ-ΥΠΟΣΤΗΡΙΞΗ ΤΟΥ ΕΚΛΟΓΙΚΟΥ ΠΡΟΓΡΑΜΜΑΤΟΣ ΤΟΥ ΑΡΕΙΟΥ ΠΑΓΟΥ ΑΠΟ 01/01/2027-31/12/2027",
+      "buyer": "ΑΡΕΙΟΣ ΠΑΓΟΣ (ΑΠ)",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72261000-2"
+      ],
+      "value": 18990,
+      "currency": "EUR",
+      "deadline": "2026-12-07",
+      "publicationDate": "2026-12-01",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020321595",
+      "relatedActs": [
+        {
+          "code": "26REQ020297529",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020297529"
+        }
+      ]
+    },
+    {
       "id": "KIMDIS-26PROC020315785",
       "source": "KIMDIS",
       "title": "Πρόσκληση εκδήλωσης ενδιαφέροντος υποβολής οικονομικής προσφοράς για υπηρεσίες συντήρησης της ιστοσελίδας της ΕΦΑ Ευβοίας, ανανέωσης URL (domain) και δέσμευσης χώρου (hosting), οικονομικού έτους 2027 ",
       "buyer": "ΥΠΟΥΡΓΕΙΟ ΠΟΛΙΤΙΣΜΟΥ",
       "buyerCountry": "GR",
       "cpv": [
+        "72212224-5",
         "72261000-2",
-        "72420000-0",
-        "72212224-5"
+        "72420000-0"
       ],
       "value": 2999.99,
       "currency": "EUR",
@@ -1489,8 +539,8 @@
       "buyer": "ΕΘΝΙΚΟΣ ΟΡΓΑΝΙΣΜΟΣ ΔΗΜΟΣΙΑΣ ΥΓΕΙΑΣ ΕΟΔΥ",
       "buyerCountry": "GR",
       "cpv": [
-        "72267000-4",
-        "72261000-2"
+        "72261000-2",
+        "72267000-4"
       ],
       "value": 35712,
       "currency": "EUR",
@@ -1505,23 +555,126 @@
       ]
     },
     {
-      "id": "KIMDIS-26PROC020249454",
+      "id": "KIMDIS-26PROC020320045",
       "source": "KIMDIS",
-      "title": "10/ΚΔ/2026 Τροποιητική Διακήρυξη Ηλεκτρονικού Ανοικτού (Διεθνούς) Άνω των Ορίων Διαγωνισμού του Έργου «Παροχή ολοκληρωμένων Λύσεων Κυβερνοασφάλειας προς την εταιρία Ελληνικά Αμυντικά Συστήματα ΑΕΒΕ (Ε",
-      "buyer": "ΕΛΛΗΝΙΚΑ ΑΜΥΝΤΙΚΑ ΣΥΣΤΗΜΑΤΑ  ΑΒΕΕ",
+      "title": "Πρόσκληση Εκδήλωσης Ενδιαφέροντος Ηλεκτρονική διασύνδεση της εφαρμογής Odeon της εταιρείας ΔΥΝΑΜΙΚΗ με την βάση της Οικονομικής υπηρεσίας του Δήμου Ηρακλείου της εταιρείας OTS",
+      "buyer": "ΔΗΜΟΣ ΗΡΑΚΛΕΙΟΥ (ΚΡΗΤΗΣ)",
       "buyerCountry": "GR",
       "cpv": [
-        "80533100-0",
-        "72500000-0",
-        "72261000-2",
-        "48000000-8"
+        "72262000-9"
       ],
-      "value": 1833712,
+      "value": 15004,
       "currency": "EUR",
       "deadline": "2026-12-07",
-      "publicationDate": "2026-11-20",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020249454",
+      "publicationDate": "2026-12-01",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020320045",
+      "relatedActs": [
+        {
+          "code": "26REQ020031179",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020031179"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020339185",
+      "source": "KIMDIS",
+      "title": "Εργασίες συντήρησης λογισμικού του Συνδέσμου ",
+      "buyer": "ΣΥΝΔΕΣΜΟΣ ΚΟΙΝΩΝΙΚΗΣ ΠΡΟΣΤΑΣΙΑΣ ΚΑΙ ΑΛΛΗΛΕΓΓΥΗΣ ΔΗΜΩΝ ΜΥΤΙΛΗΝΗΣ ΚΑΙ ΔΥΤΙΚΗΣ ΛΕΣΒΟΥ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72267000-4"
+      ],
+      "value": 2500,
+      "currency": "EUR",
+      "deadline": "2026-12-07",
+      "publicationDate": "2026-12-02",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020339185",
       "relatedActs": []
+    },
+    {
+      "id": "KIMDIS-26PROC020338905",
+      "source": "KIMDIS",
+      "title": "Πρόσκληση υποβολής προσφοράς για την ανάθεση σύμβασης παροχής υπηρεσιών συντήρησης ιστότοπου Μουσείου Ακρόπολης",
+      "buyer": "ΜΟΥΣΕΙΟ ΑΚΡΟΠΟΛΗΣ (Ν.3711/2008)",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72267000-4"
+      ],
+      "value": 8035.2,
+      "currency": "EUR",
+      "deadline": "2026-12-07",
+      "publicationDate": "2026-12-02",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020338905",
+      "relatedActs": [
+        {
+          "code": "26REQ020311189",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020311189"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020335443",
+      "source": "KIMDIS",
+      "title": "ΣΥΝΤΗΡΗΣΗ ΚΑΙ ΤΕΧΝΙΚΗ ΥΠΟΣΤΗΡΙΞΗ ΠΡΟΓΡΑΜΜΑΤΩΝ ΛΟΓΙΣΜΙΚΟΥ Η/Υ ΚΑΙ ΕΚΤΥΠΩΤΩΝ Κ.Λ.Π. ΜΕΤΑ ΤΩΝ ΑΝΤΑΛΛΑΚΤΙΚΩΝ ΤΟΥΣ ΓΙΑ ΤΗΝ  Α/ΘΜΙΑ ΚΑΙ Β/ΘΜΙΑ ΕΚΠΑΙΔΕΥΣΗ",
+      "buyer": "ΔΗΜΟΣ ΣΑΡΩΝΙΚΟΥ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "30124000-4",
+        "72267000-4"
+      ],
+      "value": 33870.3,
+      "currency": "EUR",
+      "deadline": "2026-12-07",
+      "publicationDate": "2026-12-02",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020335443",
+      "relatedActs": [
+        {
+          "code": "26REQ020324184",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020324184"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020332137",
+      "source": "KIMDIS",
+      "title": "Ετήσια συντήρηση, ενημέρωση και τεχνική υποστήριξη των υφιστάμενων εφαρμογών λογισμικού της εταιρείας 4Μ Α.Ε.",
+      "buyer": "ΔΗΜΟΣ ΝΙΚΑΙΑΣ - ΑΓΙΟΥ Ι. ΡΕΝΤΗ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72267000-4"
+      ],
+      "value": 3273.6,
+      "currency": "EUR",
+      "deadline": "2026-12-07",
+      "publicationDate": "2026-12-02",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020332137",
+      "relatedActs": [
+        {
+          "code": "26REQ020202562",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020202562"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020321592",
+      "source": "KIMDIS",
+      "title": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΩΝ_Τακτική συντήρηση και αναβάθμιση Σύστηματος Οικονομικής διαχείρισης",
+      "buyer": "ΕΘΝΙΚΟ ΙΔΡΥΜΑ ΕΡΕΥΝΩΝ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72267000-4"
+      ],
+      "value": 9480.79,
+      "currency": "EUR",
+      "deadline": "2026-12-07",
+      "publicationDate": "2026-12-01",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020321592",
+      "relatedActs": [
+        {
+          "code": "26REQ020300045",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020300045"
+        }
+      ]
     },
     {
       "id": "KIMDIS-26PROC020316295",
@@ -1551,8 +704,8 @@
       "buyer": "ΥΠΟΥΡΓΕΙΟ ΠΟΛΙΤΙΣΜΟΥ",
       "buyerCountry": "GR",
       "cpv": [
-        "51600000-8",
         "72267000-4",
+        "51600000-8",
         "72600000-6"
       ],
       "value": 8000.01,
@@ -1583,152 +736,34 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/789762-2026"
     },
     {
-      "id": "KIMDIS-26PROC020144093",
+      "id": "KIMDIS-26PROC020320548",
       "source": "KIMDIS",
-      "title": "ΔΙΑΚΗΡΥΞΗ: «Δομή Υποστήριξης Γαλάζιας Οικονομίας στην Περιφέρεια Βορείου Αιγαίου» (Πακέτο Εργασίας 5 – WP5)",
-      "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΒΟΡΕΙΟΥ ΑΙΓΑΙΟΥ",
+      "title": "ΠΡΟΣΚΛΗΣΗ  ΥΠΟΒΟΛΗΣ  ΠΡΟΣΦΟΡΑΣ των « ΥΠΗΡΕΣΙΩΝ ΕΠΙΣΚΕΥΗΣ  ΚΑΙ ΣΥΝΤΗΡΗΣΗΣ Η/Υ ΚΑΙ ΠΕΡΙΦΕΡΕΙΑΚΟΥ ΕΞΟΠΛΙΣΜΟΥ ΥΠΟΛΟΓΙΣΤΩΝ, ΔΙΚΤΥΩΝ ΔΕΔΟΜΕΝΩΝ ΚΑΙ ΔΙΑΔΙΚΤΥΟΥ ΣΤΗΝ ΔΗΜΟΤΙΚΗ ΕΝΟΤΗΤΑ ΚΑΒΑΛΑΣ",
+      "buyer": "ΔΗΜΟΣ ΚΑΒΑΛΑΣ",
       "buyerCountry": "GR",
       "cpv": [
-        "85312300-2",
-        "79400000-8",
-        "79411100-9",
+        "50312120-2",
+        "64216200-5",
+        "72710000-0",
+        "50312110-9",
         "72000000-5",
-        "72212783-1"
+        "50323100-6",
+        "72110000-9",
+        "50322000-8",
+        "50324000-2",
+        "50323200-7",
+        "72260000-5",
+        "51611000-8"
       ],
-      "value": 5000000,
+      "value": 28464.7,
       "currency": "EUR",
       "deadline": "2026-12-08",
-      "publicationDate": "2026-11-06",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020144093",
+      "publicationDate": "2026-12-01",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020320548",
       "relatedActs": [
         {
-          "code": "26REQ020102598",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020102598"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020144089",
-      "source": "KIMDIS",
-      "title": "ΔΙΑΚΗΡΥΞΗ: «Ευφυής Κτηνοτροφία στην Περιφέρεια Βορείου Αιγαίου — Smart Livestock Farming» (Πακέτο Εργασίας 3 – WP3)",
-      "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΒΟΡΕΙΟΥ ΑΙΓΑΙΟΥ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "79411100-9",
-        "72212783-1",
-        "72000000-5",
-        "79400000-8",
-        "85312300-2"
-      ],
-      "value": 6000000,
-      "currency": "EUR",
-      "deadline": "2026-12-08",
-      "publicationDate": "2026-11-06",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020144089",
-      "relatedActs": [
-        {
-          "code": "26REQ020103060",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020103060"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020144088",
-      "source": "KIMDIS",
-      "title": "ΔΙΑΚΗΡΥΞΗ: «Κέντρο Αγροδιατροφικής Καινοτομίας στην Περιφέρεια Βορείου Αιγαίου» (Πακέτο Εργασίας 2 – WP2)",
-      "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΒΟΡΕΙΟΥ ΑΙΓΑΙΟΥ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72000000-5",
-        "85312300-2",
-        "79400000-8",
-        "72212783-1",
-        "79411100-9"
-      ],
-      "value": 6000000,
-      "currency": "EUR",
-      "deadline": "2026-12-08",
-      "publicationDate": "2026-11-06",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020144088",
-      "relatedActs": [
-        {
-          "code": "26REQ020102827",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020102827"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020144087",
-      "source": "KIMDIS",
-      "title": "ΠΕΡΙΛΗΨΗ ΔΙΑΚΗΡΥΞΗΣ: «Δομή Υποστήριξης Γαλάζιας Οικονομίας στην Περιφέρεια Βορείου Αιγαίου» (Πακέτο Εργασίας 5 – WP5)",
-      "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΒΟΡΕΙΟΥ ΑΙΓΑΙΟΥ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72212783-1",
-        "79411100-9",
-        "85312300-2",
-        "79400000-8",
-        "72000000-5"
-      ],
-      "value": 5000000,
-      "currency": "EUR",
-      "deadline": "2026-12-08",
-      "publicationDate": "2026-11-06",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020144087",
-      "relatedActs": [
-        {
-          "code": "26REQ020102598",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020102598"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020144084",
-      "source": "KIMDIS",
-      "title": "ΠΕΡΙΛΗΨΗ ΔΙΑΚΗΡΥΞΗΣ: «Ευφυής Κτηνοτροφία στην Περιφέρεια Βορείου Αιγαίου — Smart Livestock Farming» (Πακέτο Εργασίας 3 – WP3)",
-      "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΒΟΡΕΙΟΥ ΑΙΓΑΙΟΥ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "85312300-2",
-        "72212783-1",
-        "79411100-9",
-        "72000000-5",
-        "79400000-8"
-      ],
-      "value": 6000000,
-      "currency": "EUR",
-      "deadline": "2026-12-08",
-      "publicationDate": "2026-11-06",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020144084",
-      "relatedActs": [
-        {
-          "code": "26REQ020103060",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020103060"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020144083",
-      "source": "KIMDIS",
-      "title": "ΠΕΡΙΛΗΨΗ ΔΙΑΚΗΡΥΞΗΣ: «Κέντρο Αγροδιατροφικής Καινοτομίας στην Περιφέρεια Βορείου Αιγαίου» (Πακέτο Εργασίας 2 – WP2)",
-      "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΒΟΡΕΙΟΥ ΑΙΓΑΙΟΥ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "85312300-2",
-        "72212783-1",
-        "72000000-5",
-        "79400000-8",
-        "79411100-9"
-      ],
-      "value": 6000000,
-      "currency": "EUR",
-      "deadline": "2026-12-08",
-      "publicationDate": "2026-11-06",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020144083",
-      "relatedActs": [
-        {
-          "code": "26REQ020102827",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020102827"
+          "code": "26REQ020295321",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020295321"
         }
       ]
     },
@@ -1740,8 +775,8 @@
       "buyerCountry": "GR",
       "cpv": [
         "38221000-0",
-        "72200000-7",
-        "44423000-1"
+        "44423000-1",
+        "72200000-7"
       ],
       "value": 76850,
       "currency": "EUR",
@@ -1783,10 +818,10 @@
       "buyer": "ΚΕΝΤΡΟ ΤΕΚΜΗΡΙΩΣΗΣ ΚΑΙ ΚΟΣΤΟΛΟΓΗΣΗΣ ΝΟΣΟΚΟΜΕΙΑΚΩΝ ΥΠΗΡΕΣΙΩΝ  ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ",
       "buyerCountry": "GR",
       "cpv": [
-        "85312320-8",
-        "72221000-0",
         "72316000-3",
-        "72200000-7"
+        "72221000-0",
+        "72200000-7",
+        "85312320-8"
       ],
       "value": 3227643.6,
       "currency": "EUR",
@@ -1807,10 +842,10 @@
       "buyer": "ΚΕΝΤΡΟ ΤΕΚΜΗΡΙΩΣΗΣ ΚΑΙ ΚΟΣΤΟΛΟΓΗΣΗΣ ΝΟΣΟΚΟΜΕΙΑΚΩΝ ΥΠΗΡΕΣΙΩΝ  ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ",
       "buyerCountry": "GR",
       "cpv": [
-        "85312320-8",
-        "72221000-0",
         "72316000-3",
-        "72200000-7"
+        "72200000-7",
+        "85312320-8",
+        "72221000-0"
       ],
       "value": 3227643.6,
       "currency": "EUR",
@@ -1825,69 +860,17 @@
       ]
     },
     {
-      "id": "KIMDIS-26PROC020097592",
-      "source": "KIMDIS",
-      "title": "«Υλοποίηση Δράσεων του Marketplace για τον Ψηφιακό Μετασχηματισμό του Δήμου Χίου» ",
-      "buyer": "ΔΗΜΟΣ ΧΙΟΥ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72212000-4",
-        "45316000-5",
-        "32441200-8",
-        "34992100-8",
-        "35125100-7",
-        "32441300-9"
-      ],
-      "value": 736149.12,
-      "currency": "EUR",
-      "deadline": "2026-12-08",
-      "publicationDate": "2026-11-02",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020097592",
-      "relatedActs": [
-        {
-          "code": "26REQ019795944",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ019795944"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020097320",
-      "source": "KIMDIS",
-      "title": "«Υλοποίηση Δράσεων του Marketplace για τον Ψηφιακό Μετασχηματισμό του Δήμου Χίου» ",
-      "buyer": "ΔΗΜΟΣ ΧΙΟΥ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "32441300-9",
-        "72212000-4",
-        "45316000-5",
-        "34992100-8",
-        "35125100-7",
-        "32441200-8"
-      ],
-      "value": 736149.12,
-      "currency": "EUR",
-      "deadline": "2026-12-08",
-      "publicationDate": "2026-11-02",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020097320",
-      "relatedActs": [
-        {
-          "code": "26REQ019795944",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ019795944"
-        }
-      ]
-    },
-    {
       "id": "KIMDIS-26PROC020144091",
       "source": "KIMDIS",
       "title": "ΔΙΑΚΗΡΥΞΗ: «Περιφερειακό Κέντρο Πρόληψης και Έγκαιρης Παρέμβασης για Ασφαλή Τουρισμό» (WP4) (Ασφαλής Τουρισμός – Safe Tourism)",
       "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΒΟΡΕΙΟΥ ΑΙΓΑΙΟΥ",
       "buyerCountry": "GR",
       "cpv": [
-        "72224000-1",
         "72261000-2",
+        "72224000-1",
         "35112000-2",
-        "35120000-1",
         "72262000-9",
+        "35120000-1",
         "80510000-2"
       ],
       "value": 3000000,
@@ -1909,11 +892,11 @@
       "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΒΟΡΕΙΟΥ ΑΙΓΑΙΟΥ",
       "buyerCountry": "GR",
       "cpv": [
-        "72261000-2",
-        "72224000-1",
         "80510000-2",
-        "72262000-9",
+        "72261000-2",
         "35120000-1",
+        "72262000-9",
+        "72224000-1",
         "35112000-2"
       ],
       "value": 3000000,
@@ -1929,28 +912,87 @@
       ]
     },
     {
-      "id": "KIMDIS-26PROC020119717",
+      "id": "KIMDIS-26PROC020329077",
       "source": "KIMDIS",
-      "title": "Προκήρυξη διαγωνισμού με τίτλο «Περιφερειακό Κέντρο Πρόληψης και Έγκαιρης Παρέμβασης για Ασφαλή Τουρισμό» (WP4)_ΠΒΑ",
-      "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΒΟΡΕΙΟΥ ΑΙΓΑΙΟΥ",
+      "title": "Πρόσκληση υποβολής προσφοράς με αντικείμενο: «Σύμβαση με εξωτερικό  συνεργάτη για την υποστήριξη της Διεύθυνσης Ρύθμισης Ενεργειακών  Αγορών Λιανικής και Καταναλωτών για ανάπτυξη, τήρηση και  συστηματ",
+      "buyer": "ΡΥΘΜΙΣΤΙΚΗ ΑΡΧΗ ΑΠΟΒΛΗΤΩΝ ΕΝΕΡΓΕΙΑΣ ΚΑΙ ΥΔΑΤΩΝ",
       "buyerCountry": "GR",
       "cpv": [
-        "72262000-9",
-        "72261000-2",
-        "35120000-1",
-        "35112000-2",
-        "80510000-2",
-        "72224000-1"
+        "72316000-3"
       ],
-      "value": 3000000,
+      "value": 2800,
       "currency": "EUR",
       "deadline": "2026-12-08",
-      "publicationDate": "2026-11-04",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020119717",
+      "publicationDate": "2026-12-02",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020329077",
       "relatedActs": [
         {
-          "code": "26REQ020103256",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020103256"
+          "code": "26REQ020315117",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020315117"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020346597",
+      "source": "KIMDIS",
+      "title": "Πρόσκληση υποβολής προσφοράς, για πέντε (5) ημέρες, για την απευθείας ανάθεση της συντήρησης -υποστήριξης της πλατφόρμας Moodle του ΙΕΠ, στην εταιρεία  «Digitech High Technology Solutions Α.Ε.»",
+      "buyer": "ΙΝΣΤΙΤΟΥΤΟ ΕΚΠΑΙΔΕΥΤΙΚΗΣ ΠΟΛΙΤΙΚΗΣ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72261000-2"
+      ],
+      "value": 37200,
+      "currency": "EUR",
+      "deadline": "2026-12-08",
+      "publicationDate": "2026-12-03",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020346597",
+      "relatedActs": [
+        {
+          "code": "26REQ020333462",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020333462"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020344876",
+      "source": "KIMDIS",
+      "title": "ΠΡΟΣΚΛΗΣΗ ΕΚΔΗΛΩΣΗΣ ΕΝΔΙΑΦΕΡΟΝΤΟΣ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΑΣ ΑΔΕΙΑΣ ΧΡΗΣΗΣ ΛΟΓΙΣΜΙΚΟΥ ΔΙΑΧΕΙΡΙΣΗΣ ΧΩΡΩΝ ΣΤΑΘΜΕΥΣΗΣ, ΥΠΗΡΕΣΙΩΝ ΦΙΛΟΞΕΝΙΑΣ CLOUD, ΑΝΑΒΑΘΜΙΣΕΩΝ ΚΑΙ ΑΠΟΜΑΚΡΥΣΜΕΝΗΣ ΤΕΧΝΙΚΗΣ ΥΠΟΣΤΗΡΙΞΗΣ",
+      "buyer": "ΑΣΤΙΚΗ ΑΝΑΠΤΥΞΗ ΔΗΜΟΤΙΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72261000-2"
+      ],
+      "value": 3571.2,
+      "currency": "EUR",
+      "deadline": "2026-12-08",
+      "publicationDate": "2026-12-03",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020344876",
+      "relatedActs": [
+        {
+          "code": "26REQ020343895",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020343895"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020342681",
+      "source": "KIMDIS",
+      "title": "ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΕΤΗΣΙΑ ΑΝΑΝΕΩΣΗ ΚΑΙ ΤΕΧΝΙΚΗ ΥΠΟΣΤΗΡΙΞΗ ΤΟΥ ΛΟΓΙΣΜΙΚΟΥ GALAXY TICKETING-ΕΝΙΑΙΑ ΣΥΜΒΑΣΗ ΟΙΚΟΝΟΜΙΚΩΝ ΕΤΩΝ 2026-2027",
+      "buyer": "ΑΡΧΑΙΟΛΟΓΙΚΟ ΜΟΥΣΕΙΟ ΘΕΣΣΑΛΟΝΙΚΗΣ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72261000-2",
+        "72267000-4"
+      ],
+      "value": 1674,
+      "currency": "EUR",
+      "deadline": "2026-12-08",
+      "publicationDate": "2026-12-03",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020342681",
+      "relatedActs": [
+        {
+          "code": "26REQ020315643",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020315643"
         }
       ]
     },
@@ -1997,6 +1039,154 @@
       ]
     },
     {
+      "id": "KIMDIS-26PROC020360557",
+      "source": "KIMDIS",
+      "title": "Πρόσκληση υποβολής προσφοράς για την παροχή υπηρεσιών τροποποίησης  λογισμικού για την προσαρμογή του Υποσυστήματος Οικονομικής Διαχείρισης του νέου (ΟΠΣ), σύμφωνα με το Π.Δ. 54/2018",
+      "buyer": "ΗΛΕΚΤΡΟΝΙΚΟΣ ΕΘΝΙΚΟΣ ΦΟΡΕΑΣ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72262000-9"
+      ],
+      "value": 365800,
+      "currency": "EUR",
+      "deadline": "2026-12-08",
+      "publicationDate": "2026-12-04",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020360557",
+      "relatedActs": [
+        {
+          "code": "26REQ020358349",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020358349"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020352173",
+      "source": "KIMDIS",
+      "title": "ΕΞΟΔΑ ΓΙΑ ΜΗΧΑΝΟΓΡΑΦΙΚΕΣ ΥΠΗΡΕΣΙΕΣ-ΣΥΝΤΗΡΗΣΗ ΕΦΑΡΜΟΓΩΝ ΛΟΓΙΣΜΙΚΟΥ",
+      "buyer": "ΔΗΜΟΤΙΚΟ ΛΙΜΕΝΙΚΟ ΤΑΜΕΙΟ ΣΑΛΑΜΙΝΑΣ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72267000-4"
+      ],
+      "value": 6200,
+      "currency": "EUR",
+      "deadline": "2026-12-08",
+      "publicationDate": "2026-12-03",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020352173",
+      "relatedActs": [
+        {
+          "code": "26REQ020351780",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020351780"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020345958",
+      "source": "KIMDIS",
+      "title": "Πρόσκληση υποβολής προσφοράς, για πέντε (5) ημέρες, για την απευθείας ανάθεση συντήρησης -υποστήριξης του Μητρώου του ΙΕΠ (Πλατφόρμα «Περσέας»), στην εταιρεία  «ΑΠΟΨΗ Α.Ε.»",
+      "buyer": "ΙΝΣΤΙΤΟΥΤΟ ΕΚΠΑΙΔΕΥΤΙΚΗΣ ΠΟΛΙΤΙΚΗΣ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72267000-4"
+      ],
+      "value": 37200,
+      "currency": "EUR",
+      "deadline": "2026-12-08",
+      "publicationDate": "2026-12-03",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020345958",
+      "relatedActs": [
+        {
+          "code": "26REQ020333088",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020333088"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020341407",
+      "source": "KIMDIS",
+      "title": "Ονομαστική Πρόσκληση για Συντήρηση και αναβάθμιση λογισμικών εφαρμογών (software)",
+      "buyer": "ΔΗΜΟΣ ΔΑΦΝΗΣ - ΥΜΗΤΤΟΥ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "71356300-1",
+        "72267000-4"
+      ],
+      "value": 37665,
+      "currency": "EUR",
+      "deadline": "2026-12-08",
+      "publicationDate": "2026-12-03",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020341407",
+      "relatedActs": [
+        {
+          "code": "26REQ020307210",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020307210"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020341320",
+      "source": "KIMDIS",
+      "title": "Ονομαστική Πρόσκληση για Υπηρεσία συντήρησης ηλεκτρονικής εφαρμογής αδειών προσωπικού",
+      "buyer": "ΔΗΜΟΣ ΔΑΦΝΗΣ - ΥΜΗΤΤΟΥ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72267000-4"
+      ],
+      "value": 4687.2,
+      "currency": "EUR",
+      "deadline": "2026-12-08",
+      "publicationDate": "2026-12-03",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020341320",
+      "relatedActs": [
+        {
+          "code": "26REQ020316265",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020316265"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020339094",
+      "source": "KIMDIS",
+      "title": "Πρόσκληση υποβολής προσφοράς για: Α) Τεχν. Υποστ. για συντήρ. και αναβάθμιση των firewalls, την υποστήριξη σε δικτυακές δρομολογήσεις δεδομένων και τεχνικά ζητήματα, Β) Τεχν. Υποστήρ. Δικτυακού Εξοπλ.",
+      "buyer": "ΑΠΟΚΕΝΤΡΩΜΕΝΗ ΔΙΟΙΚΗΣΗ ΑΤΤΙΚΗΣ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72267000-4"
+      ],
+      "value": 27900,
+      "currency": "EUR",
+      "deadline": "2026-12-08",
+      "publicationDate": "2026-12-02",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020339094",
+      "relatedActs": [
+        {
+          "code": "26REQ020334536",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020334536"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020330229",
+      "source": "KIMDIS",
+      "title": "ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΥΠΟΒΟΛΗ ΠΡΟΣΦΟΡΑΣ ΓΙΑ ΤΗΝ ΠΑΡΟΧΗ ΥΠΗΡΕΣΙΩΝ ΣΥΝΤΗΡΗΣΗΣ-ΥΠΟΣΤΗΡΙΞΗΣ ΕΦΑΡΜΟΓΩΝ ΛΟΓΙΣΜΙΚΟΥ ΟΙΚΟΝΟΜΙΚΩΝ, ΔΙΟΙΚΗΤΙΚΩΝ ΚΑΙ  ΤΕΧΝΙΚΩΝ ΥΠΗΡΕΣΙΩΝ ΓΙΑ ΤΟ ΕΤΟΣ 2027",
+      "buyer": "ΔΗΜΟΣ ΣΙΝΤΙΚΗΣ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72267000-4"
+      ],
+      "value": 30231.2,
+      "currency": "EUR",
+      "deadline": "2026-12-08",
+      "publicationDate": "2026-12-02",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020330229",
+      "relatedActs": [
+        {
+          "code": "26REQ020321194",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020321194"
+        }
+      ]
+    },
+    {
       "id": "TED-795825-2026",
       "source": "TED",
       "title": "Greece – Instrumentation and control equipment – Νέες Ψηφιακές Υπηρεσίες και ανάπτυξη ευφυών εφαρμογών και συστημάτων έξυπνων πόλεων στο Δήμο Κέας",
@@ -2014,28 +1204,49 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/795825-2026"
     },
     {
+      "id": "KIMDIS-26PROC020341969",
+      "source": "KIMDIS",
+      "title": " ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΩΝ Στα πλαίσια του άρθρου 118, 120 του Ν.4412/2016 ΓΙΑ ΤΗΝ ΠΑΡΟΧΗ ΥΠΗΡΕΣΙΩΝ ΚΥΒΕΡΝΟΑΣΦΑΛΕΙΑΣ (SOC) ΠΡΟΣ ΚΑΛΥΨΗ ΤΩΝ ΑΝΑΓΚΩΝ ΤΟΥ ΝΟΣΟΚΟΜΕΙΟΥ ",
+      "buyer": "ΓΕΝΙΚΟ ΝΟΣΟΚΟΜΕΙΟ ΑΓΡΙΝΙΟΥ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72000000-5"
+      ],
+      "value": 6200,
+      "currency": "EUR",
+      "deadline": "2026-12-09",
+      "publicationDate": "2026-12-03",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020341969",
+      "relatedActs": [
+        {
+          "code": "26REQ020330338",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020330338"
+        }
+      ]
+    },
+    {
       "id": "KIMDIS-26PROC020229359",
       "source": "KIMDIS",
       "title": "Μετάθεση..καταληκτικής..αποσφράγισης προσφορών..26782/30-10-2026 Διακήρυξης..ποιότητας-τιμής..«Ανάπτυξη..Ψηφιακών Υποδομών..Κάρτας Εργασίας στον Δημόσιο Τομέα».",
       "buyer": "ΚΟΙΝΩΝΙΑ ΤΗΣ ΠΛΗΡΟΦΟΡΙΑΣ ΑΕ",
       "buyerCountry": "GR",
       "cpv": [
-        "48450000-7",
-        "72220000-3",
-        "72262000-9",
-        "72413000-8",
+        "79950000-8",
         "72253100-4",
-        "30162000-2",
-        "72000000-5",
-        "80533100-0",
-        "50312600-1",
-        "72253200-5",
-        "72221000-0",
+        "72262000-9",
+        "35125200-8",
+        "72220000-3",
         "22457000-8",
         "48730000-4",
+        "50312600-1",
+        "72221000-0",
         "51212000-1",
-        "35125200-8",
-        "79950000-8"
+        "72413000-8",
+        "80533100-0",
+        "48450000-7",
+        "30162000-2",
+        "72000000-5",
+        "72253200-5"
       ],
       "value": 34994040,
       "currency": "EUR",
@@ -2056,22 +1267,22 @@
       "buyer": "ΚΟΙΝΩΝΙΑ ΤΗΣ ΠΛΗΡΟΦΟΡΙΑΣ ΑΕ",
       "buyerCountry": "GR",
       "cpv": [
-        "72413000-8",
-        "72220000-3",
-        "72262000-9",
         "48730000-4",
-        "51212000-1",
-        "80533100-0",
-        "50312600-1",
-        "79950000-8",
-        "72221000-0",
-        "35125200-8",
-        "22457000-8",
+        "72413000-8",
         "72000000-5",
+        "72220000-3",
+        "35125200-8",
         "72253200-5",
-        "48450000-7",
+        "80533100-0",
+        "72253100-4",
         "30162000-2",
-        "72253100-4"
+        "72262000-9",
+        "48450000-7",
+        "22457000-8",
+        "51212000-1",
+        "79950000-8",
+        "50312600-1",
+        "72221000-0"
       ],
       "value": 34994040,
       "currency": "EUR",
@@ -2092,9 +1303,9 @@
       "buyer": "ΚΟΙΝΩΝΙΑ ΤΗΣ ΠΛΗΡΟΦΟΡΙΑΣ ΑΕ",
       "buyerCountry": "GR",
       "cpv": [
+        "72262000-9",
         "80533100-0",
-        "72000000-5",
-        "72262000-9"
+        "72000000-5"
       ],
       "value": 1674000,
       "currency": "EUR",
@@ -2115,9 +1326,9 @@
       "buyer": "ΚΟΙΝΩΝΙΑ ΤΗΣ ΠΛΗΡΟΦΟΡΙΑΣ ΑΕ",
       "buyerCountry": "GR",
       "cpv": [
-        "72000000-5",
         "80533100-0",
-        "72262000-9"
+        "72262000-9",
+        "72000000-5"
       ],
       "value": 1674000,
       "currency": "EUR",
@@ -2128,6 +1339,114 @@
         {
           "code": "26REQ019755058",
           "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ019755058"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020362879",
+      "source": "KIMDIS",
+      "title": "Πρόσκληση υποβολής προσφοράς για την παροχή υπηρεσιών Web Developer για τη δημιουργία και παραμετροποίηση ιστοσελίδων και ηλεκτρονικών καταστημάτων μελών του Επαγγελματικού Επιμελητηρίου Αθηνών προς ε",
+      "buyer": "ΕΠΑΓΓΕΛΜΑΤΙΚΟ ΕΠΙΜΕΛ. ΑΘΗΝΩΝ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72413000-8"
+      ],
+      "value": 4000,
+      "currency": "EUR",
+      "deadline": "2026-12-09",
+      "publicationDate": "2026-12-04",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020362879",
+      "relatedActs": [
+        {
+          "code": "26REQ020362648",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020362648"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020347190",
+      "source": "KIMDIS",
+      "title": "Πρόσκληση υποβολής προσφοράς για τν παροχή υπηρεσίας Υλοποίηση Ψηφιακού Τουριστικού Οδηγού Δήμου Ορεστιάδας (welcometoorestiada.gr)",
+      "buyer": "ΔΗΜΟΣ ΟΡΕΣΤΙΑΔΑΣ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72413000-8"
+      ],
+      "value": 9300,
+      "currency": "EUR",
+      "deadline": "2026-12-09",
+      "publicationDate": "2026-12-03",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020347190",
+      "relatedActs": [
+        {
+          "code": "26REQ020336779",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020336779"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020360251",
+      "source": "KIMDIS",
+      "title": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΑΣγια την ανάθεση υπηρεσιών συντήρησης, υποστήριξης και αναβάθμισης των εφαρμογών λογισμικού και συντήρησης της βάσης δεδομένων ORACLE, από το ΠΠΠΥ 2026",
+      "buyer": "ΝΟΜ.ΓΕΝ. ΝΟΣΟΚΟΜΕΙΟ ΚΑΣΤΟΡΙΑΣ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72261000-2"
+      ],
+      "value": 106651.54,
+      "currency": "EUR",
+      "deadline": "2026-12-09",
+      "publicationDate": "2026-12-04",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020360251",
+      "relatedActs": [
+        {
+          "code": "26REQ020350383",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020350383"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020347539",
+      "source": "KIMDIS",
+      "title": "Πρόσκληση εκδήλωσης ενδιαφέροντος για την ανάθεση Υπηρεσιών Φύλαξης επί της εισόδου του κτιρίου όπου στεγάζεται η Επιτελική Δομή ΕΣΠΑ του Υπουργείου Υγείας",
+      "buyer": "ΥΠΟΥΡΓΕΙΟ ΥΓΕΙΑΣ ΚΑΙ ΚΟΙΝΩΝΙΚΩΝ ΑΣΦΑΛΙΣΕΩΝ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "80340000-9",
+        "79713000-5",
+        "72261000-2",
+        "90919200-4"
+      ],
+      "value": 59999.99,
+      "currency": "EUR",
+      "deadline": "2026-12-09",
+      "publicationDate": "2026-12-03",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020347539",
+      "relatedActs": [
+        {
+          "code": "26REQ020328288",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020328288"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020335337",
+      "source": "KIMDIS",
+      "title": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΑΣ ΓΙΑ ΤΗΝ ΑΝΑΘΕΣΗ ΤΗΣ ΣΥΜΒΑΣΗΣ με τίτλο:«ΠΑΡΟΧΗ ΥΠΗΡΕΣΙΩΝ ΣΥΝΤΗΡΗΣΗΣ & ΥΠΟΣΤΗΡΙΞΗΣ ΠΡΟΓΡΑΜΜΑΤΟΣ SOFTΟΝΕ»",
+      "buyer": "ΟΡΓΑΝΙΣΜΟΣ ΛΙΜΕΝΟΣ ΡΑΦΗΝΑΣ Α.Ε",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72261000-2"
+      ],
+      "value": 6889.44,
+      "currency": "EUR",
+      "deadline": "2026-12-09",
+      "publicationDate": "2026-12-02",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020335337",
+      "relatedActs": [
+        {
+          "code": "26REQ020319127",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020319127"
         }
       ]
     },
@@ -2175,6 +1494,70 @@
       ]
     },
     {
+      "id": "KIMDIS-26PROC020353933",
+      "source": "KIMDIS",
+      "title": "ΥΠΗΡΕΣΙΑ «ΣΥΝΤΗΡΗΣΗΣ ΟΙΚΟΝΟΜΙΚΩΝ / ΜΙΣΘΟΔΟΤΙΚΩΝ ΕΦΑΡΜΟΓΩΝ ΠΛΗΡΟΦΟΡΙΚΗΣ & ΠΛΑΤΦΟΡΜΑΣ ΗΛΕΚΤΡΟΝΙΚΟΥ ΠΡΩΤΟΚΟΛΛΟΥ», περιόδου: 17/12/2026-16/12/2027",
+      "buyer": "ΜΟΥΣΕΙΟ ΝΕΟΕΛΛΗΝΙΚΗΣ ΤΕΧΝΗΣ - Δ.ΡΟΔΟΥ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72000000-5"
+      ],
+      "value": 7000,
+      "currency": "EUR",
+      "deadline": "2026-12-10",
+      "publicationDate": "2026-12-04",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020353933",
+      "relatedActs": [
+        {
+          "code": "26REQ020353759",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020353759"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020351151",
+      "source": "KIMDIS",
+      "title": "Πρόσκληση υποβολής προσφοράς «Υπηρεσίες υλοποίησης ολοκληρωμένου προγράμματος περιβαλλοντικής εκπαίδευσης και ενημέρωσης για τη διαλογή στην πηγή (ΔσΠ)».",
+      "buyer": "ΔΗΜΟΣ ΙΕΡΑΠΕΤΡΑΣ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72000000-5",
+        "80540000-1"
+      ],
+      "value": 29016,
+      "currency": "EUR",
+      "deadline": "2026-12-10",
+      "publicationDate": "2026-12-03",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020351151",
+      "relatedActs": [
+        {
+          "code": "26REQ020208353",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020208353"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020319553",
+      "source": "KIMDIS",
+      "title": "ΠΡΟΣΚΛΗΣΗ Νο 7.2026",
+      "buyer": "ΕΠΙΜΕΛΗΤΗΡΙΟ ΑΙΤΩΛΟΑΚΑΡΝΑΝΙΑΣ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72000000-5"
+      ],
+      "value": 24800,
+      "currency": "EUR",
+      "deadline": "2026-12-10",
+      "publicationDate": "2026-12-01",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020319553",
+      "relatedActs": [
+        {
+          "code": "26REQ020121355",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020121355"
+        }
+      ]
+    },
+    {
       "id": "KIMDIS-26PROC020257226",
       "source": "KIMDIS",
       "title": "Τεύχος διακήρυξης - Υπηρεσίες - 81805",
@@ -2202,11 +1585,11 @@
       "buyer": "ΚΕΝΤΡΟ ΤΕΚΜΗΡΙΩΣΗΣ ΚΑΙ ΚΟΣΤΟΛΟΓΗΣΗΣ ΝΟΣΟΚΟΜΕΙΑΚΩΝ ΥΠΗΡΕΣΙΩΝ  ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ",
       "buyerCountry": "GR",
       "cpv": [
-        "72266000-7",
-        "72262000-9",
         "72222300-0",
         "72246000-1",
-        "72000000-5"
+        "72266000-7",
+        "72000000-5",
+        "72262000-9"
       ],
       "value": 6795200,
       "currency": "EUR",
@@ -2227,11 +1610,11 @@
       "buyer": "ΚΕΝΤΡΟ ΤΕΚΜΗΡΙΩΣΗΣ ΚΑΙ ΚΟΣΤΟΛΟΓΗΣΗΣ ΝΟΣΟΚΟΜΕΙΑΚΩΝ ΥΠΗΡΕΣΙΩΝ  ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ",
       "buyerCountry": "GR",
       "cpv": [
-        "72246000-1",
         "72262000-9",
-        "72222300-0",
         "72000000-5",
-        "72266000-7"
+        "72222300-0",
+        "72266000-7",
+        "72246000-1"
       ],
       "value": 6795200,
       "currency": "EUR",
@@ -2242,6 +1625,66 @@
         {
           "code": "26REQ020133801",
           "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020133801"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020317486",
+      "source": "KIMDIS",
+      "title": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΑΣ ΠΛΟΗΓΗΣΗΣ ΣΕ ΕΣΩΤΕΡΙΚΟΥΣ ΧΩΡΟΥΣ ΓΙΑ ΑΜΕΑ",
+      "buyer": "ΓΕΝΙΚΟ ΝΟΣΟΚΟΜΕΙΟ ΚΟΖΑΝΗΣ ΜΑΜΑΤΣΕΙΟ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72212000-4"
+      ],
+      "value": 37200,
+      "currency": "EUR",
+      "deadline": "2026-12-10",
+      "publicationDate": "2026-12-01",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020317486",
+      "relatedActs": []
+    },
+    {
+      "id": "KIMDIS-26PROC020361404",
+      "source": "KIMDIS",
+      "title": "Υπηρεσία υποστήριξης, αναβάθμισης και φιλοξενίας ιστοσελίδας Δήμου Ιστιαίας – Αιδηψού για το έτος 2027",
+      "buyer": "ΔΗΜΟΣ ΙΣΤΙΑΙΑΣ - ΑΙΔΗΨΟΥ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72413000-8",
+        "72400000-4"
+      ],
+      "value": 2999.56,
+      "currency": "EUR",
+      "deadline": "2026-12-10",
+      "publicationDate": "2026-12-04",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020361404",
+      "relatedActs": [
+        {
+          "code": "26REQ020358163",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020358163"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020325360",
+      "source": "KIMDIS",
+      "title": "Πρόσκληση υποβολής προσφοράς για την προμήθεια με τίτλο: «Προμήθεια λογισμικού υπολογιστών (Πλατφόρμα Διαχείρισης Αδέσποτων Ζώων Συντροφιάς)».",
+      "buyer": "ΔΗΜΟΣ ΑΜΑΡΟΥΣΙΟΥ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72413000-8",
+        "48000000-8"
+      ],
+      "value": 32178,
+      "currency": "EUR",
+      "deadline": "2026-12-10",
+      "publicationDate": "2026-12-01",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020325360",
+      "relatedActs": [
+        {
+          "code": "26REQ020294123",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020294123"
         }
       ]
     },
@@ -2267,26 +1710,69 @@
       ]
     },
     {
-      "id": "KIMDIS-26PROC020271454",
+      "id": "KIMDIS-26PROC020363207",
       "source": "KIMDIS",
-      "title": "Πρόσκληση υποβολής προσφοράς για την ««Υποστήριξη και ενίσχυση της εφαρμογής της διαλογής στην πηγή μέσω δράσεων ενημέρωσης και περιβαλλοντικής εκπαίδευσης στον Δήμο Περιστερίου»",
-      "buyer": "ΔΗΜΟΣ ΠΕΡΙΣΤΕΡΙΟΥ",
+      "title": "ΠΡΟΣΚΛΗΣΗ ΣΕ ΔΙΑΠΡΑΓΜΑΤΕΥΣΗ ΧΩΡΙΣ ΠΡΟΗΓΟΥΜΕΝΗ ΔΗΜΟΣΙΕΥΣΗ-ΑΡΘΡΟ 32 ΠΑΡ.2 ΠΕΡ.Β΄ΥΠΟΠΕΡ.ΓΓ΄ΤΟΥ Ν.4412/2016 Συντήρηση των εφαρμογών:α)Συμβόλαιο Υπηρεσιών Συντήρησης-Τεχνικής Υποστήριξης",
+      "buyer": "ΠΑΝΕΠΙΣΤΗΜΙΟ ΠΕΛΟΠΟΝΝΗΣΟΥ",
       "buyerCountry": "GR",
       "cpv": [
-        "80540000-1",
-        "72261000-2",
-        "79933000-3",
-        "72400000-4"
+        "72261000-2"
       ],
-      "value": 37200,
+      "value": 17446.8,
       "currency": "EUR",
       "deadline": "2026-12-10",
-      "publicationDate": "2026-11-24",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020271454",
+      "publicationDate": "2026-12-04",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020363207",
       "relatedActs": [
         {
-          "code": "26REQ020249731",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020249731"
+          "code": "26REQ020103762",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020103762"
+        },
+        {
+          "code": "26REQ020264284",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020264284"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020349773",
+      "source": "KIMDIS",
+      "title": "ΣΥΝΤΗΡΗΣΗ – ΥΠΟΣΤΗΡΙΞΗ ΕΦΑΡΜΟΓΗΣ ΔΙΑΧΕΙΡΙΣΗΣ ΚΟΙΝΩΝΙΚΩΝ ΠΑΡΟΧΩΝ «Νοιάζομαι» ΕΤΟΥΣ 2027 ΤΟΥ ΔΗΜΟΥ ΖΙΤΣΑΣ (ΠΟΛΥΕΤΗΣ)",
+      "buyer": "ΔΗΜΟΣ ΖΙΤΣΑΣ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72261000-2"
+      ],
+      "value": 4922.8,
+      "currency": "EUR",
+      "deadline": "2026-12-10",
+      "publicationDate": "2026-12-03",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020349773",
+      "relatedActs": [
+        {
+          "code": "26REQ020235121",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020235121"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020346671",
+      "source": "KIMDIS",
+      "title": "ΠΡΟΣΚΛΗΣΗ",
+      "buyer": "ΔΗΜΟΣ ΚΑΛΛΙΘΕΑΣ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72267000-4"
+      ],
+      "value": 9300,
+      "currency": "EUR",
+      "deadline": "2026-12-10",
+      "publicationDate": "2026-12-03",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020346671",
+      "relatedActs": [
+        {
+          "code": "26REQ020335011",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020335011"
         }
       ]
     },
@@ -2306,15 +1792,36 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/821379-2026"
     },
     {
+      "id": "KIMDIS-26PROC020363247",
+      "source": "KIMDIS",
+      "title": "ΠΡΟΣΚΛΗΣΗ ΠΑΡΟΧ. ΥΠΗΡΕΣΙΩΝ ΓΙΑ ΕΝΑΡΜΟΝΙΣΗ ΝΟΣΟΚΟΜΕΙΟΥ ΛΕΥΚΑΔΑΣ ΜΕ NIS2 ΚΑΙ ΕΝΙΣΧΥΣΗ ΚΥΒΕΡΝΟΑΣΦΑΛΕΙΑΣ",
+      "buyer": "ΝΟΜ.ΓΕΝ. ΝΟΣΟΚΟΜΕΙΟ ΛΕΥΚΑΔΑΣ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72000000-5"
+      ],
+      "value": 21080,
+      "currency": "EUR",
+      "deadline": "2026-12-11",
+      "publicationDate": "2026-12-04",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020363247",
+      "relatedActs": [
+        {
+          "code": "26REQ019659002",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ019659002"
+        }
+      ]
+    },
+    {
       "id": "KIMDIS-26PROC020158277",
       "source": "KIMDIS",
       "title": "Υπηρεσίες ψηφιοποίησης, τεκμηρίωσης, ψηφιακής προβολής και ανάδειξης του πολιτιστικού αποθέματος",
       "buyer": "ΚΡΑΤΙΚΟ ΩΔΕΙΟ ΘΕΣΣΑΛΟΝΙΚΗΣ",
       "buyerCountry": "GR",
       "cpv": [
-        "79822500-7",
+        "30200000-1",
         "72000000-5",
-        "30200000-1"
+        "79822500-7"
       ],
       "value": 852828,
       "currency": "EUR",
@@ -2329,6 +1836,134 @@
       ]
     },
     {
+      "id": "KIMDIS-26PROC020363704",
+      "source": "KIMDIS",
+      "title": "Πρόσκληση για προσφορά και δικαιολογητικά για υπηρεσίες υποστήριξης και συμβουλών σε εξειδικευμένα θέματα διαγωνιστικών διαδικασιών δημοσίων συμβάσεων του Δήμου Καρύστου",
+      "buyer": "ΔΗΜΟΣ ΚΑΡΥΣΤΟΥ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72224000-1"
+      ],
+      "value": 37200,
+      "currency": "EUR",
+      "deadline": "2026-12-11",
+      "publicationDate": "2026-12-04",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020363704",
+      "relatedActs": [
+        {
+          "code": "26REQ020363698",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020363698"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020359425",
+      "source": "KIMDIS",
+      "title": "ΠΡΟΣΚΛ. ΕΚΔ. ΕΝΔΙΑΦ. για ΑΝΑΝΕΩΣΗ ΔΥΟ ΑΔΕΙΩΝ ΣΥΣΤΗΜ. ArcGIS",
+      "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΚΕΝΤΡΙΚΗΣ ΜΑΚΕΔΟΝΙΑΣ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72261000-2"
+      ],
+      "value": 6745.6,
+      "currency": "EUR",
+      "deadline": "2026-12-11",
+      "publicationDate": "2026-12-04",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020359425",
+      "relatedActs": [
+        {
+          "code": "26REQ020037485",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020037485"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020359297",
+      "source": "KIMDIS",
+      "title": "ΑΜΟΙΒΕΣ ΚΙ ΕΞΟΔΑ ΣΥΝΤΗΡΗΣΗΣ ΚΑΙ ΥΠΟΣΤΗΡΙΞΗΣ ΕΦΑΡΜΟΓΗΣ ΔΙΑΧΕΙΡΙΣΗΣ ΒΡΕΦΙΚΩΝ ΚΑΙ ΠΑΙΔΙΚΩΝ ΣΤΑΘΜΩΝ PRESCHOOLWEB 2027",
+      "buyer": "ΔΗΜΟΣ ΑΣΠΡΟΠΥΡΓΟΥ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72415000-2",
+        "72261000-2"
+      ],
+      "value": 7874,
+      "currency": "EUR",
+      "deadline": "2026-12-11",
+      "publicationDate": "2026-12-04",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020359297",
+      "relatedActs": [
+        {
+          "code": "26REQ020354234",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020354234"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020358774",
+      "source": "KIMDIS",
+      "title": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΑ ΓΙΑ ΑΝΑΝΕΩΣΗ ΥΠΗΡΕΣΙΩΝ UNIVERSIS",
+      "buyer": "ΠΟΛΥΤΕΧΝΕΙΟ ΚΡΗΤΗΣ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72261000-2"
+      ],
+      "value": 2790,
+      "currency": "EUR",
+      "deadline": "2026-12-11",
+      "publicationDate": "2026-12-04",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020358774",
+      "relatedActs": [
+        {
+          "code": "26REQ020342789",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020342789"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020339435",
+      "source": "KIMDIS",
+      "title": "ΠΡΟΣΚΛΗΣΗ ΕΚΔΗΛΩΣΗΣ ΕΝΔΙΑΦΕΡΟΝΤΟΣ «Υπηρεσίες υποστήριξης λειτουργίας και συντήρησης των εφαρμογών ΟΤΑ της SINGULAR»",
+      "buyer": "ΔΗΜΟΣ ΡΑΦΗΝΑΣ - ΠΙΚΕΡΜΙΟΥ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72261000-2",
+        "72267000-4"
+      ],
+      "value": 37076,
+      "currency": "EUR",
+      "deadline": "2026-12-11",
+      "publicationDate": "2026-12-02",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020339435",
+      "relatedActs": [
+        {
+          "code": "26REQ020291124",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020291124"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020335195",
+      "source": "KIMDIS",
+      "title": "Πρόσκληση στη διαδικασία διαπραγμάτευσης για την τεχν. υποστηρ.του συστη. Οικονομ. Διαχείρισης ",
+      "buyer": "ΥΠΟΥΡΓΕΙΟ ΠΑΙΔΕΙΑΣ, ΘΡΗΣΚΕΥΜΑΤΩΝ ΚΑΙ ΑΘΛΗΤΙΣΜΟΥ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72261000-2"
+      ],
+      "value": 7812,
+      "currency": "EUR",
+      "deadline": "2026-12-11",
+      "publicationDate": "2026-12-02",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020335195",
+      "relatedActs": [
+        {
+          "code": "26REQ020222244",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020222244"
+        }
+      ]
+    },
+    {
       "id": "KIMDIS-26PROC020312724",
       "source": "KIMDIS",
       "title": "ΠΡΟΜΗΘΕΙΑ ΜΗΧΑΝΗΜΑΤΩΝ ΚΑΙ ΛΟΙΠΟΥ ΕΞΟΠΛΙΣΜΟΥ",
@@ -2336,8 +1971,8 @@
       "buyerCountry": "GR",
       "cpv": [
         "38422000-9",
-        "72261000-2",
-        "48100000-9"
+        "48100000-9",
+        "72261000-2"
       ],
       "value": 37191.32,
       "currency": "EUR",
@@ -2352,44 +1987,23 @@
       ]
     },
     {
-      "id": "KIMDIS-26PROC020240323",
+      "id": "KIMDIS-26PROC020344368",
       "source": "KIMDIS",
-      "title": "Η ΥΠ'ΑΡΙΘΜ. 17792/19-11-2026 ΠΕΡΙΛΗΨΗ ΤΗΣ ΥΠ'ΑΡ.17774/18-11-2026 ΔΙΑΚΗΡΥΞΗΣ",
-      "buyer": "ΝΟΜ.ΓΕΝ. ΝΟΣΟΚΟΜΕΙΟ ΞΑΝΘΗΣ",
+      "title": "Συντήρηση και υποστήριξη του λογισμικού open1 cemetery on premise του τμήματος εξυπηρέτησης κοινού για 2026-2027",
+      "buyer": "ΣΥΝΔΕΣΜΟΣ ΔΗΜΩΝ ΔΥΤΙΚΗΣ ΘΕΣΣΑΛΟΝΙΚΗΣ",
       "buyerCountry": "GR",
       "cpv": [
-        "72261000-2"
+        "72267000-4"
       ],
-      "value": 184000,
+      "value": 1240,
       "currency": "EUR",
       "deadline": "2026-12-11",
-      "publicationDate": "2026-11-20",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020240323",
+      "publicationDate": "2026-12-03",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020344368",
       "relatedActs": [
         {
-          "code": "26REQ020239994",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020239994"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020240182",
-      "source": "KIMDIS",
-      "title": "Η ΥΠ'ΑΡΙΘΜ.17774/18-11-2026 ΔΙΑΚΗΡΥΞΗ ΑΝΟΙΚΤΟΥ ΔΙΑΓΩΝΙΣΜΟΥ ΥΠΗΡΕΣΙΕΣ Η/Υ ΚΑΙ ΛΟΓΙΣΜΙΚΟΥ",
-      "buyer": "ΝΟΜ.ΓΕΝ. ΝΟΣΟΚΟΜΕΙΟ ΞΑΝΘΗΣ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72261000-2"
-      ],
-      "value": 184000,
-      "currency": "EUR",
-      "deadline": "2026-12-11",
-      "publicationDate": "2026-11-20",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020240182",
-      "relatedActs": [
-        {
-          "code": "26REQ020239994",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020239994"
+          "code": "26REQ020343626",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020343626"
         }
       ]
     },
@@ -2459,6 +2073,91 @@
       ]
     },
     {
+      "id": "KIMDIS-26PROC020337041",
+      "source": "KIMDIS",
+      "title": "ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΤΗΝ ΕΤΗΣΙΑ ΑΝΑΝΕΩΣΗ ΤΟΥ ΥΠ'ΑΡ CSI 22389491 ΣΥΜΒΟΛΑΙΟΥ - Κωδ.Αναφοράς 6235",
+      "buyer": "ΕΓΝΑΤΙΑ ΟΔΟΣ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72261000-2",
+        "72267000-4"
+      ],
+      "value": 14632,
+      "currency": "EUR",
+      "deadline": "2026-12-14",
+      "publicationDate": "2026-12-02",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020337041",
+      "relatedActs": [
+        {
+          "code": "26REQ020305881",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020305881"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020333375",
+      "source": "KIMDIS",
+      "title": "ΕΤΗΣΙΑ ΥΠΟΣΤΗΡΙΞΗ ΛΕΙΤΟΥΡΓΙΑΣ ΚΑΙ ΕΤΗΣΙΑ ΑΝΑΝΕΩΣΗ ΤΟΥ ΠΡΟΓΡΑΜΜΑΤΟΣ ΜΙΣΘΟΔΟΣΙΑΣ ΓΙΑ ΤΟ ΕΤΟΣ 2027",
+      "buyer": "ΣΥΝΔΕΣΜΟΣ ΔΗΜΩΝ ΚΑΙ ΚΟΙΝΟΤΗΤΩΝ ΓΙΑ ΤΗΝ ΠΡΟΣΤΑΣΙΑ ΚΑΙ ΑΝΑΠΤΥΞΗ ΤΗΣ ΠΑΡΝΗΘΑΣ «ΣΥΝ ΠΑ»",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72261000-2"
+      ],
+      "value": 6733.2,
+      "currency": "EUR",
+      "deadline": "2026-12-14",
+      "publicationDate": "2026-12-02",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020333375",
+      "relatedActs": [
+        {
+          "code": "26REQ020322396",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020322396"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020338664",
+      "source": "KIMDIS",
+      "title": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΑΣ ΓΙΑ ΤΗΝ «Συντήρηση-Ενημέρωση Ιστοσελίδας Δήμου Περιστερίου του Δήμου» για το έτος 2027",
+      "buyer": "ΔΗΜΟΣ ΠΕΡΙΣΤΕΡΙΟΥ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72267000-4"
+      ],
+      "value": 12400,
+      "currency": "EUR",
+      "deadline": "2026-12-14",
+      "publicationDate": "2026-12-02",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020338664",
+      "relatedActs": [
+        {
+          "code": "26REQ020255441",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020255441"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020358494",
+      "source": "KIMDIS",
+      "title": "ΣΥΝΤΗΡΗΣΗ ΚΑΙ ΤΕΧΝΙΚΗ ΥΠΟΣΤΗΡΙΞΗ ΕΦΑΡΜΟΓΩΝ ΛΟΓΙΣΜΙΚΟΥ ΤΩΝ ΔΙΟΙΚΗΤΙΚΩΝ-ΟΙΚΟΝΟΜΙΚΩΝ ΥΠΗΡΕΣΙΩΝ ΕΤΟΥΣ 2027",
+      "buyer": "ΣΥΝΔΕΣΜΟΣ ΔΗΜΩΝ ΚΑΙ ΚΟΙΝΟΤΗΤΩΝ ΓΙΑ ΤΗΝ ΠΡΟΣΤΑΣΙΑ ΚΑΙ ΑΝΑΠΤΥΞΗ ΤΗΣ ΠΑΡΝΗΘΑΣ «ΣΥΝ ΠΑ»",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72267000-4"
+      ],
+      "value": 6944,
+      "currency": "EUR",
+      "deadline": "2026-12-15",
+      "publicationDate": "2026-12-04",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020358494",
+      "relatedActs": [
+        {
+          "code": "26REQ020356067",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020356067"
+        }
+      ]
+    },
+    {
       "id": "KIMDIS-26PROC020231388",
       "source": "KIMDIS",
       "title": "Διακήρυξη για «Νέες Ψηφιακές Υπηρεσίες και ανάπτυξη ευφυών εφαρμογών και συστημάτων έξυπνων πόλεων στο Δήμο Κέας»",
@@ -2466,8 +2165,8 @@
       "buyerCountry": "GR",
       "cpv": [
         "31682210-5",
-        "72268000-1",
-        "48600000-4"
+        "48600000-4",
+        "72268000-1"
       ],
       "value": 297600,
       "currency": "EUR",
@@ -2488,9 +2187,9 @@
       "buyer": "ΔΗΜΟΣ ΚΕΑΣ",
       "buyerCountry": "GR",
       "cpv": [
+        "72268000-1",
         "31682210-5",
-        "48600000-4",
-        "72268000-1"
+        "48600000-4"
       ],
       "value": 297600,
       "currency": "EUR",
@@ -2557,20 +2256,57 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/823746-2026"
     },
     {
+      "id": "KIMDIS-26PROC020361963",
+      "source": "KIMDIS",
+      "title": "Πρόκληση υποβολής προσφοράς για την υπηρεσία «ΜΗΧΑΝΟΓΡΑΦΙΚΗ ΕΠΕΞΕΡΓΑΣΙΑ ΑΝΤΛΟΥΜΕΝΩΝ ΣΤΟΙΧΕΙΩΝ ΑΠΟ ΠΑΡΟΧΟΥΣ ΗΛΕΚΤΡΙΚΗΣ ΕΝΕΡΓΕΙΑΣ ΚΑΙ ΔΗΜΙΟΥΡΓΙΑ ΧΡΗΜΑΤΙΚΩΝ ΚΑΤΑΛΟΓΩΝ ΓΙΑ ΤΑ ΑΝΕΙΣΠΡΑΚΤΑ ΠΟΣΑ ΑΠΟ ΑΥΤΟΥΣ».",
+      "buyer": "ΔΗΜΟΣ ΜΥΛΟΠΟΤΑΜΟΥ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72230000-6"
+      ],
+      "value": 24800,
+      "currency": "EUR",
+      "deadline": "2026-12-18",
+      "publicationDate": "2026-12-04",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020361963",
+      "relatedActs": [
+        {
+          "code": "26REQ020361357",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020361357"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020349117",
+      "source": "KIMDIS",
+      "title": "ΔΙΑΚΗΡΥΞΗ ΑΝΟΙΚΤΟΥ ΔΙΑΓΩΝΙΣΜΟΥ ΚΑΤΩ ΤΩΝ ΟΡΙΩΝ ΠΑΡΟΧΗΣ ΥΠΗΡΕΣΙΩΝ_81220",
+      "buyer": "ΕΛΛΗΝΙΚΟ ΜΕΣΟΓΕΙΑΚΟ ΠΑΝΕΠΙΣΤΗΜΙΟ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72000000-5"
+      ],
+      "value": 57500,
+      "currency": "EUR",
+      "deadline": "2026-12-21",
+      "publicationDate": "2026-12-03",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020349117",
+      "relatedActs": []
+    },
+    {
       "id": "KIMDIS-26PROC020247856",
       "source": "KIMDIS",
       "title": "ΔΙΑΚΗΡΥΞΗ ΥΠΟΕΡΓΟΥ 2 \"ΕΝΙΑΙΑ ΨΗΦΙΑΚΗ ΠΥΛΗ ΕΝΕΡΓΗΤΙΚΩΝ ΠΟΛΙΤΙΚΩΝ ΑΠΑΣΧΟΛΗΣΗΣ (ΕΠΑ)\"",
       "buyer": "ΥΠΟΥΡΓΕΙΟ ΕΡΓΑΣΙΑΣ ΚΑΙ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ",
       "buyerCountry": "GR",
       "cpv": [
-        "80533100-0",
-        "72000000-5",
-        "79952000-2",
-        "48000000-8",
-        "79341400-0",
         "79341000-6",
+        "79952000-2",
+        "72000000-5",
         "79400000-8",
-        "72262000-9"
+        "79341400-0",
+        "72262000-9",
+        "48000000-8",
+        "80533100-0"
       ],
       "value": 7316000,
       "currency": "EUR",
@@ -2591,13 +2327,13 @@
       "buyer": "ΥΠΟΥΡΓΕΙΟ ΕΡΓΑΣΙΑΣ ΚΑΙ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ",
       "buyerCountry": "GR",
       "cpv": [
-        "79341000-6",
-        "79952000-2",
-        "79400000-8",
-        "80533100-0",
-        "48000000-8",
-        "72000000-5",
         "79341400-0",
+        "79952000-2",
+        "48000000-8",
+        "79400000-8",
+        "72000000-5",
+        "79341000-6",
+        "80533100-0",
         "72262000-9"
       ],
       "value": 7316000,
@@ -2619,13 +2355,13 @@
       "buyer": "ΔΗΜΟΣ ΑΙΓΙΑΛΕΙΑΣ",
       "buyerCountry": "GR",
       "cpv": [
-        "79952000-2",
-        "73220000-0",
-        "79315000-5",
-        "79415200-8",
         "79342200-5",
+        "79342000-3",
+        "79952000-2",
         "72224000-1",
-        "79342000-3"
+        "73220000-0",
+        "79415200-8",
+        "79315000-5"
       ],
       "value": 198633.75,
       "currency": "EUR",
@@ -2646,9 +2382,9 @@
       "buyer": "ΔΗΜΟΣ ΑΙΓΙΑΛΕΙΑΣ",
       "buyerCountry": "GR",
       "cpv": [
-        "79342200-5",
-        "79315000-5",
         "79952000-2",
+        "79315000-5",
+        "79342200-5",
         "79415200-8",
         "79342000-3",
         "73220000-0",
@@ -2707,6 +2443,27 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/828191-2026"
     },
     {
+      "id": "KIMDIS-26PROC020329394",
+      "source": "KIMDIS",
+      "title": "ΔΙΑΚΗΡΥΞΗ ΑΝΟΙΚΤΟΥ ΗΛΕΚΤΡ/ΚΟΥ ΔΙΑΓΩΝΙΣΜΟΥ ΥΠΗΡΕΣΙΩΝ \"ΣΥΝΤΗΡΗΣΗΣ ΠΛΗΡΟΦΟΡΙΑΚΩΝ ΣΥΣΤΗΜΑΤΩΝ\"",
+      "buyer": "ΝΟΜ.ΓΕΝ. ΝΟΣΟΚΟΜΕΙΟ ΚΑΛΑΜΑΤΑΣ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72267000-4"
+      ],
+      "value": 164920,
+      "currency": "EUR",
+      "deadline": "2026-12-22",
+      "publicationDate": "2026-12-02",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020329394",
+      "relatedActs": [
+        {
+          "code": "26REQ020315450",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020315450"
+        }
+      ]
+    },
+    {
       "id": "TED-823632-2026",
       "source": "TED",
       "title": "Greece – Counselling services – REQUEST FOR PROPOSALS (“RFP”) for the provision of Strategic Advisory Services for the project HELLENIC GROWTH FUND STRATEGIC PLAN 2028-2032",
@@ -2751,8 +2508,8 @@
       "buyer": "ΗΛΕΚΤΡΟΝΙΚΟΣ ΕΘΝΙΚΟΣ ΦΟΡΕΑΣ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ",
       "buyerCountry": "GR",
       "cpv": [
-        "72262000-9",
-        "72310000-1"
+        "72310000-1",
+        "72262000-9"
       ],
       "value": 16406688,
       "currency": "EUR",
@@ -2773,8 +2530,8 @@
       "buyer": "ΗΛΕΚΤΡΟΝΙΚΟΣ ΕΘΝΙΚΟΣ ΦΟΡΕΑΣ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ",
       "buyerCountry": "GR",
       "cpv": [
-        "72262000-9",
-        "72310000-1"
+        "72310000-1",
+        "72262000-9"
       ],
       "value": 16406688,
       "currency": "EUR",
@@ -2787,6 +2544,21 @@
           "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020231001"
         }
       ]
+    },
+    {
+      "id": "TED-839360-2026",
+      "source": "TED",
+      "title": "Greece – IT services: consulting, software development, Internet and support – Security Assessment Services",
+      "buyer": "European Union Agency for Cybersecurity (ENISA)",
+      "buyerCountry": "GRC",
+      "cpv": [
+        "72000000"
+      ],
+      "value": 3000000,
+      "currency": "EUR",
+      "deadline": "2026-12-29",
+      "publicationDate": "2026-12-03",
+      "url": "https://ted.europa.eu/en/notice/-/detail/839360-2026"
     },
     {
       "id": "TED-796161-2026",
@@ -2819,12 +2591,12 @@
       "buyerCountry": "GR",
       "cpv": [
         "90711000-4",
-        "90714100-6",
         "80533100-0",
-        "48000000-8",
-        "72000000-5",
         "90713000-8",
-        "90700000-4"
+        "48000000-8",
+        "90700000-4",
+        "72000000-5",
+        "90714100-6"
       ],
       "value": 1726399.99,
       "currency": "EUR",
@@ -2841,12 +2613,12 @@
       "buyerCountry": "GR",
       "cpv": [
         "72000000-5",
-        "90711000-4",
-        "90713000-8",
-        "90700000-4",
-        "90714100-6",
         "80533100-0",
-        "48000000-8"
+        "90711000-4",
+        "48000000-8",
+        "90714100-6",
+        "90713000-8",
+        "90700000-4"
       ],
       "value": 1726399.99,
       "currency": "EUR",
@@ -2862,16 +2634,16 @@
       "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΣΤΕΡΕΑΣ ΕΛΛΑΔΑΣ",
       "buyerCountry": "GR",
       "cpv": [
-        "79411000-8",
-        "79310000-0",
-        "79342200-5",
-        "79341100-7",
-        "79340000-9",
-        "72224000-1",
-        "72400000-4",
         "79342000-3",
+        "79310000-0",
+        "79952000-2",
+        "72400000-4",
+        "79411000-8",
+        "79340000-9",
+        "79341100-7",
         "92111200-4",
-        "79952000-2"
+        "72224000-1",
+        "79342200-5"
       ],
       "value": 1947000,
       "currency": "EUR",
@@ -2880,12 +2652,12 @@
       "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020236288",
       "relatedActs": [
         {
-          "code": "26REQ019176272",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ019176272"
-        },
-        {
           "code": "26REQ018753581",
           "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ018753581"
+        },
+        {
+          "code": "26REQ019176272",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ019176272"
         },
         {
           "code": "26REQ019200036",
@@ -2900,16 +2672,16 @@
       "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΣΤΕΡΕΑΣ ΕΛΛΑΔΑΣ",
       "buyerCountry": "GR",
       "cpv": [
-        "79411000-8",
-        "79342200-5",
-        "72400000-4",
-        "79341100-7",
-        "92111200-4",
-        "79310000-0",
-        "79952000-2",
         "79340000-9",
+        "79952000-2",
+        "79342200-5",
         "72224000-1",
-        "79342000-3"
+        "79310000-0",
+        "79342000-3",
+        "92111200-4",
+        "72400000-4",
+        "79411000-8",
+        "79341100-7"
       ],
       "value": 1947000,
       "currency": "EUR",
@@ -2918,16 +2690,37 @@
       "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020236175",
       "relatedActs": [
         {
+          "code": "26REQ019176272",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ019176272"
+        },
+        {
           "code": "26REQ018753581",
           "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ018753581"
         },
         {
           "code": "26REQ019200036",
           "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ019200036"
-        },
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020336722",
+      "source": "KIMDIS",
+      "title": "Πρόσκληση Υποβολής Προσφοράς για την ετήσια ανανέωση υπηρεσίας υποστήριξης και αναβάθμισης λογισμικού του γεωδαιτικού συστήματος GPS/GNSS Leica του Δήμου Μυκόνου",
+      "buyer": "ΔΗΜΟΣ ΜΥΚΟΝΟΥ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72261000-2"
+      ],
+      "value": 585.28,
+      "currency": "EUR",
+      "deadline": "2026-12-30",
+      "publicationDate": "2026-12-02",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020336722",
+      "relatedActs": [
         {
-          "code": "26REQ019176272",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ019176272"
+          "code": "26REQ020287578",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020287578"
         }
       ]
     },
@@ -2938,9 +2731,9 @@
       "buyer": "ΕΘΝΙΚΟ ΚΕΝΤΡΟ ΤΕΚΜΗΡΙΩΣΗΣ ΚΑΙ ΗΛΕΚΤΡΟΝΙΚΟΥ ΠΕΡΙΕΧΟΜΕΝΟΥ",
       "buyerCountry": "GR",
       "cpv": [
-        "72316000-3",
+        "72222300-0",
         "72000000-5",
-        "72222300-0"
+        "72316000-3"
       ],
       "value": 496000,
       "currency": "EUR",
@@ -2961,9 +2754,9 @@
       "buyer": "ΕΘΝΙΚΟ ΚΕΝΤΡΟ ΤΕΚΜΗΡΙΩΣΗΣ ΚΑΙ ΗΛΕΚΤΡΟΝΙΚΟΥ ΠΕΡΙΕΧΟΜΕΝΟΥ",
       "buyerCountry": "GR",
       "cpv": [
-        "72222300-0",
+        "72316000-3",
         "72000000-5",
-        "72316000-3"
+        "72222300-0"
       ],
       "value": 496000,
       "currency": "EUR",
@@ -2984,17 +2777,17 @@
       "buyer": "ΔΗΜΟΣ ΠΡΟΣΟΤΣΑΝΗΣ",
       "buyerCountry": "GR",
       "cpv": [
-        "48219300-9",
-        "72252000-6",
-        "72300000-8",
-        "31710000-6",
-        "32441300-9",
-        "72212516-9",
-        "30230000-0",
-        "48000000-8",
-        "48422000-2",
         "72230000-6",
-        "48211000-0"
+        "48422000-2",
+        "30230000-0",
+        "72300000-8",
+        "72212516-9",
+        "48000000-8",
+        "32441300-9",
+        "48211000-0",
+        "31710000-6",
+        "72252000-6",
+        "48219300-9"
       ],
       "value": 338520,
       "currency": "EUR",
@@ -3015,17 +2808,17 @@
       "buyer": "ΔΗΜΟΣ ΠΡΟΣΟΤΣΑΝΗΣ",
       "buyerCountry": "GR",
       "cpv": [
-        "48422000-2",
-        "72230000-6",
-        "48211000-0",
         "48219300-9",
-        "30230000-0",
-        "31710000-6",
-        "48000000-8",
-        "72252000-6",
+        "72230000-6",
+        "72212516-9",
         "72300000-8",
+        "48211000-0",
+        "48000000-8",
+        "30230000-0",
         "32441300-9",
-        "72212516-9"
+        "31710000-6",
+        "72252000-6",
+        "48422000-2"
       ],
       "value": 338520,
       "currency": "EUR",
@@ -3047,10 +2840,10 @@
       "buyerCountry": "GR",
       "cpv": [
         "35125100-7",
+        "51210000-7",
         "72200000-7",
         "32441200-8",
-        "72224000-1",
-        "51210000-7"
+        "72224000-1"
       ],
       "value": 18600000,
       "currency": "EUR",
@@ -3071,11 +2864,11 @@
       "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΑΤΤΙΚΗΣ",
       "buyerCountry": "GR",
       "cpv": [
-        "51210000-7",
+        "32441200-8",
         "72224000-1",
-        "72200000-7",
+        "51210000-7",
         "35125100-7",
-        "32441200-8"
+        "72200000-7"
       ],
       "value": 18600000,
       "currency": "EUR",
@@ -3204,8 +2997,8 @@
       "buyer": "ΚΟΙΝΩΝΙΑ ΤΗΣ ΠΛΗΡΟΦΟΡΙΑΣ ΑΕ",
       "buyerCountry": "GR",
       "cpv": [
-        "72000000-5",
-        "72262000-9"
+        "72262000-9",
+        "72000000-5"
       ],
       "value": 4464000,
       "currency": "EUR",
@@ -3216,6 +3009,108 @@
         {
           "code": "26REQ020257201",
           "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020257201"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020354662",
+      "source": "KIMDIS",
+      "title": "Διακήρυξη σύμβασης \"Υπηρεσίες υποστήριξης συστημάτων πληροφορικής – Ανανέωση συμβολαίων  συντήρησης-υποστήριξης εφαρμογών πληροφορικής του Πανεπιστημίου Αιγαίου\"",
+      "buyer": "ΠΑΝΕΠΙΣΤΗΜΙΟ ΑΙΓΑΙΟΥ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72253200-5",
+        "72268000-1",
+        "72261000-2",
+        "50324100-3",
+        "79980000-7"
+      ],
+      "value": 439760,
+      "currency": "EUR",
+      "deadline": "2027-01-18",
+      "publicationDate": "2026-12-04",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020354662",
+      "relatedActs": [
+        {
+          "code": "26REQ020293893",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020293893"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020342698",
+      "source": "KIMDIS",
+      "title": "Προκήρυξη σύμβασης \"Υπηρεσίες υποστήριξης συστημάτων πληροφορικής – Ανανέωση συμβολαίων  συντήρησης-υποστήριξης εφαρμογών πληροφορικής του Πανεπιστημίου Αιγαίου\"",
+      "buyer": "ΠΑΝΕΠΙΣΤΗΜΙΟ ΑΙΓΑΙΟΥ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72253200-5",
+        "72261000-2",
+        "72268000-1",
+        "79980000-7",
+        "50324100-3"
+      ],
+      "value": 439760,
+      "currency": "EUR",
+      "deadline": "2027-01-18",
+      "publicationDate": "2026-12-03",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020342698",
+      "relatedActs": [
+        {
+          "code": "26REQ020293893",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020293893"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020341267",
+      "source": "KIMDIS",
+      "title": "«Υλοποίηση Δράσεων του Marketplace για τον Ψηφιακό Μετασχηματισμό του Δήμου Χίου»",
+      "buyer": "ΔΗΜΟΣ ΧΙΟΥ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72212000-4",
+        "32441200-8",
+        "34992100-8",
+        "35125100-7",
+        "45316000-5",
+        "32441300-9"
+      ],
+      "value": 736149.12,
+      "currency": "EUR",
+      "deadline": "2027-01-19",
+      "publicationDate": "2026-12-03",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020341267",
+      "relatedActs": [
+        {
+          "code": "26REQ019795944",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ019795944"
+        }
+      ]
+    },
+    {
+      "id": "KIMDIS-26PROC020341256",
+      "source": "KIMDIS",
+      "title": "«Υλοποίηση Δράσεων του Marketplace για τον Ψηφιακό Μετασχηματισμό του Δήμου Χίου»",
+      "buyer": "ΔΗΜΟΣ ΧΙΟΥ",
+      "buyerCountry": "GR",
+      "cpv": [
+        "72212000-4",
+        "32441300-9",
+        "45316000-5",
+        "35125100-7",
+        "32441200-8",
+        "34992100-8"
+      ],
+      "value": 736149.12,
+      "currency": "EUR",
+      "deadline": "2027-01-19",
+      "publicationDate": "2026-12-03",
+      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020341256",
+      "relatedActs": [
+        {
+          "code": "26REQ019795944",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ019795944"
         }
       ]
     },
@@ -3239,6 +3134,167 @@
           "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020150953"
         }
       ]
+    },
+    {
+      "id": "TED-846658-2026",
+      "source": "TED",
+      "title": "Greece – System and support services – Λειτουργία, Συντήρηση, Υποστήριξη και Αναβάθμιση της ψηφιακής πλατφόρμας του Ψηφιακού Φροντιστηρίου, καθώς και η υποστήριξη της λειτουργίας των υποδομών φιλοξενίας των υφιστάμενων πληροφοριακών υποδομών του ΙΕΠ, τόσο των εγκατεστημένων σε περιβάλλον του Φορέα (on-premises) όσο και εκείνων που φιλοξενούνται σε περιβάλλον δημόσιου νέφους (public cloud)",
+      "buyer": "ΙΝΣΤΙΤΟΥΤΟ ΕΚΠΑΙΔΕΥΤΙΚΗΣ ΠΟΛΙΤΙΚΗΣ",
+      "buyerCountry": "GRC",
+      "cpv": [
+        "72250000",
+        "80000000",
+        "80340000",
+        "72000000",
+        "80533100",
+        "72262000"
+      ],
+      "value": 714480,
+      "currency": "EUR",
+      "deadline": null,
+      "publicationDate": "2026-12-04",
+      "url": "https://ted.europa.eu/en/notice/-/detail/846658-2026"
+    },
+    {
+      "id": "TED-845800-2026",
+      "source": "TED",
+      "title": "Greece – Information technology services – ΔΕΑ-525098-Παροχή υπηρεσιών διαχείρισης υποδομών λογισμικού, ανάπτυξης λογισμικού και συντήρησης, για τους Ιστότοπους του ΑΔΜΗΕ",
+      "buyer": "ΑΝΕΞΑΡΤΗΤΟΣ ΔΙΑΧΕΙΡΙΣΤΗΣ ΜΕΤΑΦΟΡΑΣ ΗΛΕΚΤΡΙΚΗΣ ΕΝΕΡΓΕΙΑΣ Α.Ε. (ΑΔΜΗΕ Α.Ε.)",
+      "buyerCountry": "GRC",
+      "cpv": [
+        "72222300"
+      ],
+      "value": 472500,
+      "currency": "EUR",
+      "deadline": null,
+      "publicationDate": "2026-12-04",
+      "url": "https://ted.europa.eu/en/notice/-/detail/845800-2026"
+    },
+    {
+      "id": "TED-844542-2026",
+      "source": "TED",
+      "title": "Greece – Systems support services – ΔΕΑ-525017-Προμήθεια εξοπλισμού, αδειών λογισμικού (χρήσης και συντήρησης) και υπηρεσιών υλοποίησης / παραμετροποίησης και θέσης σε λειτουργία συστήματος τηλεματικής για τον στόλο οχημάτων της ΑΔΜΗΕ Α.Ε",
+      "buyer": "ΑΝΕΞΑΡΤΗΤΟΣ ΔΙΑΧΕΙΡΙΣΤΗΣ ΜΕΤΑΦΟΡΑΣ ΗΛΕΚΤΡΙΚΗΣ ΕΝΕΡΓΕΙΑΣ Α.Ε. (ΑΔΜΗΕ Α.Ε.)",
+      "buyerCountry": "GRC",
+      "cpv": [
+        "72253200",
+        "51611100",
+        "72500000",
+        "72514200",
+        "80533100",
+        "72514300"
+      ],
+      "value": 9584518.5,
+      "currency": "EUR",
+      "deadline": null,
+      "publicationDate": "2026-12-04",
+      "url": "https://ted.europa.eu/en/notice/-/detail/844542-2026"
+    },
+    {
+      "id": "TED-844065-2026",
+      "source": "TED",
+      "title": "Greece – IT services: consulting, software development, Internet and support – Exceptional Negotiated procedure for 50% Increase of ENISA FOCU24C10 (ENISA/2024/OP/0005) LOT 14 Contract Ceiling",
+      "buyer": "European Union Agency for Cybersecurity (ENISA)",
+      "buyerCountry": "GRC",
+      "cpv": [
+        "72000000"
+      ],
+      "value": 1350000,
+      "currency": "EUR",
+      "deadline": null,
+      "publicationDate": "2026-12-04",
+      "url": "https://ted.europa.eu/en/notice/-/detail/844065-2026"
+    },
+    {
+      "id": "TED-844266-2026",
+      "source": "TED",
+      "title": "Greece – Systems support services – ΔΕΑ-525117-Παροχή υπηρεσιών υποστήριξης λειτουργίας DWDM (DWDM Operation Support Services)",
+      "buyer": "ΑΝΕΞΑΡΤΗΤΟΣ ΔΙΑΧΕΙΡΙΣΤΗΣ ΜΕΤΑΦΟΡΑΣ ΗΛΕΚΤΡΙΚΗΣ ΕΝΕΡΓΕΙΑΣ Α.Ε. (ΑΔΜΗΕ Α.Ε.)",
+      "buyerCountry": "GRC",
+      "cpv": [
+        "72253200",
+        "72315000"
+      ],
+      "value": 1962000,
+      "currency": "EUR",
+      "deadline": null,
+      "publicationDate": "2026-12-04",
+      "url": "https://ted.europa.eu/en/notice/-/detail/844266-2026"
+    },
+    {
+      "id": "TED-845320-2026",
+      "source": "TED",
+      "title": "Greece – Software development services – «Ψηφιακός Μετασχηματισμός Διαδικασιών Κτήσης Ιθαγένειας»",
+      "buyer": "ΚΟΙΝΩΝΙΑ ΤΗΣ ΠΛΗΡΟΦΟΡΙΑΣ Μ.Α.Ε. (ΚτΠ ΜΑΕ)",
+      "buyerCountry": "GRC",
+      "cpv": [
+        "72262000",
+        "72000000",
+        "80500000"
+      ],
+      "value": 4702680,
+      "currency": "EUR",
+      "deadline": null,
+      "publicationDate": "2026-12-04",
+      "url": "https://ted.europa.eu/en/notice/-/detail/845320-2026"
+    },
+    {
+      "id": "TED-841277-2026",
+      "source": "TED",
+      "title": "Greece – Systems support services – Ανανέωση συμβολαίων συντήρησης-υποστήριξης εφαρμογών πληροφορικής του Πανεπιστημίου Αιγαίου",
+      "buyer": "ΠΑΝΕΠΙΣΤΗΜΙΟ ΑΙΓΑΙΟΥ",
+      "buyerCountry": "GRC",
+      "cpv": [
+        "72253200",
+        "72261000",
+        "72268000",
+        "50324100",
+        "79980000"
+      ],
+      "value": 354645.16,
+      "currency": "EUR",
+      "deadline": null,
+      "publicationDate": "2026-12-03",
+      "url": "https://ted.europa.eu/en/notice/-/detail/841277-2026"
+    },
+    {
+      "id": "TED-839571-2026",
+      "source": "TED",
+      "title": "Greece – Illuminated traffic signs – Υλοποίηση Δράσεων του Marketplace για τον Ψηφιακό Μετασχηματισμό του Δήμου Χίου",
+      "buyer": "Δήμος Χίου",
+      "buyerCountry": "GRC",
+      "cpv": [
+        "34992100",
+        "35125100",
+        "48422000",
+        "72212000",
+        "32441200",
+        "45316000",
+        "32441300"
+      ],
+      "value": 619044.84,
+      "currency": "EUR",
+      "deadline": null,
+      "publicationDate": "2026-12-03",
+      "url": "https://ted.europa.eu/en/notice/-/detail/839571-2026"
+    },
+    {
+      "id": "TED-837677-2026",
+      "source": "TED",
+      "title": "Greece – Software package and information systems – ΔΕΑ 402638 - Προμήθεια Εξοπλισμού και Αναβάθμιση των Υποδομών των Βάσεων Δεδομένων και Middleware Τεχνολογίας Oracle",
+      "buyer": "ΑΝΕΞΑΡΤΗΤΟΣ ΔΙΑΧΕΙΡΙΣΤΗΣ ΜΕΤΑΦΟΡΑΣ ΗΛΕΚΤΡΙΚΗΣ ΕΝΕΡΓΕΙΑΣ Α.Ε. (ΑΔΜΗΕ Α.Ε.)",
+      "buyerCountry": "GRC",
+      "cpv": [
+        "48000000",
+        "30200000",
+        "72250000",
+        "72260000"
+      ],
+      "value": 22500000,
+      "currency": "EUR",
+      "deadline": null,
+      "publicationDate": "2026-12-02",
+      "url": "https://ted.europa.eu/en/notice/-/detail/837677-2026"
     },
     {
       "id": "TED-832956-2026",
@@ -3292,25 +3348,6 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/832875-2026"
     },
     {
-      "id": "TED-829923-2026",
-      "source": "TED",
-      "title": "Greece – Computer screens and consoles – Δράσεις και μέτρα για τη θωράκιση της Πολιτικής Προστασίας του ΔΗΜΟΥ ΑΜΦΙΛΟΧΙΑΣ",
-      "buyer": "ΔΗΜΟΣ ΑΜΦΙΛΟΧΙΑΣ",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "30231000",
-        "48000000",
-        "72262000",
-        "31625100",
-        "31154000"
-      ],
-      "value": 524641.52,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-30",
-      "url": "https://ted.europa.eu/en/notice/-/detail/829923-2026"
-    },
-    {
       "id": "TED-828323-2026",
       "source": "TED",
       "title": "Greece – IT services: consulting, software development, Internet and support – ΠΑΡΟΧΗ ΤΕΧΝΙΚΗΣ ΚΑΙ ΣΥΜΒΟΥΛΕΥΤΙΚΗΣ ΥΠΟΣΤΗΡΙΞΗΣ ΚΑΤΑ ΤΗΝ ΑΝΑΠΤΥΞΗ ΚΑΙ ΛΕΙΤΟΥΡΓΙΑ ΜΗΧΑΝΙΣΜΟΥ ΠΑΡΑΚΟΛΟΥΘΗΣΗΣ ΚΛΙΜΑΤΙΚΗΣ ΑΛΛΑΓΗΣ",
@@ -3330,6 +3367,25 @@
       "deadline": null,
       "publicationDate": "2026-11-30",
       "url": "https://ted.europa.eu/en/notice/-/detail/828323-2026"
+    },
+    {
+      "id": "TED-829923-2026",
+      "source": "TED",
+      "title": "Greece – Computer screens and consoles – Δράσεις και μέτρα για τη θωράκιση της Πολιτικής Προστασίας του ΔΗΜΟΥ ΑΜΦΙΛΟΧΙΑΣ",
+      "buyer": "ΔΗΜΟΣ ΑΜΦΙΛΟΧΙΑΣ",
+      "buyerCountry": "GRC",
+      "cpv": [
+        "30231000",
+        "48000000",
+        "72262000",
+        "31625100",
+        "31154000"
+      ],
+      "value": 524641.52,
+      "currency": "EUR",
+      "deadline": null,
+      "publicationDate": "2026-11-30",
+      "url": "https://ted.europa.eu/en/notice/-/detail/829923-2026"
     },
     {
       "id": "TED-825529-2026",
@@ -3370,6 +3426,23 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/821202-2026"
     },
     {
+      "id": "TED-821091-2026",
+      "source": "TED",
+      "title": "Greece – Information technology services – Ψηφιακός Κόμβος ΑΙ για τη Βιωσιμότητα και την Κλιματική Ανθεκτικότητα των νεοφυών και μικρομεσαίων επιχειρήσεων – Υποέργο 2: Ανάπτυξη και Λειτουργία Ψηφιακού Κόμβου AI για τη Βιωσιμότητα και την Κλιματική Ανθεκτικότητα των ΜμΕ",
+      "buyer": "Εθνικό Κέντρο Τεκμηρίωσης & Ηλεκτρονικού Περιεχομένου (ΕΚΤ)",
+      "buyerCountry": "GRC",
+      "cpv": [
+        "72222300",
+        "72000000",
+        "72316000"
+      ],
+      "value": 400000,
+      "currency": "EUR",
+      "deadline": null,
+      "publicationDate": "2026-11-26",
+      "url": "https://ted.europa.eu/en/notice/-/detail/821091-2026"
+    },
+    {
       "id": "TED-822940-2026",
       "source": "TED",
       "title": "Greece – Computer screens and consoles – Δράσεις και μέτρα για τη θωράκιση της Πολιτικής Προστασίας του ΔΗΜΟΥ ΑΜΦΙΛΟΧΙΑΣ",
@@ -3405,23 +3478,6 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/824483-2026"
     },
     {
-      "id": "TED-821091-2026",
-      "source": "TED",
-      "title": "Greece – Information technology services – Ψηφιακός Κόμβος ΑΙ για τη Βιωσιμότητα και την Κλιματική Ανθεκτικότητα των νεοφυών και μικρομεσαίων επιχειρήσεων – Υποέργο 2: Ανάπτυξη και Λειτουργία Ψηφιακού Κόμβου AI για τη Βιωσιμότητα και την Κλιματική Ανθεκτικότητα των ΜμΕ",
-      "buyer": "Εθνικό Κέντρο Τεκμηρίωσης & Ηλεκτρονικού Περιεχομένου (ΕΚΤ)",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "72222300",
-        "72000000",
-        "72316000"
-      ],
-      "value": 400000,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-26",
-      "url": "https://ted.europa.eu/en/notice/-/detail/821091-2026"
-    },
-    {
       "id": "TED-819115-2026",
       "source": "TED",
       "title": "Greece – IT services: consulting, software development, Internet and support – «Ανάπτυξη καινοτομικών επιδεικτικών υπηρεσιών, Υποέργο 2 «Ανάπτυξη Ολοκληρωμένου Πληροφοριακού Συστήματος ΣΥΔΝ.ΑΙ για την Ενίσχυση της Τοπικής Επιχειρηματικότητας και της Βιώσιμης Ανάπτυξης στη Νότια Αττική»",
@@ -3435,21 +3491,6 @@
       "deadline": null,
       "publicationDate": "2026-11-25",
       "url": "https://ted.europa.eu/en/notice/-/detail/819115-2026"
-    },
-    {
-      "id": "TED-818487-2026",
-      "source": "TED",
-      "title": "Greece – Computer-related services – Έλεγχοι και Υπηρεσίες Ασφάλειας του Ολοκληρωμένου Συστήματος Διαχείρισης Δικαστικών Υποθέσεων της Διοικητικής Δικαιοσύνης για χρονικό διάστημα δύο (2) ετών με δικαίωμα προαίρεσης για ένα (1) + ένα (1) επιπλέον έτος",
-      "buyer": "ΔΙΑΧΕΙΡΙΣΤΙΚΗ ΕΠΙΤΡΟΠΗ ΤΟΥ ΑΡΘΡΟΥ 64 ΠΑΡ. 3 ΤΟΥ Ν. 3900/2010 ΤΟΥ ΣΥΜΒΟΥΛΙΟΥ ΤΗΣ ΕΠΙΚΡΑΤΕΙΑΣ",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "72500000"
-      ],
-      "value": null,
-      "currency": null,
-      "deadline": null,
-      "publicationDate": "2026-11-25",
-      "url": "https://ted.europa.eu/en/notice/-/detail/818487-2026"
     },
     {
       "id": "TED-817917-2026",
@@ -3469,23 +3510,19 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/817917-2026"
     },
     {
-      "id": "TED-818635-2026",
+      "id": "TED-818487-2026",
       "source": "TED",
-      "title": "Greece – Software programming and consultancy services – Ανάπτυξη IoT συστήματος παρακολούθησης φρεατίων και ρεμάτων για τη βελτίωση της λειτουργίας, της συντήρησης και της ασφάλειας του δικτύου απορροής ομβρίων υδάτων",
-      "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΑΤΤΙΚΗΣ",
+      "title": "Greece – Computer-related services – Έλεγχοι και Υπηρεσίες Ασφάλειας του Ολοκληρωμένου Συστήματος Διαχείρισης Δικαστικών Υποθέσεων της Διοικητικής Δικαιοσύνης για χρονικό διάστημα δύο (2) ετών με δικαίωμα προαίρεσης για ένα (1) + ένα (1) επιπλέον έτος",
+      "buyer": "ΔΙΑΧΕΙΡΙΣΤΙΚΗ ΕΠΙΤΡΟΠΗ ΤΟΥ ΑΡΘΡΟΥ 64 ΠΑΡ. 3 ΤΟΥ Ν. 3900/2010 ΤΟΥ ΣΥΜΒΟΥΛΙΟΥ ΤΗΣ ΕΠΙΚΡΑΤΕΙΑΣ",
       "buyerCountry": "GRC",
       "cpv": [
-        "72200000",
-        "35125100",
-        "32441200",
-        "51210000",
-        "72224000"
+        "72500000"
       ],
-      "value": 15000000,
-      "currency": "EUR",
+      "value": null,
+      "currency": null,
       "deadline": null,
       "publicationDate": "2026-11-25",
-      "url": "https://ted.europa.eu/en/notice/-/detail/818635-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/818487-2026"
     },
     {
       "id": "TED-820077-2026",
@@ -3539,6 +3576,25 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/820077-2026"
     },
     {
+      "id": "TED-818635-2026",
+      "source": "TED",
+      "title": "Greece – Software programming and consultancy services – Ανάπτυξη IoT συστήματος παρακολούθησης φρεατίων και ρεμάτων για τη βελτίωση της λειτουργίας, της συντήρησης και της ασφάλειας του δικτύου απορροής ομβρίων υδάτων",
+      "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΑΤΤΙΚΗΣ",
+      "buyerCountry": "GRC",
+      "cpv": [
+        "72200000",
+        "35125100",
+        "32441200",
+        "51210000",
+        "72224000"
+      ],
+      "value": 15000000,
+      "currency": "EUR",
+      "deadline": null,
+      "publicationDate": "2026-11-25",
+      "url": "https://ted.europa.eu/en/notice/-/detail/818635-2026"
+    },
+    {
       "id": "TED-814303-2026",
       "source": "TED",
       "title": "Greece – Maintenance of information technology software – Η αριθ. 10/2025 Διακήρυξη ΥΝΑΝΠ/ΓΔΟΥ/ΔΙΠΕΑ 2ου για την για την παροχή υπηρεσιών με τίτλο «Συντήρηση του συστήματος Εθνικής Ενιαίας Ναυτιλιακής Θυρίδας» και «Συντήρηση / Τεχνική υποστήριξη του υφιστάμενου συστήματος παρακτίου δικτύου AIS»",
@@ -3584,23 +3640,6 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/812936-2026"
     },
     {
-      "id": "TED-811932-2026",
-      "source": "TED",
-      "title": "Greece – Technical support services – Παροχή υπηρεσιών με αντικείμενα πληροφορικής (Επέκταση εγγύησης υποδομής ιδιωτικού νέφους του Υ.ΠΑΙ.Θ.Α., Ανανέωση αδειών λειτουργίας της πλατφόρμας Check Point του Υ.ΠΑΙ.Θ.Α., Επέκταση εγγύησης υποδομής ιδιωτικού νέφους του ΣΑΜ, Επέκταση εγγύησης υποδομής εικονικού ιδιωτικού δικτύου του ΣΑΜ, Παροχή υπηρεσιών συντήρησης και τεχνικής υποστήριξης του εξοπλισμού του ΣΑΜ σχολικών μονάδων και ΔΔΕ)",
-      "buyer": "Υπουργείο Παιδείας, Θρησκευμάτων και Αθλητισμού",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "71356300",
-        "72253200",
-        "72610000"
-      ],
-      "value": 149520,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-23",
-      "url": "https://ted.europa.eu/en/notice/-/detail/811932-2026"
-    },
-    {
       "id": "TED-813347-2026",
       "source": "TED",
       "title": "Greece – Computer-related services – 10/ΚΔ/2026 Διακήρυξη Ηλεκτρονικού Ανοικτού (Διεθνούς) Άνω των Ορίων Διαγωνισμού του Έργου «Παροχή ολοκληρωμένων Λύσεων Κυβερνοασφάλειας προς την εταιρία Ελληνικά Αμυντικά Συστήματα ΑΕΒΕ (ΕΑΣ) για περίοδο τριών (3) ετών»",
@@ -3617,6 +3656,23 @@
       "deadline": null,
       "publicationDate": "2026-11-23",
       "url": "https://ted.europa.eu/en/notice/-/detail/813347-2026"
+    },
+    {
+      "id": "TED-811932-2026",
+      "source": "TED",
+      "title": "Greece – Technical support services – Παροχή υπηρεσιών με αντικείμενα πληροφορικής (Επέκταση εγγύησης υποδομής ιδιωτικού νέφους του Υ.ΠΑΙ.Θ.Α., Ανανέωση αδειών λειτουργίας της πλατφόρμας Check Point του Υ.ΠΑΙ.Θ.Α., Επέκταση εγγύησης υποδομής ιδιωτικού νέφους του ΣΑΜ, Επέκταση εγγύησης υποδομής εικονικού ιδιωτικού δικτύου του ΣΑΜ, Παροχή υπηρεσιών συντήρησης και τεχνικής υποστήριξης του εξοπλισμού του ΣΑΜ σχολικών μονάδων και ΔΔΕ)",
+      "buyer": "Υπουργείο Παιδείας, Θρησκευμάτων και Αθλητισμού",
+      "buyerCountry": "GRC",
+      "cpv": [
+        "71356300",
+        "72253200",
+        "72610000"
+      ],
+      "value": 149520,
+      "currency": "EUR",
+      "deadline": null,
+      "publicationDate": "2026-11-23",
+      "url": "https://ted.europa.eu/en/notice/-/detail/811932-2026"
     },
     {
       "id": "TED-813251-2026",
@@ -3725,21 +3781,6 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/810184-2026"
     },
     {
-      "id": "TED-809825-2026",
-      "source": "TED",
-      "title": "Greece – IT services: consulting, software development, Internet and support – ΠΑΡΟΧΗ ΥΠΗΡΕΣΙΩΝ ΚΥΒΕΡΝΟΑΣΦΑΛΕΙΑΣ ΚΑΙ ΕΝΙΣΧΥΣΗΣ ΤΩΝ ΠΛΗΡΟΦΟΡΙΚΩΝ ΣΥΣΤΗΜΑΤΩΝ ΚΑΙ ΥΠΟΔΟΜΩΝ ΤΟΥ ΙΔΡΥΜΑΤΟΣ",
-      "buyer": "ΠΑΝΕΠΙΣΤΗΜΙΟ ΙΩΑΝΝΙΝΩΝ",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "72000000"
-      ],
-      "value": 139450,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-20",
-      "url": "https://ted.europa.eu/en/notice/-/detail/809825-2026"
-    },
-    {
       "id": "TED-809081-2026",
       "source": "TED",
       "title": "Greece – IT services: consulting, software development, Internet and support – Exceptional Negotiated procedure for 50% Increase of ENISA F-OSU-25-C16 LOT 4 Contract Ceiling",
@@ -3753,6 +3794,21 @@
       "deadline": null,
       "publicationDate": "2026-11-20",
       "url": "https://ted.europa.eu/en/notice/-/detail/809081-2026"
+    },
+    {
+      "id": "TED-809825-2026",
+      "source": "TED",
+      "title": "Greece – IT services: consulting, software development, Internet and support – ΠΑΡΟΧΗ ΥΠΗΡΕΣΙΩΝ ΚΥΒΕΡΝΟΑΣΦΑΛΕΙΑΣ ΚΑΙ ΕΝΙΣΧΥΣΗΣ ΤΩΝ ΠΛΗΡΟΦΟΡΙΚΩΝ ΣΥΣΤΗΜΑΤΩΝ ΚΑΙ ΥΠΟΔΟΜΩΝ ΤΟΥ ΙΔΡΥΜΑΤΟΣ",
+      "buyer": "ΠΑΝΕΠΙΣΤΗΜΙΟ ΙΩΑΝΝΙΝΩΝ",
+      "buyerCountry": "GRC",
+      "cpv": [
+        "72000000"
+      ],
+      "value": 139450,
+      "currency": "EUR",
+      "deadline": null,
+      "publicationDate": "2026-11-20",
+      "url": "https://ted.europa.eu/en/notice/-/detail/809825-2026"
     },
     {
       "id": "TED-804742-2026",
@@ -3815,21 +3871,6 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/802582-2026"
     },
     {
-      "id": "TED-803114-2026",
-      "source": "TED",
-      "title": "Greece – IT services: consulting, software development, Internet and support – Title: Exceptional Negotiated procedure for 50% Increase of ENISA/2025/OP/0011 (F-OSU-25-C16) LOT 2 Contract Ceiling",
-      "buyer": "European Union Agency for Cybersecurity (ENISA)",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "72000000"
-      ],
-      "value": 1350000,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-18",
-      "url": "https://ted.europa.eu/en/notice/-/detail/803114-2026"
-    },
-    {
       "id": "TED-801498-2026",
       "source": "TED",
       "title": "Greece – Advertising and marketing services – Ενέργειες Ενημέρωσης και Δημοσιότητας του Προγράμματος «Πολιτική Προστασία», ΕΣΠΑ 2021-2027",
@@ -3850,6 +3891,21 @@
       "deadline": null,
       "publicationDate": "2026-11-18",
       "url": "https://ted.europa.eu/en/notice/-/detail/801498-2026"
+    },
+    {
+      "id": "TED-803114-2026",
+      "source": "TED",
+      "title": "Greece – IT services: consulting, software development, Internet and support – Title: Exceptional Negotiated procedure for 50% Increase of ENISA/2025/OP/0011 (F-OSU-25-C16) LOT 2 Contract Ceiling",
+      "buyer": "European Union Agency for Cybersecurity (ENISA)",
+      "buyerCountry": "GRC",
+      "cpv": [
+        "72000000"
+      ],
+      "value": 1350000,
+      "currency": "EUR",
+      "deadline": null,
+      "publicationDate": "2026-11-18",
+      "url": "https://ted.europa.eu/en/notice/-/detail/803114-2026"
     },
     {
       "id": "TED-798363-2026",
@@ -3885,24 +3941,6 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/799422-2026"
     },
     {
-      "id": "TED-790272-2026",
-      "source": "TED",
-      "title": "Greece – Business analysis consultancy services – “Αποτίμηση και κοστολόγηση των υπηρεσιών Ψυχικής Υγείας (ΨΥ) και Ανακουφιστικής φροντίδας στην Ιατρική Αποκατάσταση (ΑΦ-ΙΑ), για τη λήψη τεκμηριωμένων αποφάσεων Πολιτικής Υγείας” της πράξης με Κωδικό ΟΠΣ 6019432",
-      "buyer": "Κέντρο Τεκμηρίωσης και Κοστολόγησης Νοσοκομειακών Υπηρεσιών Ανώνυμη Εταιρεία (ΚΕ.ΤΕ.Κ.Ν.Υ. Α.Ε.)",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "72221000",
-        "72316000",
-        "85312320",
-        "72200000"
-      ],
-      "value": 2602938.39,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-13",
-      "url": "https://ted.europa.eu/en/notice/-/detail/790272-2026"
-    },
-    {
       "id": "TED-789565-2026",
       "source": "TED",
       "title": "Greece – IT services: consulting, software development, Internet and support – Δράσεις ψηφιακού μετασχηματισμού του Δήμου Βάρης, Βούλας, Βουλιαγμένης",
@@ -3931,6 +3969,24 @@
       "deadline": null,
       "publicationDate": "2026-11-13",
       "url": "https://ted.europa.eu/en/notice/-/detail/790159-2026"
+    },
+    {
+      "id": "TED-790272-2026",
+      "source": "TED",
+      "title": "Greece – Business analysis consultancy services – “Αποτίμηση και κοστολόγηση των υπηρεσιών Ψυχικής Υγείας (ΨΥ) και Ανακουφιστικής φροντίδας στην Ιατρική Αποκατάσταση (ΑΦ-ΙΑ), για τη λήψη τεκμηριωμένων αποφάσεων Πολιτικής Υγείας” της πράξης με Κωδικό ΟΠΣ 6019432",
+      "buyer": "Κέντρο Τεκμηρίωσης και Κοστολόγησης Νοσοκομειακών Υπηρεσιών Ανώνυμη Εταιρεία (ΚΕ.ΤΕ.Κ.Ν.Υ. Α.Ε.)",
+      "buyerCountry": "GRC",
+      "cpv": [
+        "72221000",
+        "72316000",
+        "85312320",
+        "72200000"
+      ],
+      "value": 2602938.39,
+      "currency": "EUR",
+      "deadline": null,
+      "publicationDate": "2026-11-13",
+      "url": "https://ted.europa.eu/en/notice/-/detail/790272-2026"
     },
     {
       "id": "TED-788665-2026",
@@ -4047,23 +4103,6 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/775864-2026"
     },
     {
-      "id": "TED-778704-2026",
-      "source": "TED",
-      "title": "Greece – IT services: consulting, software development, Internet and support – Υπηρεσίες ψηφιοποίησης, τεκμηρίωσης, ψηφιακής προβολής και ανάδειξης του πολιτιστικού αποθέματος του Κρατικού Ωδείου Θεσσαλονίκης",
-      "buyer": "ΚΡΑΤΙΚΟ ΩΔΕΙΟ ΘΕΣΣΑΛΟΝΙΚΗΣ",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "72000000",
-        "79822500",
-        "30200000"
-      ],
-      "value": 687764.52,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-09",
-      "url": "https://ted.europa.eu/en/notice/-/detail/778704-2026"
-    },
-    {
       "id": "TED-775801-2026",
       "source": "TED",
       "title": "Greece – Project management consultancy services – Δράσεις πρόληψης, έγκαιρης παρέμβασης και ψηφιακής υποστήριξης για την ψυχική υγεία της «Γενιάς Ζ» στο πλαίσιο του έργου «Prevention, early diagnosis και intervention activities to enhance the mental health of young people of generation Z» (“HealthyMinds”) του Προγράμματος Συνεργασίας Interreg Ελλάδα–Ιταλία 2021–2027, με Κωδικό ΟΠΣ (MIS): 6005597",
@@ -4084,6 +4123,23 @@
       "deadline": null,
       "publicationDate": "2026-11-09",
       "url": "https://ted.europa.eu/en/notice/-/detail/775801-2026"
+    },
+    {
+      "id": "TED-778704-2026",
+      "source": "TED",
+      "title": "Greece – IT services: consulting, software development, Internet and support – Υπηρεσίες ψηφιοποίησης, τεκμηρίωσης, ψηφιακής προβολής και ανάδειξης του πολιτιστικού αποθέματος του Κρατικού Ωδείου Θεσσαλονίκης",
+      "buyer": "ΚΡΑΤΙΚΟ ΩΔΕΙΟ ΘΕΣΣΑΛΟΝΙΚΗΣ",
+      "buyerCountry": "GRC",
+      "cpv": [
+        "72000000",
+        "79822500",
+        "30200000"
+      ],
+      "value": 687764.52,
+      "currency": "EUR",
+      "deadline": null,
+      "publicationDate": "2026-11-09",
+      "url": "https://ted.europa.eu/en/notice/-/detail/778704-2026"
     },
     {
       "id": "TED-773686-2026",
@@ -4153,23 +4209,6 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/773112-2026"
     },
     {
-      "id": "TED-774438-2026",
-      "source": "TED",
-      "title": "Greece – IT services: consulting, software development, Internet and support – «ΔΗΜΙΟΥΡΓΙΑ ΚΕΝΤΡΟΥ ΕΝΗΜΕΡΩΣΗΣ - ΠΛΗΡΟΦΟΡΗΣΗΣ ΑΠΟΘΕΜΑΤΟΣ ΒΙΟΣΦΑΙΡΑΣ MAB/UNESCO ΑΣΤΕΡΟΥΣΙΩΝ ΣΤΑ ΚΑΠΕΤΑΝΙΑΝΑ ΑΣΤΕΡΟΥΣΙΩΝ» Yποέργο 1: ΨΗΦΙΑΚΟ ΑΠΟΘΕΤΗΡΙΟ ΑΠΟΘΕΜΑΤΟΣ ΒΙΟΣΦΑΙΡΑΣ ΑΣΤΕΡΟΥΣΙΩΝ",
-      "buyer": "ΔΗΜΟΣ ΓΟΡΤΥΝΑΣ",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "72000000",
-        "92111000",
-        "79960000"
-      ],
-      "value": 125100.81,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-06",
-      "url": "https://ted.europa.eu/en/notice/-/detail/774438-2026"
-    },
-    {
       "id": "TED-773303-2026",
       "source": "TED",
       "title": "Greece – IT services: consulting, software development, Internet and support – «Εθνική Πλατφόρμα Ανάλυσης Κόστους και Δεδομένων Επεμβατικών Ιατρικών Πράξεων και Χειρουργείων» με Κωδικό ΟΠΣ 5229032",
@@ -4189,6 +4228,23 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/773303-2026"
     },
     {
+      "id": "TED-774438-2026",
+      "source": "TED",
+      "title": "Greece – IT services: consulting, software development, Internet and support – «ΔΗΜΙΟΥΡΓΙΑ ΚΕΝΤΡΟΥ ΕΝΗΜΕΡΩΣΗΣ - ΠΛΗΡΟΦΟΡΗΣΗΣ ΑΠΟΘΕΜΑΤΟΣ ΒΙΟΣΦΑΙΡΑΣ MAB/UNESCO ΑΣΤΕΡΟΥΣΙΩΝ ΣΤΑ ΚΑΠΕΤΑΝΙΑΝΑ ΑΣΤΕΡΟΥΣΙΩΝ» Yποέργο 1: ΨΗΦΙΑΚΟ ΑΠΟΘΕΤΗΡΙΟ ΑΠΟΘΕΜΑΤΟΣ ΒΙΟΣΦΑΙΡΑΣ ΑΣΤΕΡΟΥΣΙΩΝ",
+      "buyer": "ΔΗΜΟΣ ΓΟΡΤΥΝΑΣ",
+      "buyerCountry": "GRC",
+      "cpv": [
+        "72000000",
+        "92111000",
+        "79960000"
+      ],
+      "value": 125100.81,
+      "currency": "EUR",
+      "deadline": null,
+      "publicationDate": "2026-11-06",
+      "url": "https://ted.europa.eu/en/notice/-/detail/774438-2026"
+    },
+    {
       "id": "TED-770328-2026",
       "source": "TED",
       "title": "Greece – Software package and information systems – Δράσεις Ψηφιακού Μετασχηματισμού Δήμου Σπάτων-Αρτέμιδος",
@@ -4203,37 +4259,6 @@
       "deadline": null,
       "publicationDate": "2026-11-05",
       "url": "https://ted.europa.eu/en/notice/-/detail/770328-2026"
-    },
-    {
-      "id": "TED-770061-2026",
-      "source": "TED",
-      "title": "Greece – Security software package – Προμηθεια:1. Άδεια λογισμικού συστήματος SIEM/SOAR ,2. Ανανέωση του Προγράμματος Συντήρησης και Υποστήριξης (Software Assurance - SA) και 3. Ανανέωση και Επέκταση των Αδειών Υποστήριξης (Firmware Updates, Enhanced Support και Phone Support) του Συστήματος FortiAuthenticator της Υποδομής του Συστήματος Ασφαλούς Μετάδοσης (ΣΑΜ)»",
-      "buyer": "Υπουργείο Παιδείας, Θρησκευμάτων και Αθλητισμού",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "48730000",
-        "72253000"
-      ],
-      "value": 7000,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-05",
-      "url": "https://ted.europa.eu/en/notice/-/detail/770061-2026"
-    },
-    {
-      "id": "TED-770041-2026",
-      "source": "TED",
-      "title": "Greece – IT services: consulting, software development, Internet and support – Ανάπτυξη Ψηφιακών Υπηρεσιών και Ενίσχυση των Ψηφιακών Υποδομών του Επιμελητηρίου Χαλκιδικής",
-      "buyer": "ΕΠΙΜΕΛΗΤΗΡΙΟ ΧΑΛΚΙΔΙΚΗΣ",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "72000000"
-      ],
-      "value": 248000,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-05",
-      "url": "https://ted.europa.eu/en/notice/-/detail/770041-2026"
     },
     {
       "id": "TED-770628-2026",
@@ -4251,305 +4276,35 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/770628-2026"
     },
     {
-      "id": "TED-764865-2026",
+      "id": "TED-770041-2026",
       "source": "TED",
-      "title": "Greece – Photogrammetry services – Εντοπισμός αυθαίρετης δόμησης με σύγχρονα τεχνολογικά μέσα",
-      "buyer": "ΤΕΧΝΙΚΟ ΕΠΙΜΕΛΗΤΗΡΙΟ ΕΛΛΑΔΑΣ",
+      "title": "Greece – IT services: consulting, software development, Internet and support – Ανάπτυξη Ψηφιακών Υπηρεσιών και Ενίσχυση των Ψηφιακών Υποδομών του Επιμελητηρίου Χαλκιδικής",
+      "buyer": "ΕΠΙΜΕΛΗΤΗΡΙΟ ΧΑΛΚΙΔΙΚΗΣ",
       "buyerCountry": "GRC",
       "cpv": [
-        "71355100",
-        "71354100",
-        "72500000",
         "72000000"
       ],
-      "value": 93022265.8,
+      "value": 248000,
       "currency": "EUR",
       "deadline": null,
-      "publicationDate": "2026-11-04",
-      "url": "https://ted.europa.eu/en/notice/-/detail/764865-2026"
+      "publicationDate": "2026-11-05",
+      "url": "https://ted.europa.eu/en/notice/-/detail/770041-2026"
     },
     {
-      "id": "TED-766055-2026",
+      "id": "TED-770061-2026",
       "source": "TED",
-      "title": "Greece – Business and management consultancy and related services – Κέντρο Αγροδιατροφικής Καινοτομίας στην Περιφέρεια Βορείου Αιγαίου (Πακέτο Εργασίας 2 – WP2)",
-      "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΒΟΡΕΙΟΥ ΑΙΓΑΙΟΥ",
+      "title": "Greece – Security software package – Προμηθεια:1. Άδεια λογισμικού συστήματος SIEM/SOAR ,2. Ανανέωση του Προγράμματος Συντήρησης και Υποστήριξης (Software Assurance - SA) και 3. Ανανέωση και Επέκταση των Αδειών Υποστήριξης (Firmware Updates, Enhanced Support και Phone Support) του Συστήματος FortiAuthenticator της Υποδομής του Συστήματος Ασφαλούς Μετάδοσης (ΣΑΜ)»",
+      "buyer": "Υπουργείο Παιδείας, Θρησκευμάτων και Αθλητισμού",
       "buyerCountry": "GRC",
       "cpv": [
-        "79400000",
-        "79411100",
-        "85312300",
-        "72000000",
-        "72212783"
+        "48730000",
+        "72253000"
       ],
-      "value": 5128205.13,
+      "value": 7000,
       "currency": "EUR",
       "deadline": null,
-      "publicationDate": "2026-11-04",
-      "url": "https://ted.europa.eu/en/notice/-/detail/766055-2026"
-    },
-    {
-      "id": "TED-767048-2026",
-      "source": "TED",
-      "title": "Greece – Business and management consultancy and related services – Ευφυής Κτηνοτροφία στην Περιφέρεια Βορείου Αιγαίου — Smart Livestock Farming (Πακέτο Εργασίας 3 – WP3)",
-      "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΒΟΡΕΙΟΥ ΑΙΓΑΙΟΥ",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "79400000",
-        "79411100",
-        "85312300",
-        "72000000",
-        "72212783"
-      ],
-      "value": 5128205.13,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-04",
-      "url": "https://ted.europa.eu/en/notice/-/detail/767048-2026"
-    },
-    {
-      "id": "TED-765500-2026",
-      "source": "TED",
-      "title": "Greece – Software package and information systems – Υλοποίηση Δράσεων του marketplace για τον ψηφιακό μετασχηματισμό του Δήμου Μαρωνείας Σαπών",
-      "buyer": "ΔΗΜΟΣ ΜΑΡΩΝΕΙΑΣ ­ ΣΑΠΩΝ",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "48000000",
-        "72210000"
-      ],
-      "value": 301000,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-04",
-      "url": "https://ted.europa.eu/en/notice/-/detail/765500-2026"
-    },
-    {
-      "id": "TED-763955-2026",
-      "source": "TED",
-      "title": "Greece – Business and management consultancy and related services – Δομή Υποστήριξης Γαλάζιας Οικονομίας στην Περιφέρεια Βορείου Αιγαίου (Πακέτο Εργασίας 5 – WP5)",
-      "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΒΟΡΕΙΟΥ ΑΙΓΑΙΟΥ",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "79400000",
-        "79411100",
-        "85312300",
-        "72000000",
-        "72212783"
-      ],
-      "value": 4273504.27,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-04",
-      "url": "https://ted.europa.eu/en/notice/-/detail/763955-2026"
-    },
-    {
-      "id": "TED-764038-2026",
-      "source": "TED",
-      "title": "Greece – Systems support services – Παροχή υπηρεσιών συντήρησης, τεχνικής υποστήριξης και βλαβοληψίας της κεντρικής & περιφερειακής πληροφοριακής υποδομής και εξοπλισμού της Ελληνικής Αστυνομίας, καθώς και της εφαρμογής ηλεκτρονικής αλληλογραφίας, με χρονική διάρκεια από 01-01-2027 (ή από την ημερομηνία υπογραφής της Σύμβασης, εφόσον αυτή πραγματοποιηθεί μετά την 01-01-2027) έως 31-12-2027.",
-      "buyer": "ΥΠΟΥΡΓΕΙΟ ΠΡΟΣΤΑΣΙΑΣ ΤΟΥ ΠΟΛΙΤΗ/ ΑΡΧΗΓΕΙΟ ΕΛΛΗΝΙΚΗΣ ΑΣΤΥΝΟΜΙΑΣ/ ΓΕΝΙΚΗ ΔΙΕΥΘΥΝΣΗ ΥΠΟΣΤΗΡΙΞΗΣ/ ΔΙΕΥΘΥΝΣΗ ΠΛΗΡΟΦΟΡΙΑΚΩΝ ΣΥΣΤΗΜΑΤΩΝ ΚΑΙ ΨΗΦΙΑΚΗΣ ΔΙΑΚΥΒΕΡΝΗΣΗΣ",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "72253200"
-      ],
-      "value": 648000,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-04",
-      "url": "https://ted.europa.eu/en/notice/-/detail/764038-2026"
-    },
-    {
-      "id": "TED-765388-2026",
-      "source": "TED",
-      "title": "Greece – Software development services – Περιφερειακό Κέντρο Πρόληψης και Έγκαιρης Παρέμβασης για Ασφαλή Τουρισμό (Πακέτο Εργασίας 4 – WP4, Ασφαλής Τουρισμός – Safe Tourism)",
-      "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΒΟΡΕΙΟΥ ΑΙΓΑΙΟΥ",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "72262000",
-        "72261000",
-        "35120000",
-        "35112000",
-        "80510000",
-        "72224000"
-      ],
-      "value": 2564102.56,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-04",
-      "url": "https://ted.europa.eu/en/notice/-/detail/765388-2026"
-    },
-    {
-      "id": "TED-765254-2026",
-      "source": "TED",
-      "title": "Greece – Telemetry and control equipment – 6η Τροποποίηση Αναβάθμιση Υποδομών Ασφάλειας των 10 μεγαλύτερων σιδηροδρομικών Σηράγγων του Ο.Σ.Ε με χρήση έξυπνων ΙοΤ συστημάτων με στόχο την επίλυση επιτακτικών ζητημάτων ασφάλειας των σηράγγων",
-      "buyer": "ΤΕΧΝΙΚΟ ΕΠΙΜΕΛΗΤΗΡΙΟ ΕΛΛΑΔΑΣ",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "32441200",
-        "34991000",
-        "34993000",
-        "50232110",
-        "50232100",
-        "51110000",
-        "35125100",
-        "48422000",
-        "72262000",
-        "71310000",
-        "38424000",
-        "72000000",
-        "31625100",
-        "35111400"
-      ],
-      "value": 43802785.86,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-04",
-      "url": "https://ted.europa.eu/en/notice/-/detail/765254-2026"
-    },
-    {
-      "id": "TED-761121-2026",
-      "source": "TED",
-      "title": "Greece – Data-processing machines (hardware) – ΠΡΟΜΗΘΕΙΑ ΑΠΑΙΤΟΥΜΕΝΟΥ ΕΞΟΠΛΙΣΜΟΥ ΓΙΑ ΤΗΝ ΕΝΙΣΧΥΣΗ ΥΦΙΣΤΑΜΕΝΩΝ ΔΟΜΩΝ ΚΟΙΝΩΝΙΚΗΣ ΕΝΤΑΞΗΣ ΑΤΟΜΩΝ ΜΕ ΑΝΑΠΗΡΙΑ – ΣΥΛΛΟΓΟΣ ΜΕΡΙΜΝΑΣ ΠΑΙΔΙΟΥ ΚΑΤΕΡΙΝΗΣ\"",
-      "buyer": "ΣΥΛΛΟΓΟΣ ΜΕΡΙΜΝΑΣ ΠΑΙΔΙΟΥ ΚΑΤΕΡΙΝΗΣ",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "30210000",
-        "39710000",
-        "39100000",
-        "33196000",
-        "34144900",
-        "37410000",
-        "30232130",
-        "30121100",
-        "32323100",
-        "32420000",
-        "32411000",
-        "48820000",
-        "32412100",
-        "31214100",
-        "30236000",
-        "32413100",
-        "32422000",
-        "30211400",
-        "30211100",
-        "30213100",
-        "48962000",
-        "48444000",
-        "48000000",
-        "48821000",
-        "48100000",
-        "48221000",
-        "71356200",
-        "72224000",
-        "32324310",
-        "32343000",
-        "32231000",
-        "35120000",
-        "32342410"
-      ],
-      "value": 170225.4,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-03",
-      "url": "https://ted.europa.eu/en/notice/-/detail/761121-2026"
-    },
-    {
-      "id": "TED-760239-2026",
-      "source": "TED",
-      "title": "Greece – Software package suites – ΔΙΑΚΗΡΥΞΗ",
-      "buyer": "ΔΗΜΟΣ ΛΑΓΚΑΔΑ",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "48422000",
-        "72212000",
-        "48000000",
-        "72210000"
-      ],
-      "value": 147500,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-02",
-      "url": "https://ted.europa.eu/en/notice/-/detail/760239-2026"
-    },
-    {
-      "id": "TED-758524-2026",
-      "source": "TED",
-      "title": "Greece – Software package suites – Προμήθεια oλοκληρωμένου συστήματος ηλεκτρονικού πρωτοκόλλου, ηλεκτρονικής διακίνησης εγγράφων και διαχείρισης διαδικασιών",
-      "buyer": "3η ΥΓΕΙΟΝΟΜΙΚΗ ΠΕΡΙΦΕΡΕΙΑ ΜΑΚΕΔΟΝΙΑΣ ΓΕΝΙΚΟ ΝΟΣΟΚΟΜΕΙΟ ΘΕΣΣΑΛΟΝΙΚΗΣ «Γ. ΓΕΝΝΗΜΑΤΑΣ-Ο ΑΓΙΟΣ ΔΗΜΗΤΡΙΟΣ» ΟΡΓΑΝΙΚΗ ΜΟΝΑΔΑ «Γ. ΓΕΝΝΗΜΑΤΑΣ»",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "48422000",
-        "72260000"
-      ],
-      "value": 158000,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-02",
-      "url": "https://ted.europa.eu/en/notice/-/detail/758524-2026"
-    },
-    {
-      "id": "TED-758852-2026",
-      "source": "TED",
-      "title": "Greece – Illuminated traffic signs – Υλοποίηση Δράσεων του Marketplace για τον Ψηφιακό Μετασχηματισμό του Δήμου Χίου",
-      "buyer": "Δήμος Χίου",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "34992100",
-        "35125100",
-        "48422000",
-        "72212000",
-        "32441200",
-        "45316000",
-        "32441300"
-      ],
-      "value": 619044.84,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-02",
-      "url": "https://ted.europa.eu/en/notice/-/detail/758852-2026"
-    },
-    {
-      "id": "TED-757129-2026",
-      "source": "TED",
-      "title": "Greece – Financial consultancy services – Ανάπτυξη Οικοσυστήματος FinTech στην Ελλάδα",
-      "buyer": "ΟΙΚΟΝΟΜΙΚΟ ΕΠΙΜΕΛΗΤΗΡΙΟ ΤΗΣ ΕΛΛΑΔΑΣ",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "66171000",
-        "72000000",
-        "79111000",
-        "79400000",
-        "79340000",
-        "79416200",
-        "79342200",
-        "92111210",
-        "79341000",
-        "72413000",
-        "79341400",
-        "79341200",
-        "79410000"
-      ],
-      "value": 6200000,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-02",
-      "url": "https://ted.europa.eu/en/notice/-/detail/757129-2026"
-    },
-    {
-      "id": "TED-758670-2026",
-      "source": "TED",
-      "title": "Greece – Software package and information systems – ΔΡΑΣΕΙΣ ΨΗΦΙΑΚΟΥ ΜΕΤΑΣΧΗΜΑΤΙΣΜΟΥ ΤΟΥ ΔΗΜΟΥ ΚΑΣΤΟΡΙΑΣ",
-      "buyer": "ΔΗΜΟΣ ΚΑΣΤΟΡΙΑΣ",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "48000000",
-        "34926000",
-        "32441200",
-        "72212000"
-      ],
-      "value": 769583.65,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-02",
-      "url": "https://ted.europa.eu/en/notice/-/detail/758670-2026"
+      "publicationDate": "2026-11-05",
+      "url": "https://ted.europa.eu/en/notice/-/detail/770061-2026"
     }
   ]
 }
