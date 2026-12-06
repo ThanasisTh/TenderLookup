@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T20:40:36.160Z",
+  "generatedAt": "2026-12-06T07:47:28.709Z",
   "watch": {
     "_comment": "CPV codes to watch. Edit this list and push — no code changes needed. checkDigit is required for the KIMDIS source (empirically confirmed against the live API, since the EU's own published check-digit formula is known-broken); TED doesn't need it. Full CPV list: https://simap.ted.europa.eu/web/simap/cpv",
     "_noiseNote": "72000000 and 72224000 are the two biggest sources of irrelevant hits (hardware procurement, audits, construction, generic consulting frameworks riding along as a minor tag on a big multi-code notice) - kept anyway because removing them loses far more true positives than false ones. 72224000 specifically is project-management/advisory work, not coding - drop it if you only want build work.",
@@ -73,75 +73,8 @@
       }
     ]
   },
-  "count": 202,
+  "count": 195,
   "notices": [
-    {
-      "id": "KIMDIS-26PROC020307161",
-      "source": "KIMDIS",
-      "title": "ΥΠΗΡΕΣΙΕΣ ΣΥΝΤΗΡΗΣΗΣ - ΤΕΧΝΙΚΗΣ ΥΠΟΣΤΗΡΙΞΗΣ ΟΙΚΟΝΟΜΙΚΩΝ & ΔΙΟΙΚΗΤΙΚΩΝ ΥΠΗΡΕΣΙΩΝ ",
-      "buyer": "ΔΗΜΟΣ ΛΥΚΟΒΡΥΣΗΣ - ΠΕΥΚΗΣ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72267000-4",
-        "72266000-7",
-        "72220000-3",
-        "72261000-2"
-      ],
-      "value": 28117,
-      "currency": "EUR",
-      "deadline": "2026-12-05",
-      "publicationDate": "2026-11-30",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020307161",
-      "relatedActs": [
-        {
-          "code": "26REQ020299425",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020299425"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020316134",
-      "source": "KIMDIS",
-      "title": "Πρόσκληση εκδήλωσης ενδιαφέροντος  για την ανάθεση του έργου «Υποστήριξη της ΕΥΔ Π-ΑΜΘ σε θέματα πληροφορικής και ψηφιακών υπηρεσιών» με Κωδικό ΟΠΣ 6022301, με τη διαδικασία της απευθείας ανάθεσης ",
-      "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΑΝΑΤΟΛΙΚΗΣ ΜΑΚΕΔΟΝΙΑΣ - ΘΡΑΚΗΣ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "51611100-9",
-        "72267000-4"
-      ],
-      "value": 37200,
-      "currency": "EUR",
-      "deadline": "2026-12-05",
-      "publicationDate": "2026-11-30",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020316134",
-      "relatedActs": [
-        {
-          "code": "25REQ016664217",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=25REQ016664217"
-        }
-      ]
-    },
-    {
-      "id": "KIMDIS-26PROC020316826",
-      "source": "KIMDIS",
-      "title": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΑΣ ΓΙΑ ΑΝΑΝΕΩΣΗ ΚΑΙ ΤΕΧΝΙΚΗ ΥΠΟΣΤΗΡΙΞΗ ΓΙΑ 1 ΕΤΟΣ ΤΟΥ FORTIAPPSEC CLOUD (CLOUD WAF)",
-      "buyer": "ΔΙΑΧΕΙΡΙΣΤΗΣ ΑΠΕ & ΕΓΓΥΗΣΕΩΝ ΠΡΟΕΛΕΥΣΗΣ ΑΕ",
-      "buyerCountry": "GR",
-      "cpv": [
-        "72268000-1"
-      ],
-      "value": 31620,
-      "currency": "EUR",
-      "deadline": "2026-12-05",
-      "publicationDate": "2026-11-30",
-      "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020316826",
-      "relatedActs": [
-        {
-          "code": "26REQ020196559",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020196559"
-        }
-      ]
-    },
     {
       "id": "KIMDIS-26PROC020326798",
       "source": "KIMDIS",
@@ -170,9 +103,9 @@
       "buyer": "ΑΡΧΑΙΟΛΟΓΙΚΟ ΜΟΥΣΕΙΟ ΘΕΣΣΑΛΟΝΙΚΗΣ",
       "buyerCountry": "GR",
       "cpv": [
-        "72268000-1",
+        "72261000-2",
         "80533100-0",
-        "72261000-2"
+        "72268000-1"
       ],
       "value": 4271.8,
       "currency": "EUR",
@@ -298,8 +231,8 @@
       "buyer": "ΝΟΜ.ΓΕΝ. ΝΟΣΟΚΟΜΕΙΟ ΛΕΙΒΑΔΙΑΣ",
       "buyerCountry": "GR",
       "cpv": [
-        "72261000-2",
-        "31711310-9"
+        "31711310-9",
+        "72261000-2"
       ],
       "value": 5329.17,
       "currency": "EUR",
@@ -368,8 +301,8 @@
       "cpv": [
         "79340000-9",
         "72400000-4",
-        "72415000-2",
-        "72261000-2"
+        "72261000-2",
+        "72415000-2"
       ],
       "value": 37200,
       "currency": "EUR",
@@ -453,8 +386,8 @@
       "buyer": "ΥΠΟΥΡΓΕΙΟ ΠΟΛΙΤΙΣΜΟΥ",
       "buyerCountry": "GR",
       "cpv": [
-        "72212224-5",
         "72261000-2",
+        "72212224-5",
         "72420000-0"
       ],
       "value": 2999.99,
@@ -619,8 +552,8 @@
       "buyer": "ΔΗΜΟΣ ΣΑΡΩΝΙΚΟΥ",
       "buyerCountry": "GR",
       "cpv": [
-        "30124000-4",
-        "72267000-4"
+        "72267000-4",
+        "30124000-4"
       ],
       "value": 33870.3,
       "currency": "EUR",
@@ -705,8 +638,8 @@
       "buyerCountry": "GR",
       "cpv": [
         "72267000-4",
-        "51600000-8",
-        "72600000-6"
+        "72600000-6",
+        "51600000-8"
       ],
       "value": 8000.01,
       "currency": "EUR",
@@ -744,16 +677,16 @@
       "cpv": [
         "50312120-2",
         "64216200-5",
-        "72710000-0",
+        "51611000-8",
+        "50322000-8",
+        "72260000-5",
+        "50323200-7",
+        "50324000-2",
         "50312110-9",
+        "72110000-9",
         "72000000-5",
         "50323100-6",
-        "72110000-9",
-        "50322000-8",
-        "50324000-2",
-        "50323200-7",
-        "72260000-5",
-        "51611000-8"
+        "72710000-0"
       ],
       "value": 28464.7,
       "currency": "EUR",
@@ -774,9 +707,9 @@
       "buyer": "ΕΛΛΗΝΙΚΟΣ ΓΕΩΡΓΙΚΟΣ ΟΡΓΑΝΙΣΜΟΣ-ΔΗΜΗΤΡΑ",
       "buyerCountry": "GR",
       "cpv": [
-        "38221000-0",
         "44423000-1",
-        "72200000-7"
+        "72200000-7",
+        "38221000-0"
       ],
       "value": 76850,
       "currency": "EUR",
@@ -819,9 +752,9 @@
       "buyerCountry": "GR",
       "cpv": [
         "72316000-3",
-        "72221000-0",
         "72200000-7",
-        "85312320-8"
+        "85312320-8",
+        "72221000-0"
       ],
       "value": 3227643.6,
       "currency": "EUR",
@@ -842,9 +775,9 @@
       "buyer": "ΚΕΝΤΡΟ ΤΕΚΜΗΡΙΩΣΗΣ ΚΑΙ ΚΟΣΤΟΛΟΓΗΣΗΣ ΝΟΣΟΚΟΜΕΙΑΚΩΝ ΥΠΗΡΕΣΙΩΝ  ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ",
       "buyerCountry": "GR",
       "cpv": [
-        "72316000-3",
-        "72200000-7",
         "85312320-8",
+        "72200000-7",
+        "72316000-3",
         "72221000-0"
       ],
       "value": 3227643.6,
@@ -866,12 +799,12 @@
       "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΒΟΡΕΙΟΥ ΑΙΓΑΙΟΥ",
       "buyerCountry": "GR",
       "cpv": [
-        "72261000-2",
-        "72224000-1",
-        "35112000-2",
-        "72262000-9",
+        "80510000-2",
         "35120000-1",
-        "80510000-2"
+        "72261000-2",
+        "72262000-9",
+        "72224000-1",
+        "35112000-2"
       ],
       "value": 3000000,
       "currency": "EUR",
@@ -892,12 +825,12 @@
       "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΒΟΡΕΙΟΥ ΑΙΓΑΙΟΥ",
       "buyerCountry": "GR",
       "cpv": [
-        "80510000-2",
-        "72261000-2",
-        "35120000-1",
-        "72262000-9",
         "72224000-1",
-        "35112000-2"
+        "35120000-1",
+        "35112000-2",
+        "72262000-9",
+        "80510000-2",
+        "72261000-2"
       ],
       "value": 3000000,
       "currency": "EUR",
@@ -981,8 +914,8 @@
       "buyer": "ΑΡΧΑΙΟΛΟΓΙΚΟ ΜΟΥΣΕΙΟ ΘΕΣΣΑΛΟΝΙΚΗΣ",
       "buyerCountry": "GR",
       "cpv": [
-        "72261000-2",
-        "72267000-4"
+        "72267000-4",
+        "72261000-2"
       ],
       "value": 1674,
       "currency": "EUR",
@@ -1232,20 +1165,20 @@
       "buyerCountry": "GR",
       "cpv": [
         "79950000-8",
-        "72253100-4",
-        "72262000-9",
-        "35125200-8",
         "72220000-3",
-        "22457000-8",
-        "48730000-4",
-        "50312600-1",
-        "72221000-0",
-        "51212000-1",
-        "72413000-8",
-        "80533100-0",
-        "48450000-7",
         "30162000-2",
+        "51212000-1",
+        "72221000-0",
+        "72413000-8",
+        "50312600-1",
+        "72253100-4",
+        "35125200-8",
+        "72262000-9",
         "72000000-5",
+        "48730000-4",
+        "48450000-7",
+        "80533100-0",
+        "22457000-8",
         "72253200-5"
       ],
       "value": 34994040,
@@ -1267,22 +1200,22 @@
       "buyer": "ΚΟΙΝΩΝΙΑ ΤΗΣ ΠΛΗΡΟΦΟΡΙΑΣ ΑΕ",
       "buyerCountry": "GR",
       "cpv": [
-        "48730000-4",
         "72413000-8",
-        "72000000-5",
+        "72221000-0",
+        "72262000-9",
+        "80533100-0",
+        "79950000-8",
         "72220000-3",
         "35125200-8",
-        "72253200-5",
-        "80533100-0",
-        "72253100-4",
-        "30162000-2",
-        "72262000-9",
-        "48450000-7",
-        "22457000-8",
         "51212000-1",
-        "79950000-8",
+        "72000000-5",
+        "22457000-8",
+        "30162000-2",
+        "48450000-7",
         "50312600-1",
-        "72221000-0"
+        "72253200-5",
+        "48730000-4",
+        "72253100-4"
       ],
       "value": 34994040,
       "currency": "EUR",
@@ -1303,8 +1236,8 @@
       "buyer": "ΚΟΙΝΩΝΙΑ ΤΗΣ ΠΛΗΡΟΦΟΡΙΑΣ ΑΕ",
       "buyerCountry": "GR",
       "cpv": [
-        "72262000-9",
         "80533100-0",
+        "72262000-9",
         "72000000-5"
       ],
       "value": 1674000,
@@ -1326,8 +1259,8 @@
       "buyer": "ΚΟΙΝΩΝΙΑ ΤΗΣ ΠΛΗΡΟΦΟΡΙΑΣ ΑΕ",
       "buyerCountry": "GR",
       "cpv": [
-        "80533100-0",
         "72262000-9",
+        "80533100-0",
         "72000000-5"
       ],
       "value": 1674000,
@@ -1412,10 +1345,10 @@
       "buyer": "ΥΠΟΥΡΓΕΙΟ ΥΓΕΙΑΣ ΚΑΙ ΚΟΙΝΩΝΙΚΩΝ ΑΣΦΑΛΙΣΕΩΝ",
       "buyerCountry": "GR",
       "cpv": [
-        "80340000-9",
         "79713000-5",
-        "72261000-2",
-        "90919200-4"
+        "90919200-4",
+        "80340000-9",
+        "72261000-2"
       ],
       "value": 59999.99,
       "currency": "EUR",
@@ -1585,9 +1518,9 @@
       "buyer": "ΚΕΝΤΡΟ ΤΕΚΜΗΡΙΩΣΗΣ ΚΑΙ ΚΟΣΤΟΛΟΓΗΣΗΣ ΝΟΣΟΚΟΜΕΙΑΚΩΝ ΥΠΗΡΕΣΙΩΝ  ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ",
       "buyerCountry": "GR",
       "cpv": [
-        "72222300-0",
         "72246000-1",
         "72266000-7",
+        "72222300-0",
         "72000000-5",
         "72262000-9"
       ],
@@ -1610,11 +1543,11 @@
       "buyer": "ΚΕΝΤΡΟ ΤΕΚΜΗΡΙΩΣΗΣ ΚΑΙ ΚΟΣΤΟΛΟΓΗΣΗΣ ΝΟΣΟΚΟΜΕΙΑΚΩΝ ΥΠΗΡΕΣΙΩΝ  ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ",
       "buyerCountry": "GR",
       "cpv": [
-        "72262000-9",
+        "72246000-1",
         "72000000-5",
         "72222300-0",
         "72266000-7",
-        "72246000-1"
+        "72262000-9"
       ],
       "value": 6795200,
       "currency": "EUR",
@@ -1651,8 +1584,8 @@
       "buyer": "ΔΗΜΟΣ ΙΣΤΙΑΙΑΣ - ΑΙΔΗΨΟΥ",
       "buyerCountry": "GR",
       "cpv": [
-        "72413000-8",
-        "72400000-4"
+        "72400000-4",
+        "72413000-8"
       ],
       "value": 2999.56,
       "currency": "EUR",
@@ -1725,12 +1658,12 @@
       "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020363207",
       "relatedActs": [
         {
-          "code": "26REQ020103762",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020103762"
-        },
-        {
           "code": "26REQ020264284",
           "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020264284"
+        },
+        {
+          "code": "26REQ020103762",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ020103762"
         }
       ]
     },
@@ -1819,9 +1752,9 @@
       "buyer": "ΚΡΑΤΙΚΟ ΩΔΕΙΟ ΘΕΣΣΑΛΟΝΙΚΗΣ",
       "buyerCountry": "GR",
       "cpv": [
-        "30200000-1",
         "72000000-5",
-        "79822500-7"
+        "79822500-7",
+        "30200000-1"
       ],
       "value": 852828,
       "currency": "EUR",
@@ -1884,8 +1817,8 @@
       "buyer": "ΔΗΜΟΣ ΑΣΠΡΟΠΥΡΓΟΥ",
       "buyerCountry": "GR",
       "cpv": [
-        "72415000-2",
-        "72261000-2"
+        "72261000-2",
+        "72415000-2"
       ],
       "value": 7874,
       "currency": "EUR",
@@ -1927,8 +1860,8 @@
       "buyer": "ΔΗΜΟΣ ΡΑΦΗΝΑΣ - ΠΙΚΕΡΜΙΟΥ",
       "buyerCountry": "GR",
       "cpv": [
-        "72261000-2",
-        "72267000-4"
+        "72267000-4",
+        "72261000-2"
       ],
       "value": 37076,
       "currency": "EUR",
@@ -1970,8 +1903,8 @@
       "buyer": "ΔΗΜΟΣ ΑΜΑΡΟΥΣΙΟΥ",
       "buyerCountry": "GR",
       "cpv": [
-        "38422000-9",
         "48100000-9",
+        "38422000-9",
         "72261000-2"
       ],
       "value": 37191.32,
@@ -2164,9 +2097,9 @@
       "buyer": "ΔΗΜΟΣ ΚΕΑΣ",
       "buyerCountry": "GR",
       "cpv": [
-        "31682210-5",
+        "72268000-1",
         "48600000-4",
-        "72268000-1"
+        "31682210-5"
       ],
       "value": 297600,
       "currency": "EUR",
@@ -2299,13 +2232,13 @@
       "buyer": "ΥΠΟΥΡΓΕΙΟ ΕΡΓΑΣΙΑΣ ΚΑΙ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ",
       "buyerCountry": "GR",
       "cpv": [
+        "48000000-8",
         "79341000-6",
+        "79400000-8",
+        "72262000-9",
         "79952000-2",
         "72000000-5",
-        "79400000-8",
         "79341400-0",
-        "72262000-9",
-        "48000000-8",
         "80533100-0"
       ],
       "value": 7316000,
@@ -2327,14 +2260,14 @@
       "buyer": "ΥΠΟΥΡΓΕΙΟ ΕΡΓΑΣΙΑΣ ΚΑΙ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ",
       "buyerCountry": "GR",
       "cpv": [
-        "79341400-0",
         "79952000-2",
+        "79341400-0",
         "48000000-8",
-        "79400000-8",
-        "72000000-5",
         "79341000-6",
+        "72262000-9",
         "80533100-0",
-        "72262000-9"
+        "72000000-5",
+        "79400000-8"
       ],
       "value": 7316000,
       "currency": "EUR",
@@ -2355,13 +2288,13 @@
       "buyer": "ΔΗΜΟΣ ΑΙΓΙΑΛΕΙΑΣ",
       "buyerCountry": "GR",
       "cpv": [
-        "79342200-5",
-        "79342000-3",
-        "79952000-2",
-        "72224000-1",
         "73220000-0",
-        "79415200-8",
-        "79315000-5"
+        "79952000-2",
+        "79342000-3",
+        "79342200-5",
+        "72224000-1",
+        "79315000-5",
+        "79415200-8"
       ],
       "value": 198633.75,
       "currency": "EUR",
@@ -2382,13 +2315,13 @@
       "buyer": "ΔΗΜΟΣ ΑΙΓΙΑΛΕΙΑΣ",
       "buyerCountry": "GR",
       "cpv": [
+        "79342200-5",
+        "79342000-3",
+        "72224000-1",
         "79952000-2",
         "79315000-5",
-        "79342200-5",
         "79415200-8",
-        "79342000-3",
-        "73220000-0",
-        "72224000-1"
+        "73220000-0"
       ],
       "value": 198633.75,
       "currency": "EUR",
@@ -2508,8 +2441,8 @@
       "buyer": "ΗΛΕΚΤΡΟΝΙΚΟΣ ΕΘΝΙΚΟΣ ΦΟΡΕΑΣ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ",
       "buyerCountry": "GR",
       "cpv": [
-        "72310000-1",
-        "72262000-9"
+        "72262000-9",
+        "72310000-1"
       ],
       "value": 16406688,
       "currency": "EUR",
@@ -2530,8 +2463,8 @@
       "buyer": "ΗΛΕΚΤΡΟΝΙΚΟΣ ΕΘΝΙΚΟΣ ΦΟΡΕΑΣ ΚΟΙΝΩΝΙΚΗΣ ΑΣΦΑΛΙΣΗΣ",
       "buyerCountry": "GR",
       "cpv": [
-        "72310000-1",
-        "72262000-9"
+        "72262000-9",
+        "72310000-1"
       ],
       "value": 16406688,
       "currency": "EUR",
@@ -2590,13 +2523,13 @@
       "buyer": "ΑΝΑΠΤΥΞΙΑΚΟΣ ΟΡΓΑΝΙΣΜΟΣ ΠΕΛΟΠΟΝΝΗΣΟΥ Α.Ε. - Α.Ο.Τ.Α.",
       "buyerCountry": "GR",
       "cpv": [
+        "90713000-8",
+        "90714100-6",
+        "72000000-5",
+        "48000000-8",
         "90711000-4",
         "80533100-0",
-        "90713000-8",
-        "48000000-8",
-        "90700000-4",
-        "72000000-5",
-        "90714100-6"
+        "90700000-4"
       ],
       "value": 1726399.99,
       "currency": "EUR",
@@ -2612,13 +2545,13 @@
       "buyer": "ΑΝΑΠΤΥΞΙΑΚΟΣ ΟΡΓΑΝΙΣΜΟΣ ΠΕΛΟΠΟΝΝΗΣΟΥ Α.Ε. - Α.Ο.Τ.Α.",
       "buyerCountry": "GR",
       "cpv": [
-        "72000000-5",
-        "80533100-0",
-        "90711000-4",
-        "48000000-8",
-        "90714100-6",
         "90713000-8",
-        "90700000-4"
+        "90711000-4",
+        "80533100-0",
+        "72000000-5",
+        "90700000-4",
+        "90714100-6",
+        "48000000-8"
       ],
       "value": 1726399.99,
       "currency": "EUR",
@@ -2635,15 +2568,15 @@
       "buyerCountry": "GR",
       "cpv": [
         "79342000-3",
+        "79342200-5",
         "79310000-0",
-        "79952000-2",
-        "72400000-4",
-        "79411000-8",
-        "79340000-9",
         "79341100-7",
         "92111200-4",
-        "72224000-1",
-        "79342200-5"
+        "79340000-9",
+        "79411000-8",
+        "79952000-2",
+        "72400000-4",
+        "72224000-1"
       ],
       "value": 1947000,
       "currency": "EUR",
@@ -2652,12 +2585,12 @@
       "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020236288",
       "relatedActs": [
         {
-          "code": "26REQ018753581",
-          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ018753581"
-        },
-        {
           "code": "26REQ019176272",
           "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ019176272"
+        },
+        {
+          "code": "26REQ018753581",
+          "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26REQ018753581"
         },
         {
           "code": "26REQ019200036",
@@ -2672,16 +2605,16 @@
       "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΣΤΕΡΕΑΣ ΕΛΛΑΔΑΣ",
       "buyerCountry": "GR",
       "cpv": [
-        "79340000-9",
+        "79341100-7",
         "79952000-2",
-        "79342200-5",
-        "72224000-1",
-        "79310000-0",
-        "79342000-3",
-        "92111200-4",
-        "72400000-4",
         "79411000-8",
-        "79341100-7"
+        "72224000-1",
+        "79342000-3",
+        "79340000-9",
+        "72400000-4",
+        "79342200-5",
+        "92111200-4",
+        "79310000-0"
       ],
       "value": 1947000,
       "currency": "EUR",
@@ -2731,9 +2664,9 @@
       "buyer": "ΕΘΝΙΚΟ ΚΕΝΤΡΟ ΤΕΚΜΗΡΙΩΣΗΣ ΚΑΙ ΗΛΕΚΤΡΟΝΙΚΟΥ ΠΕΡΙΕΧΟΜΕΝΟΥ",
       "buyerCountry": "GR",
       "cpv": [
-        "72222300-0",
+        "72316000-3",
         "72000000-5",
-        "72316000-3"
+        "72222300-0"
       ],
       "value": 496000,
       "currency": "EUR",
@@ -2755,8 +2688,8 @@
       "buyerCountry": "GR",
       "cpv": [
         "72316000-3",
-        "72000000-5",
-        "72222300-0"
+        "72222300-0",
+        "72000000-5"
       ],
       "value": 496000,
       "currency": "EUR",
@@ -2777,17 +2710,17 @@
       "buyer": "ΔΗΜΟΣ ΠΡΟΣΟΤΣΑΝΗΣ",
       "buyerCountry": "GR",
       "cpv": [
-        "72230000-6",
-        "48422000-2",
         "30230000-0",
-        "72300000-8",
-        "72212516-9",
         "48000000-8",
+        "72300000-8",
+        "72230000-6",
+        "72212516-9",
+        "48219300-9",
+        "48422000-2",
         "32441300-9",
-        "48211000-0",
         "31710000-6",
         "72252000-6",
-        "48219300-9"
+        "48211000-0"
       ],
       "value": 338520,
       "currency": "EUR",
@@ -2808,17 +2741,17 @@
       "buyer": "ΔΗΜΟΣ ΠΡΟΣΟΤΣΑΝΗΣ",
       "buyerCountry": "GR",
       "cpv": [
-        "48219300-9",
+        "48422000-2",
         "72230000-6",
-        "72212516-9",
-        "72300000-8",
-        "48211000-0",
         "48000000-8",
         "30230000-0",
+        "48219300-9",
+        "72212516-9",
         "32441300-9",
-        "31710000-6",
+        "48211000-0",
         "72252000-6",
-        "48422000-2"
+        "72300000-8",
+        "31710000-6"
       ],
       "value": 338520,
       "currency": "EUR",
@@ -2840,10 +2773,10 @@
       "buyerCountry": "GR",
       "cpv": [
         "35125100-7",
-        "51210000-7",
+        "72224000-1",
         "72200000-7",
-        "32441200-8",
-        "72224000-1"
+        "51210000-7",
+        "32441200-8"
       ],
       "value": 18600000,
       "currency": "EUR",
@@ -2865,10 +2798,10 @@
       "buyerCountry": "GR",
       "cpv": [
         "32441200-8",
-        "72224000-1",
-        "51210000-7",
+        "72200000-7",
         "35125100-7",
-        "72200000-7"
+        "72224000-1",
+        "51210000-7"
       ],
       "value": 18600000,
       "currency": "EUR",
@@ -2997,8 +2930,8 @@
       "buyer": "ΚΟΙΝΩΝΙΑ ΤΗΣ ΠΛΗΡΟΦΟΡΙΑΣ ΑΕ",
       "buyerCountry": "GR",
       "cpv": [
-        "72262000-9",
-        "72000000-5"
+        "72000000-5",
+        "72262000-9"
       ],
       "value": 4464000,
       "currency": "EUR",
@@ -3019,11 +2952,11 @@
       "buyer": "ΠΑΝΕΠΙΣΤΗΜΙΟ ΑΙΓΑΙΟΥ",
       "buyerCountry": "GR",
       "cpv": [
-        "72253200-5",
-        "72268000-1",
         "72261000-2",
-        "50324100-3",
-        "79980000-7"
+        "72268000-1",
+        "79980000-7",
+        "72253200-5",
+        "50324100-3"
       ],
       "value": 439760,
       "currency": "EUR",
@@ -3047,8 +2980,8 @@
         "72253200-5",
         "72261000-2",
         "72268000-1",
-        "79980000-7",
-        "50324100-3"
+        "50324100-3",
+        "79980000-7"
       ],
       "value": 439760,
       "currency": "EUR",
@@ -3070,8 +3003,8 @@
       "buyerCountry": "GR",
       "cpv": [
         "72212000-4",
-        "32441200-8",
         "34992100-8",
+        "32441200-8",
         "35125100-7",
         "45316000-5",
         "32441300-9"
@@ -3095,12 +3028,12 @@
       "buyer": "ΔΗΜΟΣ ΧΙΟΥ",
       "buyerCountry": "GR",
       "cpv": [
-        "72212000-4",
         "32441300-9",
+        "72212000-4",
         "45316000-5",
         "35125100-7",
-        "32441200-8",
-        "34992100-8"
+        "34992100-8",
+        "32441200-8"
       ],
       "value": 736149.12,
       "currency": "EUR",
@@ -3136,6 +3069,21 @@
       ]
     },
     {
+      "id": "TED-845800-2026",
+      "source": "TED",
+      "title": "Greece – Information technology services – ΔΕΑ-525098-Παροχή υπηρεσιών διαχείρισης υποδομών λογισμικού, ανάπτυξης λογισμικού και συντήρησης, για τους Ιστότοπους του ΑΔΜΗΕ",
+      "buyer": "ΑΝΕΞΑΡΤΗΤΟΣ ΔΙΑΧΕΙΡΙΣΤΗΣ ΜΕΤΑΦΟΡΑΣ ΗΛΕΚΤΡΙΚΗΣ ΕΝΕΡΓΕΙΑΣ Α.Ε. (ΑΔΜΗΕ Α.Ε.)",
+      "buyerCountry": "GRC",
+      "cpv": [
+        "72222300"
+      ],
+      "value": 472500,
+      "currency": "EUR",
+      "deadline": null,
+      "publicationDate": "2026-12-04",
+      "url": "https://ted.europa.eu/en/notice/-/detail/845800-2026"
+    },
+    {
       "id": "TED-846658-2026",
       "source": "TED",
       "title": "Greece – System and support services – Λειτουργία, Συντήρηση, Υποστήριξη και Αναβάθμιση της ψηφιακής πλατφόρμας του Ψηφιακού Φροντιστηρίου, καθώς και η υποστήριξη της λειτουργίας των υποδομών φιλοξενίας των υφιστάμενων πληροφοριακών υποδομών του ΙΕΠ, τόσο των εγκατεστημένων σε περιβάλλον του Φορέα (on-premises) όσο και εκείνων που φιλοξενούνται σε περιβάλλον δημόσιου νέφους (public cloud)",
@@ -3156,39 +3104,21 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/846658-2026"
     },
     {
-      "id": "TED-845800-2026",
+      "id": "TED-845320-2026",
       "source": "TED",
-      "title": "Greece – Information technology services – ΔΕΑ-525098-Παροχή υπηρεσιών διαχείρισης υποδομών λογισμικού, ανάπτυξης λογισμικού και συντήρησης, για τους Ιστότοπους του ΑΔΜΗΕ",
-      "buyer": "ΑΝΕΞΑΡΤΗΤΟΣ ΔΙΑΧΕΙΡΙΣΤΗΣ ΜΕΤΑΦΟΡΑΣ ΗΛΕΚΤΡΙΚΗΣ ΕΝΕΡΓΕΙΑΣ Α.Ε. (ΑΔΜΗΕ Α.Ε.)",
+      "title": "Greece – Software development services – «Ψηφιακός Μετασχηματισμός Διαδικασιών Κτήσης Ιθαγένειας»",
+      "buyer": "ΚΟΙΝΩΝΙΑ ΤΗΣ ΠΛΗΡΟΦΟΡΙΑΣ Μ.Α.Ε. (ΚτΠ ΜΑΕ)",
       "buyerCountry": "GRC",
       "cpv": [
-        "72222300"
+        "72262000",
+        "72000000",
+        "80500000"
       ],
-      "value": 472500,
+      "value": 4702680,
       "currency": "EUR",
       "deadline": null,
       "publicationDate": "2026-12-04",
-      "url": "https://ted.europa.eu/en/notice/-/detail/845800-2026"
-    },
-    {
-      "id": "TED-844542-2026",
-      "source": "TED",
-      "title": "Greece – Systems support services – ΔΕΑ-525017-Προμήθεια εξοπλισμού, αδειών λογισμικού (χρήσης και συντήρησης) και υπηρεσιών υλοποίησης / παραμετροποίησης και θέσης σε λειτουργία συστήματος τηλεματικής για τον στόλο οχημάτων της ΑΔΜΗΕ Α.Ε",
-      "buyer": "ΑΝΕΞΑΡΤΗΤΟΣ ΔΙΑΧΕΙΡΙΣΤΗΣ ΜΕΤΑΦΟΡΑΣ ΗΛΕΚΤΡΙΚΗΣ ΕΝΕΡΓΕΙΑΣ Α.Ε. (ΑΔΜΗΕ Α.Ε.)",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "72253200",
-        "51611100",
-        "72500000",
-        "72514200",
-        "80533100",
-        "72514300"
-      ],
-      "value": 9584518.5,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-12-04",
-      "url": "https://ted.europa.eu/en/notice/-/detail/844542-2026"
+      "url": "https://ted.europa.eu/en/notice/-/detail/845320-2026"
     },
     {
       "id": "TED-844065-2026",
@@ -3222,40 +3152,24 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/844266-2026"
     },
     {
-      "id": "TED-845320-2026",
+      "id": "TED-844542-2026",
       "source": "TED",
-      "title": "Greece – Software development services – «Ψηφιακός Μετασχηματισμός Διαδικασιών Κτήσης Ιθαγένειας»",
-      "buyer": "ΚΟΙΝΩΝΙΑ ΤΗΣ ΠΛΗΡΟΦΟΡΙΑΣ Μ.Α.Ε. (ΚτΠ ΜΑΕ)",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "72262000",
-        "72000000",
-        "80500000"
-      ],
-      "value": 4702680,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-12-04",
-      "url": "https://ted.europa.eu/en/notice/-/detail/845320-2026"
-    },
-    {
-      "id": "TED-841277-2026",
-      "source": "TED",
-      "title": "Greece – Systems support services – Ανανέωση συμβολαίων συντήρησης-υποστήριξης εφαρμογών πληροφορικής του Πανεπιστημίου Αιγαίου",
-      "buyer": "ΠΑΝΕΠΙΣΤΗΜΙΟ ΑΙΓΑΙΟΥ",
+      "title": "Greece – Systems support services – ΔΕΑ-525017-Προμήθεια εξοπλισμού, αδειών λογισμικού (χρήσης και συντήρησης) και υπηρεσιών υλοποίησης / παραμετροποίησης και θέσης σε λειτουργία συστήματος τηλεματικής για τον στόλο οχημάτων της ΑΔΜΗΕ Α.Ε",
+      "buyer": "ΑΝΕΞΑΡΤΗΤΟΣ ΔΙΑΧΕΙΡΙΣΤΗΣ ΜΕΤΑΦΟΡΑΣ ΗΛΕΚΤΡΙΚΗΣ ΕΝΕΡΓΕΙΑΣ Α.Ε. (ΑΔΜΗΕ Α.Ε.)",
       "buyerCountry": "GRC",
       "cpv": [
         "72253200",
-        "72261000",
-        "72268000",
-        "50324100",
-        "79980000"
+        "51611100",
+        "72500000",
+        "72514200",
+        "80533100",
+        "72514300"
       ],
-      "value": 354645.16,
+      "value": 9584518.5,
       "currency": "EUR",
       "deadline": null,
-      "publicationDate": "2026-12-03",
-      "url": "https://ted.europa.eu/en/notice/-/detail/841277-2026"
+      "publicationDate": "2026-12-04",
+      "url": "https://ted.europa.eu/en/notice/-/detail/844542-2026"
     },
     {
       "id": "TED-839571-2026",
@@ -3277,6 +3191,25 @@
       "deadline": null,
       "publicationDate": "2026-12-03",
       "url": "https://ted.europa.eu/en/notice/-/detail/839571-2026"
+    },
+    {
+      "id": "TED-841277-2026",
+      "source": "TED",
+      "title": "Greece – Systems support services – Ανανέωση συμβολαίων συντήρησης-υποστήριξης εφαρμογών πληροφορικής του Πανεπιστημίου Αιγαίου",
+      "buyer": "ΠΑΝΕΠΙΣΤΗΜΙΟ ΑΙΓΑΙΟΥ",
+      "buyerCountry": "GRC",
+      "cpv": [
+        "72253200",
+        "72261000",
+        "72268000",
+        "50324100",
+        "79980000"
+      ],
+      "value": 354645.16,
+      "currency": "EUR",
+      "deadline": null,
+      "publicationDate": "2026-12-03",
+      "url": "https://ted.europa.eu/en/notice/-/detail/841277-2026"
     },
     {
       "id": "TED-837677-2026",
@@ -3348,6 +3281,25 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/832875-2026"
     },
     {
+      "id": "TED-829923-2026",
+      "source": "TED",
+      "title": "Greece – Computer screens and consoles – Δράσεις και μέτρα για τη θωράκιση της Πολιτικής Προστασίας του ΔΗΜΟΥ ΑΜΦΙΛΟΧΙΑΣ",
+      "buyer": "ΔΗΜΟΣ ΑΜΦΙΛΟΧΙΑΣ",
+      "buyerCountry": "GRC",
+      "cpv": [
+        "30231000",
+        "48000000",
+        "72262000",
+        "31625100",
+        "31154000"
+      ],
+      "value": 524641.52,
+      "currency": "EUR",
+      "deadline": null,
+      "publicationDate": "2026-11-30",
+      "url": "https://ted.europa.eu/en/notice/-/detail/829923-2026"
+    },
+    {
       "id": "TED-828323-2026",
       "source": "TED",
       "title": "Greece – IT services: consulting, software development, Internet and support – ΠΑΡΟΧΗ ΤΕΧΝΙΚΗΣ ΚΑΙ ΣΥΜΒΟΥΛΕΥΤΙΚΗΣ ΥΠΟΣΤΗΡΙΞΗΣ ΚΑΤΑ ΤΗΝ ΑΝΑΠΤΥΞΗ ΚΑΙ ΛΕΙΤΟΥΡΓΙΑ ΜΗΧΑΝΙΣΜΟΥ ΠΑΡΑΚΟΛΟΥΘΗΣΗΣ ΚΛΙΜΑΤΙΚΗΣ ΑΛΛΑΓΗΣ",
@@ -3367,25 +3319,6 @@
       "deadline": null,
       "publicationDate": "2026-11-30",
       "url": "https://ted.europa.eu/en/notice/-/detail/828323-2026"
-    },
-    {
-      "id": "TED-829923-2026",
-      "source": "TED",
-      "title": "Greece – Computer screens and consoles – Δράσεις και μέτρα για τη θωράκιση της Πολιτικής Προστασίας του ΔΗΜΟΥ ΑΜΦΙΛΟΧΙΑΣ",
-      "buyer": "ΔΗΜΟΣ ΑΜΦΙΛΟΧΙΑΣ",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "30231000",
-        "48000000",
-        "72262000",
-        "31625100",
-        "31154000"
-      ],
-      "value": 524641.52,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-30",
-      "url": "https://ted.europa.eu/en/notice/-/detail/829923-2026"
     },
     {
       "id": "TED-825529-2026",
@@ -3426,23 +3359,6 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/821202-2026"
     },
     {
-      "id": "TED-821091-2026",
-      "source": "TED",
-      "title": "Greece – Information technology services – Ψηφιακός Κόμβος ΑΙ για τη Βιωσιμότητα και την Κλιματική Ανθεκτικότητα των νεοφυών και μικρομεσαίων επιχειρήσεων – Υποέργο 2: Ανάπτυξη και Λειτουργία Ψηφιακού Κόμβου AI για τη Βιωσιμότητα και την Κλιματική Ανθεκτικότητα των ΜμΕ",
-      "buyer": "Εθνικό Κέντρο Τεκμηρίωσης & Ηλεκτρονικού Περιεχομένου (ΕΚΤ)",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "72222300",
-        "72000000",
-        "72316000"
-      ],
-      "value": 400000,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-26",
-      "url": "https://ted.europa.eu/en/notice/-/detail/821091-2026"
-    },
-    {
       "id": "TED-822940-2026",
       "source": "TED",
       "title": "Greece – Computer screens and consoles – Δράσεις και μέτρα για τη θωράκιση της Πολιτικής Προστασίας του ΔΗΜΟΥ ΑΜΦΙΛΟΧΙΑΣ",
@@ -3476,6 +3392,23 @@
       "deadline": null,
       "publicationDate": "2026-11-26",
       "url": "https://ted.europa.eu/en/notice/-/detail/824483-2026"
+    },
+    {
+      "id": "TED-821091-2026",
+      "source": "TED",
+      "title": "Greece – Information technology services – Ψηφιακός Κόμβος ΑΙ για τη Βιωσιμότητα και την Κλιματική Ανθεκτικότητα των νεοφυών και μικρομεσαίων επιχειρήσεων – Υποέργο 2: Ανάπτυξη και Λειτουργία Ψηφιακού Κόμβου AI για τη Βιωσιμότητα και την Κλιματική Ανθεκτικότητα των ΜμΕ",
+      "buyer": "Εθνικό Κέντρο Τεκμηρίωσης & Ηλεκτρονικού Περιεχομένου (ΕΚΤ)",
+      "buyerCountry": "GRC",
+      "cpv": [
+        "72222300",
+        "72000000",
+        "72316000"
+      ],
+      "value": 400000,
+      "currency": "EUR",
+      "deadline": null,
+      "publicationDate": "2026-11-26",
+      "url": "https://ted.europa.eu/en/notice/-/detail/821091-2026"
     },
     {
       "id": "TED-819115-2026",
@@ -3523,6 +3456,25 @@
       "deadline": null,
       "publicationDate": "2026-11-25",
       "url": "https://ted.europa.eu/en/notice/-/detail/818487-2026"
+    },
+    {
+      "id": "TED-818635-2026",
+      "source": "TED",
+      "title": "Greece – Software programming and consultancy services – Ανάπτυξη IoT συστήματος παρακολούθησης φρεατίων και ρεμάτων για τη βελτίωση της λειτουργίας, της συντήρησης και της ασφάλειας του δικτύου απορροής ομβρίων υδάτων",
+      "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΑΤΤΙΚΗΣ",
+      "buyerCountry": "GRC",
+      "cpv": [
+        "72200000",
+        "35125100",
+        "32441200",
+        "51210000",
+        "72224000"
+      ],
+      "value": 15000000,
+      "currency": "EUR",
+      "deadline": null,
+      "publicationDate": "2026-11-25",
+      "url": "https://ted.europa.eu/en/notice/-/detail/818635-2026"
     },
     {
       "id": "TED-820077-2026",
@@ -3574,25 +3526,6 @@
       "deadline": null,
       "publicationDate": "2026-11-25",
       "url": "https://ted.europa.eu/en/notice/-/detail/820077-2026"
-    },
-    {
-      "id": "TED-818635-2026",
-      "source": "TED",
-      "title": "Greece – Software programming and consultancy services – Ανάπτυξη IoT συστήματος παρακολούθησης φρεατίων και ρεμάτων για τη βελτίωση της λειτουργίας, της συντήρησης και της ασφάλειας του δικτύου απορροής ομβρίων υδάτων",
-      "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΑΤΤΙΚΗΣ",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "72200000",
-        "35125100",
-        "32441200",
-        "51210000",
-        "72224000"
-      ],
-      "value": 15000000,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-25",
-      "url": "https://ted.europa.eu/en/notice/-/detail/818635-2026"
     },
     {
       "id": "TED-814303-2026",
@@ -3781,21 +3714,6 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/810184-2026"
     },
     {
-      "id": "TED-809081-2026",
-      "source": "TED",
-      "title": "Greece – IT services: consulting, software development, Internet and support – Exceptional Negotiated procedure for 50% Increase of ENISA F-OSU-25-C16 LOT 4 Contract Ceiling",
-      "buyer": "European Union Agency for Cybersecurity (ENISA)",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "72000000"
-      ],
-      "value": 1350000,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-20",
-      "url": "https://ted.europa.eu/en/notice/-/detail/809081-2026"
-    },
-    {
       "id": "TED-809825-2026",
       "source": "TED",
       "title": "Greece – IT services: consulting, software development, Internet and support – ΠΑΡΟΧΗ ΥΠΗΡΕΣΙΩΝ ΚΥΒΕΡΝΟΑΣΦΑΛΕΙΑΣ ΚΑΙ ΕΝΙΣΧΥΣΗΣ ΤΩΝ ΠΛΗΡΟΦΟΡΙΚΩΝ ΣΥΣΤΗΜΑΤΩΝ ΚΑΙ ΥΠΟΔΟΜΩΝ ΤΟΥ ΙΔΡΥΜΑΤΟΣ",
@@ -3809,6 +3727,21 @@
       "deadline": null,
       "publicationDate": "2026-11-20",
       "url": "https://ted.europa.eu/en/notice/-/detail/809825-2026"
+    },
+    {
+      "id": "TED-809081-2026",
+      "source": "TED",
+      "title": "Greece – IT services: consulting, software development, Internet and support – Exceptional Negotiated procedure for 50% Increase of ENISA F-OSU-25-C16 LOT 4 Contract Ceiling",
+      "buyer": "European Union Agency for Cybersecurity (ENISA)",
+      "buyerCountry": "GRC",
+      "cpv": [
+        "72000000"
+      ],
+      "value": 1350000,
+      "currency": "EUR",
+      "deadline": null,
+      "publicationDate": "2026-11-20",
+      "url": "https://ted.europa.eu/en/notice/-/detail/809081-2026"
     },
     {
       "id": "TED-804742-2026",
@@ -4103,6 +4036,23 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/775864-2026"
     },
     {
+      "id": "TED-778704-2026",
+      "source": "TED",
+      "title": "Greece – IT services: consulting, software development, Internet and support – Υπηρεσίες ψηφιοποίησης, τεκμηρίωσης, ψηφιακής προβολής και ανάδειξης του πολιτιστικού αποθέματος του Κρατικού Ωδείου Θεσσαλονίκης",
+      "buyer": "ΚΡΑΤΙΚΟ ΩΔΕΙΟ ΘΕΣΣΑΛΟΝΙΚΗΣ",
+      "buyerCountry": "GRC",
+      "cpv": [
+        "72000000",
+        "79822500",
+        "30200000"
+      ],
+      "value": 687764.52,
+      "currency": "EUR",
+      "deadline": null,
+      "publicationDate": "2026-11-09",
+      "url": "https://ted.europa.eu/en/notice/-/detail/778704-2026"
+    },
+    {
       "id": "TED-775801-2026",
       "source": "TED",
       "title": "Greece – Project management consultancy services – Δράσεις πρόληψης, έγκαιρης παρέμβασης και ψηφιακής υποστήριξης για την ψυχική υγεία της «Γενιάς Ζ» στο πλαίσιο του έργου «Prevention, early diagnosis και intervention activities to enhance the mental health of young people of generation Z» (“HealthyMinds”) του Προγράμματος Συνεργασίας Interreg Ελλάδα–Ιταλία 2021–2027, με Κωδικό ΟΠΣ (MIS): 6005597",
@@ -4123,23 +4073,6 @@
       "deadline": null,
       "publicationDate": "2026-11-09",
       "url": "https://ted.europa.eu/en/notice/-/detail/775801-2026"
-    },
-    {
-      "id": "TED-778704-2026",
-      "source": "TED",
-      "title": "Greece – IT services: consulting, software development, Internet and support – Υπηρεσίες ψηφιοποίησης, τεκμηρίωσης, ψηφιακής προβολής και ανάδειξης του πολιτιστικού αποθέματος του Κρατικού Ωδείου Θεσσαλονίκης",
-      "buyer": "ΚΡΑΤΙΚΟ ΩΔΕΙΟ ΘΕΣΣΑΛΟΝΙΚΗΣ",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "72000000",
-        "79822500",
-        "30200000"
-      ],
-      "value": 687764.52,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-09",
-      "url": "https://ted.europa.eu/en/notice/-/detail/778704-2026"
     },
     {
       "id": "TED-773686-2026",
@@ -4209,25 +4142,6 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/773112-2026"
     },
     {
-      "id": "TED-773303-2026",
-      "source": "TED",
-      "title": "Greece – IT services: consulting, software development, Internet and support – «Εθνική Πλατφόρμα Ανάλυσης Κόστους και Δεδομένων Επεμβατικών Ιατρικών Πράξεων και Χειρουργείων» με Κωδικό ΟΠΣ 5229032",
-      "buyer": "Κέντρο Τεκμηρίωσης και Κοστολόγησης Νοσοκομειακών Υπηρεσιών Ανώνυμη Εταιρεία (ΚΕ.ΤΕ.Κ.Ν.Υ. Α.Ε.)",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "72000000",
-        "72246000",
-        "72266000",
-        "72222300",
-        "72262000"
-      ],
-      "value": 5480000,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-06",
-      "url": "https://ted.europa.eu/en/notice/-/detail/773303-2026"
-    },
-    {
       "id": "TED-774438-2026",
       "source": "TED",
       "title": "Greece – IT services: consulting, software development, Internet and support – «ΔΗΜΙΟΥΡΓΙΑ ΚΕΝΤΡΟΥ ΕΝΗΜΕΡΩΣΗΣ - ΠΛΗΡΟΦΟΡΗΣΗΣ ΑΠΟΘΕΜΑΤΟΣ ΒΙΟΣΦΑΙΡΑΣ MAB/UNESCO ΑΣΤΕΡΟΥΣΙΩΝ ΣΤΑ ΚΑΠΕΤΑΝΙΑΝΑ ΑΣΤΕΡΟΥΣΙΩΝ» Yποέργο 1: ΨΗΦΙΑΚΟ ΑΠΟΘΕΤΗΡΙΟ ΑΠΟΘΕΜΑΤΟΣ ΒΙΟΣΦΑΙΡΑΣ ΑΣΤΕΡΟΥΣΙΩΝ",
@@ -4245,66 +4159,23 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/774438-2026"
     },
     {
-      "id": "TED-770328-2026",
+      "id": "TED-773303-2026",
       "source": "TED",
-      "title": "Greece – Software package and information systems – Δράσεις Ψηφιακού Μετασχηματισμού Δήμου Σπάτων-Αρτέμιδος",
-      "buyer": "ΔΗΜΟΣ ΣΠΑΤΩΝ-ΑΡΤΕΜΙΔΟΣ",
+      "title": "Greece – IT services: consulting, software development, Internet and support – «Εθνική Πλατφόρμα Ανάλυσης Κόστους και Δεδομένων Επεμβατικών Ιατρικών Πράξεων και Χειρουργείων» με Κωδικό ΟΠΣ 5229032",
+      "buyer": "Κέντρο Τεκμηρίωσης και Κοστολόγησης Νοσοκομειακών Υπηρεσιών Ανώνυμη Εταιρεία (ΚΕ.ΤΕ.Κ.Ν.Υ. Α.Ε.)",
       "buyerCountry": "GRC",
       "cpv": [
-        "48000000",
-        "72210000"
+        "72000000",
+        "72246000",
+        "72266000",
+        "72222300",
+        "72262000"
       ],
-      "value": 586000,
+      "value": 5480000,
       "currency": "EUR",
       "deadline": null,
-      "publicationDate": "2026-11-05",
-      "url": "https://ted.europa.eu/en/notice/-/detail/770328-2026"
-    },
-    {
-      "id": "TED-770628-2026",
-      "source": "TED",
-      "title": "Greece – Computer archiving services – Παροχή υπηρεσιών ψηφιοποίησης συλλογών και μουσείων της Ιεράς Μητρόπολης Καλαβρύτων & Αιγιαλείας",
-      "buyer": "ΑΘΗΝΑ - Ερευνητικό Κέντρο Καινοτομίας στις Τεχνολογίες της Πληροφορίας, των Επικοινωνιών και της Γνώσης",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "72252000"
-      ],
-      "value": 1194110,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-05",
-      "url": "https://ted.europa.eu/en/notice/-/detail/770628-2026"
-    },
-    {
-      "id": "TED-770041-2026",
-      "source": "TED",
-      "title": "Greece – IT services: consulting, software development, Internet and support – Ανάπτυξη Ψηφιακών Υπηρεσιών και Ενίσχυση των Ψηφιακών Υποδομών του Επιμελητηρίου Χαλκιδικής",
-      "buyer": "ΕΠΙΜΕΛΗΤΗΡΙΟ ΧΑΛΚΙΔΙΚΗΣ",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "72000000"
-      ],
-      "value": 248000,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-05",
-      "url": "https://ted.europa.eu/en/notice/-/detail/770041-2026"
-    },
-    {
-      "id": "TED-770061-2026",
-      "source": "TED",
-      "title": "Greece – Security software package – Προμηθεια:1. Άδεια λογισμικού συστήματος SIEM/SOAR ,2. Ανανέωση του Προγράμματος Συντήρησης και Υποστήριξης (Software Assurance - SA) και 3. Ανανέωση και Επέκταση των Αδειών Υποστήριξης (Firmware Updates, Enhanced Support και Phone Support) του Συστήματος FortiAuthenticator της Υποδομής του Συστήματος Ασφαλούς Μετάδοσης (ΣΑΜ)»",
-      "buyer": "Υπουργείο Παιδείας, Θρησκευμάτων και Αθλητισμού",
-      "buyerCountry": "GRC",
-      "cpv": [
-        "48730000",
-        "72253000"
-      ],
-      "value": 7000,
-      "currency": "EUR",
-      "deadline": null,
-      "publicationDate": "2026-11-05",
-      "url": "https://ted.europa.eu/en/notice/-/detail/770061-2026"
+      "publicationDate": "2026-11-06",
+      "url": "https://ted.europa.eu/en/notice/-/detail/773303-2026"
     }
   ]
 }
