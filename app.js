@@ -1,6 +1,6 @@
 const SEEN_KEY = "tenderlookup:seenIds";
 const EXCLUDE_KEY = "tenderlookup:excludeKeywords";
-const STALE_HOURS = 18; // poll runs every 6h; flag if data is clearly stuck
+const STALE_HOURS = 24 * 8; // poll runs weekly; flag if a run was missed, with a day's grace
 
 function loadSeen() {
   try {

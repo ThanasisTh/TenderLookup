@@ -3,7 +3,7 @@
 ## How it works
 
 ```
-GitHub Actions (scheduled, every 6h)
+GitHub Actions (scheduled, Monday mornings)
   → scripts/fetch-tenders.mjs queries two sources, both public/keyless:
       - TED Search API v3 (EU-threshold notices)
         https://docs.ted.europa.eu/api/latest/
@@ -46,4 +46,4 @@ Current defaults watch Greek buyers for IT/software/data-services CPV codes, as 
 - **No document extraction.** Only notice-level metadata (title, buyer, CPV, value, deadline) is shown — not what's actually being asked for inside the tender documents. That's the moat for a real product, intentionally cut here.
 - **KIMDIS is queried one CPV code at a time.** The `cpvItems` field in its search API accepts an array, but whether that means OR or AND isn't documented or confirmed, so each watched code gets its own request rather than relying on unverified array semantics.
 - **Notice-level noise.** The broadest watched codes (`72000000`, `72224000`) also ride along on large multi-code notices that aren't really programming work (hardware procurement, audits, construction, generic consulting) — see the `_noiseNote` in `config/watch.json`. Filtering by a narrower CPV code or a lower value range on the page cuts most of this out.
-- **Polling cadence is 6h**, not real-time — fine for browsing, not for competing on being first to see a notice.
+- **Polling cadence is weekly** (Monday mornings) — cut back from every 6h after hitting rate limits on TED/KIMDIS. Fine for browsing, not for catching a notice the day it's published; use "Run workflow" manually if you need a fresher pull.

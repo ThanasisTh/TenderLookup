@@ -1,8 +1,12 @@
 name: Poll tenders
 
 on:
+  # Weekly instead of every 6h - the prior cadence was hitting KIMDIS/TED
+  # rate limits. 05:17 UTC Monday = 07:17 Athens winter time (EET, UTC+2);
+  # GitHub Actions cron has no timezone support, so during EEST (summer,
+  # UTC+3) this lands at 08:17 local instead - a 1h drift twice a year.
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "17 5 * * 1"
   workflow_dispatch: {}
 
 permissions:
